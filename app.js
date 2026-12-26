@@ -271,13 +271,13 @@ function seenBy(m,k){
   var h=merge((marks[m.profile]||{})[k],(marks.felles||{})[k]);
   return !!h&&h.status==="ferdig";
 }
-// En liten boks per person: grønn når den personen har sett serien (selv, eller merket på Felles).
+// En liten boks per person: grønn når den personen har sett serien, stjerne over når hen vil se den (selv, eller merket på Felles).
 function who(title){
   var k=norm(title),box=el("span","who");
   members.forEach(function(m){
-    var seen=seenBy(m,k);
-    var i=el("span",seen?"on":null,(m.name||"?").charAt(0).toUpperCase());
-    i.title=m.name+(seen?" har sett den":" har ikke sett den");i.setAttribute("aria-label",i.title);
+    var h=merge((marks[m.profile]||{})[k],(marks.felles||{})[k]),seen=seenBy(m,k),wants=!!h&&h.status==="vil";
+    var i=el("span",seen?"on":wants?"want":null,(m.name||"?").charAt(0).toUpperCase());
+    i.title=m.name+(seen?" har sett den":wants?" vil se den":" har ikke sett den");i.setAttribute("aria-label",i.title);
     box.appendChild(i);
   });
   return box;

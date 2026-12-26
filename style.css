@@ -99,3 +99,9 @@ li.seen .who{opacity:1}
 /* Fire knapper i to rader */
 .acts{display:grid;grid-template-columns:1fr 1fr;gap:6px;max-width:240px}
 .acts button{min-height:36px}
+
+/* Stjerne over boksen: vil se */
+.who{margin-top:13px}
+.who span{position:relative}
+.who span.want{opacity:1}
+.who span.want::before{content:"★";position:absolute;left:0;right:0;bottom:100%;font-size:13px;line-height:13px;color:#f5b400}
