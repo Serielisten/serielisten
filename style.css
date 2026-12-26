@@ -64,3 +64,8 @@ dialog button{min-width:90px}
 body.locked #profiles,body.locked #views,body.locked .tools,body.locked #sort,body.locked #tabs,body.locked #add,body.locked #import,body.locked #list,body.locked footer{display:none}
 body.locked #account{flex-direction:column;align-items:stretch}
 body.locked #account input{flex:none}
+.count{font-size:.85rem;margin-top:8px;font-weight:600}
+progress{width:100%;height:8px;accent-color:var(--acc)}
+.eprow{display:flex;gap:6px;margin:4px 0 6px}
+.eprow button{padding:7px 12px;font-size:.85rem}
+progress+.eprow+select{width:100%;font-size:.85rem;padding:7px 9px}

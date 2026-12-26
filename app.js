@@ -105,33 +105,42 @@ function when(p){
 
 /* ---------- bilder og neste episode fra TVmaze ---------- */
 var queue=[],busy=false,cache={};
-try{cache=JSON.parse(localStorage.getItem("tv"))||{}}catch(e){}
+try{localStorage.removeItem("tv");cache=JSON.parse(localStorage.getItem("tv2"))||{}}catch(e){}
+function fresh(k){var c=cache[k];return c&&Date.now()-c.t<864e5?c:null}
 function info(title,done){
-  var k=norm(title),c=cache[k];
-  if(c&&Date.now()-c.t<864e5){done(c);return}
+  var k=norm(title),c=fresh(k);
+  if(c){done(c);return}
   queue.push({title:title,k:k,done:done});pump();
 }
+function get(url){return fetch(url).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function pad(n){return (n<10?"0":"")+n}
+function code(e){return "S"+pad(e[0])+"E"+pad(e[1])}
 function pump(){
   if(busy||!queue.length)return;
   var j=queue.shift();
-  if(cache[j.k]&&Date.now()-cache[j.k].t<864e5){j.done(cache[j.k]);pump();return}
+  if(fresh(j.k)){j.done(cache[j.k]);pump();return}
   busy=true;
   var q=j.title.replace(/\s*\(.*\)$/,"");
-  fetch("https://api.tvmaze.com/search/shows?q="+encodeURIComponent(q)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(res){
+  get("https://api.tvmaze.com/search/shows?q="+encodeURIComponent(q)).then(function(res){
     var same=res.filter(function(x){return norm(x.show.name)===norm(q)});
     same.sort(function(a,b){return String(b.show.premiered||"").localeCompare(String(a.show.premiered||""))});
-    var hit=(same[0]||res[0]||{}).show,c={t:Date.now(),img:hit&&hit.image?hit.image.medium:"",next:""};
-    var link=hit&&hit._links&&hit._links.nextepisode;
-    if(!link)return c;
-    return fetch(link.href.replace(/^http:/,"https:")).then(function(r){return r.json()}).then(function(e){
-      var p=function(n){return (n<10?"0":"")+n};
-      c.next="Neste: S"+p(e.season)+"E"+p(e.number||0)+(e.airdate?" · "+new Date(e.airdate+"T12:00:00").toLocaleDateString("nb-NO",{weekday:"long",day:"numeric",month:"long"}):"");
+    var hit=(same[0]||res[0]||{}).show;
+    if(!hit)return {t:Date.now(),img:"",eps:[],next:""};
+    return get("https://api.tvmaze.com/shows/"+hit.id+"?embed[]=episodes&embed[]=cast&embed[]=nextepisode").then(function(sh){
+      var em=sh._embedded||{},net=sh.network||sh.webChannel,who=em.cast&&em.cast[0],n=em.nextepisode;
+      var c={t:Date.now(),img:sh.image?sh.image.medium:"",actor:who?who.person.name:"",channel:net?net.name:"",next:""};
+      c.eps=(em.episodes||[]).filter(function(e){return e.number}).map(function(e){return [e.season,e.number,e.airdate||""]});
+      if(n)c.next="Neste: "+code([n.season,n.number||0])+(n.airdate?" · "+new Date(n.airdate+"T12:00:00").toLocaleDateString("nb-NO",{weekday:"long",day:"numeric",month:"long"}):"");
       return c;
     });
   }).then(function(c){
-    cache[j.k]=c;try{localStorage.setItem("tv",JSON.stringify(cache))}catch(e){}
+    cache[j.k]=c;try{localStorage.setItem("tv2",JSON.stringify(cache))}catch(e){}
     j.done(c);
-  }).catch(function(){}).then(function(){setTimeout(function(){busy=false;pump()},600)});
+  }).catch(function(){}).then(function(){setTimeout(function(){busy=false;pump()},1100)});
+}
+function aired(c){
+  var d=new Date(),today=d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+  return (c.eps||[]).filter(function(e){return e[2]&&e[2]<=today});
 }
 var seen=window.IntersectionObserver?new IntersectionObserver(function(es){
   es.forEach(function(e){if(e.isIntersecting){seen.unobserve(e.target);e.target.load()}});
@@ -144,18 +153,50 @@ function ask(title,season){
   else if(window.confirm($("tq").textContent))location.href=youtube();
 }
 function youtube(){return "https://www.youtube.com/results?search_query="+encodeURIComponent(wanted)}
-function poster(li,title,nextBox,season){
+function poster(title,season){
   var img=el("img","poster"),shot=el("button","shot");img.alt="";
   shot.type="button";shot.setAttribute("aria-label","Se trailer for "+title);
   shot.appendChild(img);shot.onclick=function(){ask(title,season)};
-  li.load=function(){info(title,function(c){
-    if(c.img&&c.img.indexOf("https://")===0)img.src=c.img;
-    if(nextBox)nextBox.textContent=c.next||"Ingen ny episodedato kjent";
-  })};
-  if(seen)seen.observe(li);else li.load();
   return shot;
 }
-
+function typed(box,title,h){
+  box.textContent="";
+  var lab=el("label","ep","Sett til og med "),i=el("input");
+  i.value=h.at||"";i.placeholder="S01E01";i.disabled=!!me&&!canEdit();
+  i.onchange=function(){var v=i.value.trim();i.blur();write(title,Object.assign({},h,{at:v}))};
+  lab.appendChild(i);box.appendChild(lab);
+}
+function progress(box,title,h,eps){
+  box.textContent="";
+  var m=/S(\d+)E(\d+)/i.exec(h.at||""),done=0;
+  if(m)done=eps.filter(function(e){return e[0]<+m[1]||(e[0]===+m[1]&&e[1]<=+m[2])}).length;
+  var left=eps.length-done;
+  function set(n){write(title,Object.assign({},h,{at:n>0?code(eps[n-1]):""}))}
+  box.appendChild(el("div","count","Sett "+done+" av "+eps.length+" episoder · "+(left?left+" igjen":"alt sett")));
+  var bar=el("progress");bar.max=eps.length;bar.value=done;box.appendChild(bar);
+  var row=el("div","eprow"),sel=el("select"),minus=el("button",null,"−1"),plus=el("button",null,left?"✓ Sett "+code(eps[done]):"✓ Ajour");
+  sel.setAttribute("aria-label","Sett til og med episode, "+title);
+  sel.appendChild(new Option("Ingen episoder sett","0"));
+  eps.forEach(function(e,i){sel.appendChild(new Option("Sett til og med "+code(e),String(i+1)))});
+  sel.value=String(done);sel.onchange=function(){var n=+sel.value;sel.blur();set(n)};
+  minus.type=plus.type="button";minus.setAttribute("aria-label","Angre siste episode");
+  minus.disabled=!done;plus.disabled=!left;
+  minus.onclick=function(){set(done-1)};plus.onclick=function(){set(done+1)};
+  row.appendChild(plus);row.appendChild(minus);box.appendChild(row);box.appendChild(sel);
+}
+function listed(title){
+  var k=norm(title),hit=null;
+  ["y2024","y2025","topp","y2027","s_y2024","s_y2025","s_topp","s_y2027"].forEach(function(n){
+    ((LISTS&&LISTS[n]||{}).items||[]).forEach(function(r){if(norm(r.title)===k&&(!hit||r.season>hit.season))hit=r});
+  });
+  return hit;
+}
+function about(body,r){
+  body.appendChild(el("p","hook",r.hook));
+  var tg=el("div","tags");tg.appendChild(el("b",null,r.service));
+  tg.appendChild(document.createTextNode(" · "+r.genre+(r.premiere?" · "+r.premiere:"")+(r.verified?"":" · ikke sjekket for Norge")));
+  body.appendChild(tg);
+}
 /* ---------- liste ---------- */
 function controls(body,title,h){
   var acts=el("div","acts");
@@ -164,22 +205,32 @@ function controls(body,title,h){
     b.disabled=!!me&&!canEdit();b.onclick=function(){setStatus(title,k[0])};acts.appendChild(b);
   });
   body.appendChild(acts);
-  if(h&&(h.at||h.status==="serpaa"||h.status==="underveis")){
-    var lab=el("label","ep","Sett til og med "),i=el("input");
-    i.value=h.at||"";i.placeholder="S01E01";i.disabled=!canEdit();
-    i.onchange=function(){var v=i.value.trim();i.blur();write(title,Object.assign({},h,{at:v}))};
-    lab.appendChild(i);body.appendChild(lab);
-  }
 }
 function isNew(r,d){return r.added&&r.added>d.seeded&&(Date.now()-Date.parse(r.added))<30*864e5}
-function card(cls,rank,title,h,head,season){
-  var li=el("li",cls),body=el("div"),next=h&&h.status==="serpaa"?el("div","next","Henter neste episode …"):null;
+function card(cls,rank,title,h,head,season,extra){
+  var li=el("li",cls),body=el("div"),shot=poster(title,season);
   if(rank!=null)li.appendChild(el("div","rank",rank));
-  li.appendChild(poster(li,title,next,season));
+  li.appendChild(shot);
   head(body);
+  var facts=el("div","tags"),next=h&&h.status==="serpaa"?el("div","next","Henter neste episode …"):null;
+  var tracking=!!h&&(h.status==="serpaa"||h.status==="underveis"),prog=el("div");
+  body.appendChild(facts);
   if(next)body.appendChild(next);
   controls(body,title,h);
-  li.appendChild(body);return li;
+  if(tracking){typed(prog,title,h);body.appendChild(prog)}
+  li.appendChild(body);
+  li.load=function(){info(title,function(c){
+    if(c.img&&c.img.indexOf("https://")===0)shot.firstChild.src=c.img;
+    var eps=aired(c),n=0,parts=[];
+    eps.forEach(function(e){if(e[0]>n)n=e[0]});
+    if(n)parts.push(n+(n===1?" sesong":" sesonger")+" · "+eps.length+" episoder");
+    if(extra){if(c.actor)parts.unshift(c.actor);if(c.channel)parts.push(c.channel)}
+    facts.textContent=parts.join(" · ");
+    if(next)next.textContent=c.next||"Ingen ny episodedato kjent";
+    if(tracking&&eps.length)progress(prog,title,h,eps);
+  })};
+  if(fresh(norm(title))||!seen)li.load();else seen.observe(li);
+  return li;
 }
 function draw(){
   var list=$("list");
@@ -193,11 +244,13 @@ function draw(){
       if(q&&h.title.toLowerCase().indexOf(q)<0)return;
       if(S.htab!=="alle"&&h.status!==S.htab)return;
       n++;
+      var r=listed(h.title);
       list.appendChild(card("h",null,h.title,h,function(body){
         body.appendChild(el("h2",null,h.title));
         var t=[h.status==="kansellert"?"Kansellert":"",h.service,h.note].filter(Boolean).join(" · ");
+        if(r)about(body,r);
         if(t)body.appendChild(el("div","tags",t));
-      }));
+      },r?r.season:1,!r));
     });
   }else{
     var d=current(),shown=rows(),place={};total=shown.length;
@@ -218,10 +271,7 @@ function draw(){
         a.href="https://www.imdb.com/find/?s=tt&ttype=tv&q="+encodeURIComponent(r.query||r.title);
         a.target="_blank";a.rel="noopener";h2.appendChild(a);
         if(isNew(r,d))h2.appendChild(el("span","new","NY"));
-        body.appendChild(h2);body.appendChild(el("p","hook",r.hook));
-        var tg=el("div","tags");tg.appendChild(el("b",null,r.service));
-        tg.appendChild(document.createTextNode(" · "+r.genre+(r.premiere?" · "+r.premiere:"")+(r.verified?"":" · ikke sjekket for Norge")));
-        body.appendChild(tg);
+        body.appendChild(h2);about(body,r);
       },r.season));
     });
   }
