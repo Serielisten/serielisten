@@ -3,7 +3,7 @@ var $=function(i){return document.getElementById(i)};
 var S={q:"",off:{},service:"",tab:"alle",view:"topp",htab:"alle",order:"rang",prof:"felles"};
 try{var v=JSON.parse(localStorage.getItem("valg"))||{};if(v.view)S.view=v.view;if(v.prof)S.prof=v.prof;if(v.off)S.off=v.off}catch(e){}
 function keep(){try{localStorage.setItem("valg",JSON.stringify({view:S.view,prof:S.prof,off:S.off}))}catch(e){}}
-var LISTS=null,marks={},members=[],me=null,uid=null,db=null,note="";
+var LISTS=null,marks={},members=[],me=null,uid=null,landed=null,db=null,note="";
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function norm(t){return t.toLowerCase().replace(/[^a-z0-9æøå]+/g,"")}
 function member(){return members.filter(function(m){return m.profile===S.prof})[0]}
@@ -420,6 +420,8 @@ function load(){
     if(r[0].error||r[1].error){failed(r[0].error||r[1].error);return}
     members=r[0].data;
     me=members.filter(function(m){return m.user_id===uid})[0]||null;
+    // Når appen åpnes (eller etter ny innlogging) starter man på sin egen side.
+    if(me&&landed!==uid){landed=uid;S.prof=me.profile;keep()}
     marks={};r[1].data.forEach(function(x){
       if(x.status==="underveis")x.status="serpaa";          // «På pause» er fjernet
       if(x.prev==="underveis")x.prev="serpaa";(marks[x.profile]||(marks[x.profile]={}))[x.key]=x});
