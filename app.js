@@ -16,7 +16,7 @@ function released(r){
 // Alle år samlet: beste plassering teller, og opplysningene hentes fra nyeste sesong.
 function everything(){
   var best={},seeded="",updated="";
-  ["y2024","y2025","topp","y2027"].forEach(function(y,n){
+  ["y2015","y2024","y2025","topp","y2027"].forEach(function(y,n){
     var d=yearList(y);if(!d)return;
     if(y!=="y2027"){seeded=d.seeded;updated=d.updated}
     d.items.forEach(function(r){
@@ -25,7 +25,7 @@ function everything(){
       best[k]={r:r,n:n,rank:old?Math.min(old.rank,r.rank):r.rank};
     });
   });
-  var items=Object.keys(best).map(function(k){return best[k]}).sort(function(a,b){return a.rank-b.rank||b.n-a.n}).slice(0,400)
+  var items=Object.keys(best).map(function(k){return best[k]}).sort(function(a,b){return a.rank-b.rank||b.n-a.n}).slice(0,600)
     .map(function(o,i){return Object.assign({},o.r,{id:norm(o.r.title),rank:i+1})});
   return {updated:updated,seeded:seeded,items:items};
 }
@@ -45,7 +45,7 @@ function yearList(view){
   });
   return {updated:d.updated,seeded:d.seeded,items:items};
 }
-function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"?400:100):[]}
+function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"?600:S.view==="y2015"?150:100):[]}
 function own(){return marks[S.prof]||(marks[S.prof]={})}
 /* Felles gjelder også for begge profilene. Fra profilene går det bare til Felles når begge har merket
    den «Sett», eller begge «Vil se». Ingenting kopieres i databasen; det regnes ut ved visning. */
