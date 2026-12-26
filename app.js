@@ -107,7 +107,9 @@ function when(p){
 /* ---------- bilder og neste episode fra TVmaze ---------- */
 var queue=[],busy=false,cache={};
 try{localStorage.removeItem("tv");cache=JSON.parse(localStorage.getItem("tv2"))||{}}catch(e){}
-function fresh(k){var c=cache[k];return c&&Date.now()-c.t<864e5?c:null}
+// Episodedata regnes som gammel etter kl. 12 hver dag.
+function noon(){var d=new Date();d.setHours(12,0,0,0);if(d>Date.now())d.setDate(d.getDate()-1);return d.getTime()}
+function fresh(k){var c=cache[k];return c&&c.t>=noon()?c:null}
 function info(title,done,first){
   var k=norm(title),c=fresh(k);
   if(c){done(c);return}
@@ -406,6 +408,10 @@ if(window.CONFIG&&CONFIG.url&&window.supabase)db=window.supabase.createClient(CO
 account();redraw();
 fetch("data/lists.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){LISTS=j;redraw()})
   .catch(function(){note="Fikk ikke hentet listene.";draw()});
+var drawn=Date.now();
+document.addEventListener("visibilitychange",function(){
+  if(!document.hidden&&drawn<noon()){drawn=Date.now();draw()}      // appen har ligget åpen forbi kl. 12
+});
 if(db)db.auth.getSession().then(function(r){if(r.data.session){uid=r.data.session.user.id;load()}});
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
 })();
