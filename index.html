@@ -12,16 +12,14 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <main>
 <h1>Serielisten</h1>
-<p class="sub" id="sub"></p>
 <form id="account" hidden></form>
 <div class="tabs" id="profiles" role="group" aria-label="Profil"></div>
 <div class="tabs" id="views"></div>
-<div class="tabs" id="cats" hidden></div>
 <div class="tools">
 <input id="q" type="search" placeholder="Søk på tittel eller skuespiller" aria-label="Søk">
 <select id="genre" aria-label="Sjanger"></select>
@@ -33,10 +31,12 @@
 <label id="import" hidden>Importer serielisten fra fil: <input type="file" id="file" accept=".json,application/json"></label>
 <ol id="list"></ol>
 <p id="msg">Henter listen …</p>
-<footer>Bilder og episodedatoer fra <a href="https://www.tvmaze.com" target="_blank" rel="noopener">TVmaze</a> (CC BY-SA)</footer>
+<dialog id="trailer"><p id="tq"></p><div><button type="button" id="ja">Ja</button><button type="button" id="nei">Nei</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<footer><div id="who"></div>Bilder og episodedatoer fra <a href="https://www.tvmaze.com" target="_blank" rel="noopener">TVmaze</a> (CC BY-SA)</footer>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-<script src="config.js?v=2"></script>
-<script src="app.js?v=2"></script>
+<script src="config.js?v=3"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
