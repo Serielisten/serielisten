@@ -53,10 +53,11 @@ function rows(){var d=current();return d?d.items.filter(function(r){return !off(
 function own(){return marks[S.prof]||(marks[S.prof]={})}
 /* Felles gjelder også for begge profilene. Fra profilene går det bare til Felles når begge har merket
    den «Sett», eller begge «Vil se». Ingenting kopieres i databasen; det regnes ut ved visning. */
+// «Nei takk» lagres som «kansellert» (databasen godtar den verdien fra før). Den er personlig og arves ikke.
 var RANK={ferdig:3,serpaa:2,vil:1,kansellert:0};
 function epnum(at){var m=/S(\d+)E(\d+)/i.exec(at||"");return m?+m[1]*1000+ +m[2]:0}
 function inherited(k){
-  if(S.prof!=="felles")return (marks.felles||{})[k]||null;
+  if(S.prof!=="felles"){var f=(marks.felles||{})[k];return f&&f.status!=="kansellert"?f:null}
   if(members.length<2)return null;
   var rows_=members.map(function(m){return (marks[m.profile]||{})[k]});
   var st=rows_[0]&&rows_[0].status;
@@ -67,7 +68,8 @@ function inherited(k){
 function merge(mineRow,other){
   if(!other)return mineRow||null;
   if(!mineRow)return other;
-  var a=RANK[mineRow.status],b=RANK[other.status],win=b>a?other:mineRow;
+  var a=RANK[mineRow.status],b=RANK[other.status];
+  var win=b>a&&!(mineRow.status==="kansellert"&&other.status==="vil")?other:mineRow;
   var at=epnum(other.at)>epnum(mineRow.at)?other.at:mineRow.at;
   return Object.assign({},mineRow,{status:win.status,at:at||""});
 }
@@ -258,7 +260,7 @@ function about(body,r){
 /* ---------- liste ---------- */
 function controls(body,title,h){
   var acts=el("div","acts");
-  [["ferdig","Sett"],["serpaa","Ser på"],["vil","Vil se"]].forEach(function(k){
+  [["ferdig","Sett"],["serpaa","Ser på"],["vil","Vil se"],["kansellert","Nei takk"]].forEach(function(k){
     var b=el("button",null,k[1]);b.type="button";b.setAttribute("aria-pressed",!!h&&h.status===k[0]);
     b.disabled=!!me&&!canEdit();b.onclick=function(){setStatus(title,k[0])};acts.appendChild(b);
   });
@@ -396,7 +398,7 @@ function setStatus(title,status){
     else d.status="serpaa";
     d.prev=null;
   }else{
-    if(base&&RANK[status]<RANK[base.status]){toast("Den er merket fra "+from()+". Endre den der.");return}
+    if(base&&RANK[status]<RANK[base.status]&&!(status==="kansellert"&&base.status==="vil")){toast("Den er merket fra "+from()+". Endre den der.");return}
     if(h)d.prev=h.status;d.status=status;d.at=h?h.at:d.at;
     var last=status==="ferdig"&&lastAired(title);
     if(last)d.at=last;
