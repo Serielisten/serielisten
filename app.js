@@ -108,10 +108,12 @@ function when(p){
 var queue=[],busy=false,cache={};
 try{localStorage.removeItem("tv");cache=JSON.parse(localStorage.getItem("tv2"))||{}}catch(e){}
 function fresh(k){var c=cache[k];return c&&Date.now()-c.t<864e5?c:null}
-function info(title,done){
+function info(title,done,first){
   var k=norm(title),c=fresh(k);
   if(c){done(c);return}
-  queue.push({title:title,k:k,done:done});pump();
+  var job={title:title,k:k,done:done,keep:first};
+  if(first)queue.unshift(job);else queue.push(job);
+  pump();
 }
 function get(url){return fetch(url).then(function(r){if(!r.ok)throw 0;return r.json()})}
 function pad(n){return (n<10?"0":"")+n}
@@ -230,6 +232,14 @@ function card(cls,rank,title,h,head,season,extra){
     facts.textContent=parts.join(" · ");
     if(next)next.textContent=c.next||"Ingen ny episodedato kjent";
     if(tracking&&eps.length)progress(prog,title,h,eps);
+    var m=h&&h.status==="ferdig"&&/S(\d+)E(\d+)/i.exec(h.at||"");
+    if(m){
+      var more=eps.filter(function(e){return e[0]>+m[1]||(e[0]===+m[1]&&e[1]>+m[2])});
+      if(more.length){
+        li.classList.remove("seen");
+        facts.after(el("div","next","Nytt siden sist: "+more.length+(more.length===1?" episode":" episoder")+" fra "+code(more[0])+". Trykk «Ser på»."));
+      }
+    }
   })};
   if(fresh(norm(title))||!seen)li.load();else seen.observe(li);
   return li;
@@ -237,7 +247,7 @@ function card(cls,rank,title,h,head,season,extra){
 function draw(){
   var list=$("list");
   if(list.contains(document.activeElement)&&document.activeElement.tagName==="INPUT")return;
-  if(seen)seen.disconnect();queue.length=0;
+  if(seen)seen.disconnect();queue=queue.filter(function(j){return j.keep});
   var q=S.q.trim().toLowerCase(),n=0,total=0;list.textContent="";
   if(S.view==="mine"){
     var all=Object.keys(mine()).map(function(k){return mine()[k]}).sort(function(a,b){return a.title.localeCompare(b.title,"nb")});
@@ -298,16 +308,31 @@ function write(title,next){
     failed(r.error);
   });
 }
+function lastAired(title){
+  var c=cache[norm(title)],e=c?aired(c):[];
+  return e.length?code(e[e.length-1]):"";
+}
 function setStatus(title,status){
   if(!me){toast("Logg inn øverst for å lagre.");window.scrollTo(0,0);return}
   var h=entry(title),d=Object.assign({title:title,at:"",service:"",note:""},h||{});
   if(h&&h.status===status){
     if(d.prev&&d.prev!==status)d.status=d.prev;
-    else if(!d.at&&!d.note&&!d.service){write(title,null);return}
+    else if((!d.at||(status==="ferdig"&&d.at===lastAired(title)))&&!d.note&&!d.service){write(title,null);return}
     else d.status="underveis";
     d.prev=null;
-  }else{if(h)d.prev=h.status;d.status=status}
+  }else{
+    if(h)d.prev=h.status;d.status=status;
+    var last=status==="ferdig"&&lastAired(title);
+    if(last)d.at=last;
+  }
   write(title,d);
+  if(d.status==="ferdig"&&!lastAired(title)){        // episodene er ikke hentet ennå: husk dem når de kommer
+    var prof=S.prof;
+    info(title,function(){
+      var now=entry(title),l=lastAired(title);
+      if(S.prof===prof&&now&&now.status==="ferdig"&&l&&!now.at)write(title,Object.assign({},now,{at:l}));
+    },true);
+  }
 }
 function load(){
   return Promise.all([db.from("members").select("*").order("profile"),db.from("marks").select("*").limit(5000)]).then(function(r){
