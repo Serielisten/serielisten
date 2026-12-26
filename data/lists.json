@@ -1923,8 +1923,20 @@
 ]
 },
 {
-"id": "criminal",
+"title": "Ascension",
+"season": 1,
+"hook": "Caitríona Balfe, mystisk sekt",
+"service": "Apple TV",
+"genre": "Sci-fi",
+"verified": false,
+"premiere": "2027, dato ikke satt",
+"id": "ascension",
 "rank": 24,
+"added": "2026-12-26"
+},
+{
+"id": "criminal",
+"rank": 25,
 "title": "Criminal",
 "season": 1,
 "hook": "Charlie Hunnam, kriminell familiearv",
@@ -1936,7 +1948,7 @@
 },
 {
 "id": "neuromancer",
-"rank": 25,
+"rank": 26,
 "title": "Neuromancer",
 "season": 1,
 "hook": "Callum Turner, hackerkupp",
@@ -1948,7 +1960,7 @@
 },
 {
 "id": "thewantedman",
-"rank": 26,
+"rank": 27,
 "title": "The Wanted Man",
 "season": 1,
 "hook": "Hugh Laurie, fengslet gangsterboss",
@@ -1960,7 +1972,7 @@
 },
 {
 "id": "thechain",
-"rank": 27,
+"rank": 28,
 "title": "The Chain",
 "season": 1,
 "hook": "Jodie Comer, kidnappet datter",
@@ -1972,7 +1984,7 @@
 },
 {
 "id": "thetwin",
-"rank": 28,
+"rank": 29,
 "title": "The Twin",
 "season": 1,
 "hook": "Jamie Dornan, dobbeltrolle",
@@ -1984,7 +1996,7 @@
 },
 {
 "id": "thesavant",
-"rank": 29,
+"rank": 30,
 "title": "The Savant",
 "season": 1,
 "hook": "Jessica Chastain, jakter ekstremister",
@@ -1996,7 +2008,7 @@
 },
 {
 "id": "thewoods",
-"rank": 30,
+"rank": 31,
 "title": "The Woods",
 "season": 1,
 "hook": "Michelle Keegan, Harlan Coben-mysterium",
@@ -2008,7 +2020,7 @@
 },
 {
 "id": "thelordsday",
-"rank": 31,
+"rank": 32,
 "title": "The Lords' Day",
 "season": 1,
 "hook": "Damson Idris, beleiret parlament",
@@ -2020,7 +2032,7 @@
 },
 {
 "id": "myronbolitar",
-"rank": 32,
+"rank": 33,
 "title": "Myron Bolitar",
 "season": 1,
 "hook": "KJ Apa, Harlan Coben-krim",
@@ -2032,7 +2044,7 @@
 },
 {
 "id": "maya",
-"rank": 33,
+"rank": 34,
 "title": "Maya",
 "season": 1,
 "hook": "Bella Ramsey, britisk thriller",
@@ -2044,7 +2056,7 @@
 },
 {
 "id": "therookienorth",
-"rank": 34,
+"rank": 35,
 "title": "The Rookie: North",
 "season": 1,
 "hook": "Jay Ellis, ny politiserie",
@@ -2056,7 +2068,7 @@
 },
 {
 "id": "vought-rising-s1",
-"rank": 35,
+"rank": 36,
 "title": "Vought Rising",
 "season": 1,
 "hook": "Forløper til The Boys, lagt til 1950-tallet",
@@ -2068,7 +2080,7 @@
 },
 {
 "id": "kennedy-s1",
-"rank": 36,
+"rank": 37,
 "title": "Kennedy",
 "season": 1,
 "hook": "Kennedy-familiens vei til makten",
@@ -2145,7 +2157,7 @@
 "season": 5,
 "hook": "Millie Bobby Brown, siste kamp mot Upside Down",
 "service": "Netflix",
-"genre": "Skrekk",
+"genre": "Sci-fi",
 "verified": true,
 "added": "2026-12-25",
 "rank": 5,
@@ -3448,7 +3460,7 @@
 "season": 2,
 "hook": "Iain Glen, ukjent kraft på havet",
 "service": "Prime Video",
-"genre": "Sci-fi",
+"genre": "Spenning",
 "verified": true,
 "added": "2026-12-25",
 "services": [
@@ -4161,8 +4173,22 @@
 ]
 },
 {
-"id": "duneprophecy",
+"title": "The Devil's Hour",
+"season": 2,
+"hook": "Peter Capaldi og marerittene klokken 03.33",
+"service": "Prime Video",
+"genre": "Spenning",
+"verified": true,
+"id": "thedevilshour",
 "rank": 48,
+"added": "2026-12-26",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "duneprophecy",
+"rank": 49,
 "title": "Dune: Prophecy",
 "season": 1,
 "hook": "Emily Watson, mektig søsterorden",
@@ -4176,7 +4202,7 @@
 },
 {
 "id": "disclaimer",
-"rank": 49,
+"rank": 50,
 "title": "Disclaimer",
 "season": 1,
 "hook": "Cate Blanchett, hemmelighet avsløres",
@@ -4190,7 +4216,7 @@
 },
 {
 "id": "a-gentleman-in-moscow-s1",
-"rank": 50,
+"rank": 51,
 "title": "A Gentleman in Moscow",
 "season": 1,
 "hook": "Russisk greve i husarrest på et hotell etter revolusjonen",
@@ -4204,7 +4230,7 @@
 },
 {
 "id": "underthebridge",
-"rank": 51,
+"rank": 52,
 "title": "Under the Bridge",
 "season": 1,
 "hook": "Riley Keough, drap på ungjente",
@@ -4218,7 +4244,7 @@
 },
 {
 "id": "blackdoves",
-"rank": 52,
+"rank": 53,
 "title": "Black Doves",
 "season": 1,
 "hook": "Keira Knightley, spion i London",
@@ -4232,7 +4258,7 @@
 },
 {
 "id": "the-new-look-s1",
-"rank": 53,
+"rank": 54,
 "title": "The New Look",
 "season": 1,
 "hook": "Christian Dior og Coco Chanel under okkupasjonen av Paris",
@@ -4246,7 +4272,7 @@
 },
 {
 "id": "cross",
-"rank": 54,
+"rank": 55,
 "title": "Cross",
 "season": 1,
 "hook": "Aldis Hodge, drapsetterforsker",
@@ -4260,7 +4286,7 @@
 },
 {
 "id": "criminalrecord",
-"rank": 55,
+"rank": 56,
 "title": "Criminal Record",
 "season": 1,
 "hook": "Peter Capaldi, London-politi",
@@ -4274,7 +4300,7 @@
 },
 {
 "id": "sherwood",
-"rank": 56,
+"rank": 57,
 "title": "Sherwood",
 "season": 2,
 "hook": "David Morrissey, drap splitter gruveby",
@@ -4288,7 +4314,7 @@
 },
 {
 "id": "outerrange",
-"rank": 57,
+"rank": 58,
 "title": "Outer Range",
 "season": 2,
 "hook": "Josh Brolin, mystisk hull på ranchen",
@@ -4302,7 +4328,7 @@
 },
 {
 "id": "the-lord-of-the-rings-the-rings-of-power-s2",
-"rank": 58,
+"rank": 59,
 "title": "The Lord of the Rings: The Rings of Power",
 "season": 2,
 "hook": "Sauron bygger makt i Midgards andre tidsalder",
@@ -4316,7 +4342,7 @@
 },
 {
 "id": "supacell",
-"rank": 59,
+"rank": 60,
 "title": "Supacell",
 "season": 1,
 "hook": "Tosin Cole, superkrefter i Sør-London",
@@ -4330,7 +4356,7 @@
 },
 {
 "id": "fightnightthemilliondollarheist",
-"rank": 60,
+"rank": 61,
 "title": "Fight Night: The Million Dollar Heist",
 "season": 1,
 "hook": "Kevin Hart, ran etter Ali-kampen",
@@ -4344,7 +4370,7 @@
 },
 {
 "id": "mary-george-s1",
-"rank": 61,
+"rank": 62,
 "title": "Mary & George",
 "season": 1,
 "hook": "Intriger ved det engelske hoffet på 1600-tallet",
@@ -4358,7 +4384,7 @@
 },
 {
 "id": "manhunt",
-"rank": 62,
+"rank": 63,
 "title": "Manhunt",
 "season": 1,
 "hook": "Tobias Menzies, jakten på Lincolns morder",
@@ -4372,7 +4398,7 @@
 },
 {
 "id": "snowpiercer",
-"rank": 63,
+"rank": 64,
 "title": "Snowpiercer",
 "season": 4,
 "hook": "Daveed Diggs, toget etter istiden",
@@ -4386,7 +4412,7 @@
 },
 {
 "id": "foolmeonce",
-"rank": 64,
+"rank": 65,
 "title": "Fool Me Once",
 "season": 1,
 "hook": "Michelle Keegan, død mann på overvåkningskamera",
@@ -4400,7 +4426,7 @@
 },
 {
 "id": "thoseabouttodie",
-"rank": 65,
+"rank": 66,
 "title": "Those About to Die",
 "season": 1,
 "hook": "Anthony Hopkins, intriger på arenaen i Roma",
@@ -4411,7 +4437,7 @@
 },
 {
 "id": "shardlake",
-"rank": 66,
+"rank": 67,
 "title": "Shardlake",
 "season": 1,
 "hook": "Arthur Hughes, drap i Tudor-England",
@@ -4425,7 +4451,7 @@
 },
 {
 "id": "rebus",
-"rank": 67,
+"rank": 68,
 "title": "Rebus",
 "season": 1,
 "hook": "Richard Rankin, politimann i Edinburgh",
@@ -4436,7 +4462,7 @@
 },
 {
 "id": "eric",
-"rank": 68,
+"rank": 69,
 "title": "Eric",
 "season": 1,
 "hook": "Benedict Cumberbatch, sønnen forsvinner",
@@ -4450,7 +4476,7 @@
 },
 {
 "id": "territory",
-"rank": 69,
+"rank": 70,
 "title": "Territory",
 "season": 1,
 "hook": "Anna Torv, maktkamp på kvegfarm",
@@ -4464,7 +4490,7 @@
 },
 {
 "id": "constellation",
-"rank": 70,
+"rank": 71,
 "title": "Constellation",
 "season": 1,
 "hook": "Noomi Rapace, ulykke i rommet",
@@ -4478,7 +4504,7 @@
 },
 {
 "id": "startrekdiscovery",
-"rank": 71,
+"rank": 72,
 "title": "Star Trek: Discovery",
 "season": 5,
 "hook": "Sonequa Martin-Green, siste ferd i verdensrommet",
@@ -4492,7 +4518,7 @@
 },
 {
 "id": "franklin-s1",
-"rank": 72,
+"rank": 73,
 "title": "Franklin",
 "season": 1,
 "hook": "Michael Douglas som Benjamin Franklin på hemmelig oppdrag i Frankrike",
@@ -4506,7 +4532,7 @@
 },
 {
 "id": "thesympathizer",
-"rank": 73,
+"rank": 74,
 "title": "The Sympathizer",
 "season": 1,
 "hook": "Hoa Xuande, spion med to lojaliteter",
@@ -4520,7 +4546,7 @@
 },
 {
 "id": "theveil",
-"rank": 74,
+"rank": 75,
 "title": "The Veil",
 "season": 1,
 "hook": "Elisabeth Moss, agent på oppdrag",
@@ -4534,7 +4560,7 @@
 },
 {
 "id": "applesneverfall",
-"rank": 75,
+"rank": 76,
 "title": "Apples Never Fall",
 "season": 1,
 "hook": "Annette Bening, moren forsvinner",
@@ -4548,7 +4574,7 @@
 },
 {
 "id": "sexybeast",
-"rank": 76,
+"rank": 77,
 "title": "Sexy Beast",
 "season": 1,
 "hook": "James McArdle, ran i London på 90-tallet",
@@ -4562,7 +4588,7 @@
 },
 {
 "id": "theperfectcouple",
-"rank": 77,
+"rank": 78,
 "title": "The Perfect Couple",
 "season": 1,
 "hook": "Nicole Kidman, lik i bryllupet",
@@ -4576,7 +4602,7 @@
 },
 {
 "id": "deathandotherdetails",
-"rank": 78,
+"rank": 79,
 "title": "Death and Other Details",
 "season": 1,
 "hook": "Mandy Patinkin, mord på luksuscruise",
@@ -4590,7 +4616,7 @@
 },
 {
 "id": "getmillieblack",
-"rank": 79,
+"rank": 80,
 "title": "Get Millie Black",
 "season": 1,
 "hook": "Tamara Lawrance, etterforsker på Jamaica",
@@ -4604,7 +4630,7 @@
 },
 {
 "id": "before",
-"rank": 80,
+"rank": 81,
 "title": "Before",
 "season": 1,
 "hook": "Billy Crystal, barnepsykiater på dypt vann",
@@ -4618,7 +4644,7 @@
 },
 {
 "id": "insomnia",
-"rank": 81,
+"rank": 82,
 "title": "Insomnia",
 "season": 1,
 "hook": "Vicky McClure, søvnløs advokat mister grepet",
@@ -4632,7 +4658,7 @@
 },
 {
 "id": "themadness",
-"rank": 82,
+"rank": 83,
 "title": "The Madness",
 "season": 1,
 "hook": "Colman Domingo, anklaget for drap",
@@ -4646,7 +4672,7 @@
 },
 {
 "id": "ladyinthelake",
-"rank": 83,
+"rank": 84,
 "title": "Lady in the Lake",
 "season": 1,
 "hook": "Natalie Portman, drap i Baltimore",
@@ -4660,7 +4686,7 @@
 },
 {
 "id": "echo",
-"rank": 84,
+"rank": 85,
 "title": "Echo",
 "season": 1,
 "hook": "Alaqua Cox, hevn i Oklahoma",
@@ -4777,20 +4803,6 @@
 ]
 },
 {
-"title": "The Devil's Hour",
-"season": 3,
-"hook": "Jessica Raine, marerittaktige syner",
-"service": "Prime Video",
-"genre": "Skrekk",
-"verified": true,
-"id": "thedevilshour",
-"rank": 8,
-"added": "2026-12-26",
-"services": [
-"Prime Video"
-]
-},
-{
 "title": "The Boroughs",
 "season": 1,
 "hook": "Pensjonister mot overnaturlig trussel",
@@ -4798,7 +4810,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "theboroughs",
-"rank": 9,
+"rank": 8,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -4812,7 +4824,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "americanhorrorstory",
-"rank": 10,
+"rank": 9,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -4826,7 +4838,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "trustmethefalseprophet",
-"rank": 11,
+"rank": 10,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -4840,7 +4852,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "themurderofjonbentramsey",
-"rank": 12,
+"rank": 11,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -4854,7 +4866,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "theidahomurderscollegenightmare",
-"rank": 13,
+"rank": 12,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -4868,7 +4880,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "deathofthepastorswife",
-"rank": 14,
+"rank": 13,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -4882,7 +4894,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "believeme",
-"rank": 15,
+"rank": 14,
 "added": "2026-12-26",
 "services": [
 "TV 2 Play"
@@ -4896,7 +4908,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "murder101",
-"rank": 16,
+"rank": 15,
 "added": "2026-12-26",
 "services": [
 "Prime Video"
@@ -4910,7 +4922,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "akillerstory",
-"rank": 17,
+"rank": 16,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -4924,7 +4936,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "monsterthelizziebordenstory",
-"rank": 18,
+"rank": 17,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -4938,7 +4950,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "lostwomenofalaska",
-"rank": 19,
+"rank": 18,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -4952,7 +4964,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "takennataleeholloway",
-"rank": 20,
+"rank": 19,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -4966,7 +4978,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "friendslikethesethemurderofskylarneese",
-"rank": 21,
+"rank": 20,
 "added": "2026-12-26"
 },
 {
@@ -4977,7 +4989,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "thebeauty",
-"rank": 22,
+"rank": 21,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -4991,7 +5003,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "bringmethebeautiesamodelcult",
-"rank": 23,
+"rank": 22,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -5005,7 +5017,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "somethingverybadisgoingtohappen",
-"rank": 24,
+"rank": 23,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5019,7 +5031,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "unmaskingamonsteraileenwuornos",
-"rank": 25,
+"rank": 24,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -5033,7 +5045,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "shouldimarryamurderer",
-"rank": 26,
+"rank": 25,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5047,7 +5059,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thepetcemeterymurdersaghoststory",
-"rank": 27,
+"rank": 26,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -5061,7 +5073,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "twistedyoga",
-"rank": 28,
+"rank": 27,
 "added": "2026-12-26",
 "services": [
 "Apple TV"
@@ -5075,7 +5087,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "murderinglitterballcity",
-"rank": 29,
+"rank": 28,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -5089,7 +5101,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thetrialsofkarenread",
-"rank": 30,
+"rank": 29,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5103,7 +5115,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thewitness",
-"rank": 31,
+"rank": 30,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5117,7 +5129,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "below",
-"rank": 32,
+"rank": 31,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5131,7 +5143,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thealtruists",
-"rank": 33,
+"rank": 32,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5145,7 +5157,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "michaeljacksontheverdict",
-"rank": 34,
+"rank": 33,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5159,7 +5171,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "onenightinidahocatchingakiller",
-"rank": 35,
+"rank": 34,
 "added": "2026-12-26"
 }
 ]
@@ -5200,33 +5212,6 @@
 ]
 },
 {
-"title": "Alien: Earth",
-"season": 2,
-"hook": "Sydney Chandler, romvesener på jorda",
-"service": "Disney+",
-"genre": "Skrekk",
-"verified": true,
-"premiere": "2027, dato ikke satt",
-"id": "alienearth",
-"rank": 3,
-"added": "2026-12-26",
-"services": [
-"Disney+"
-]
-},
-{
-"title": "Ascension",
-"season": 1,
-"hook": "Caitríona Balfe, mystisk sekt",
-"service": "Apple TV",
-"genre": "Skrekk",
-"verified": false,
-"premiere": "2027, dato ikke satt",
-"id": "ascension",
-"rank": 4,
-"added": "2026-12-26"
-},
-{
 "title": "The Scream Murder: A True Teen Horror Story",
 "season": 1,
 "hook": "Cassie Jo Stoddart, drept 2006",
@@ -5235,7 +5220,7 @@
 "verified": true,
 "premiere": "11. februar 2027",
 "id": "thescreammurderatrueteenhorrorstory",
-"rank": 5,
+"rank": 3,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5250,7 +5235,7 @@
 "verified": false,
 "premiere": "2027, dato ikke satt",
 "id": "guiltycreatures",
-"rank": 6,
+"rank": 4,
 "added": "2026-12-26"
 },
 {
@@ -5262,7 +5247,7 @@
 "verified": false,
 "premiere": "2027, dato ikke satt",
 "id": "fearnot",
-"rank": 7,
+"rank": 5,
 "added": "2026-12-26"
 },
 {
@@ -5274,7 +5259,7 @@
 "verified": false,
 "premiere": "6. januar 2027",
 "id": "thebodyatthemansion",
-"rank": 8,
+"rank": 6,
 "added": "2026-12-26"
 },
 {
@@ -5286,7 +5271,7 @@
 "verified": false,
 "premiere": "14. januar 2027",
 "id": "thepalladinofileswithronanfarrow",
-"rank": 9,
+"rank": 7,
 "added": "2026-12-26"
 },
 {
@@ -5298,7 +5283,7 @@
 "verified": false,
 "premiere": "6. januar 2027",
 "id": "vanityfairnotorious",
-"rank": 10,
+"rank": 8,
 "added": "2026-12-26"
 },
 {
@@ -5310,7 +5295,7 @@
 "verified": false,
 "premiere": "2027, dato ikke satt",
 "id": "lovetrappedthecaseoflauraowens",
-"rank": 11,
+"rank": 9,
 "added": "2026-12-26"
 },
 {
@@ -5322,7 +5307,7 @@
 "verified": false,
 "premiere": "2027, dato ikke satt",
 "id": "thetrialofmaviseccleston",
-"rank": 12,
+"rank": 10,
 "added": "2026-12-26"
 }
 ]
@@ -5332,20 +5317,6 @@
 "seeded": "2026-12-26",
 "items": [
 {
-"id": "strangerthings",
-"title": "Stranger Things",
-"season": 5,
-"hook": "Millie Bobby Brown, siste kamp mot Upside Down",
-"service": "Netflix",
-"genre": "Skrekk",
-"verified": true,
-"added": "2026-12-26",
-"rank": 1,
-"services": [
-"Netflix"
-]
-},
-{
 "title": "IT: Welcome to Derry",
 "season": 1,
 "hook": "Forhistorien til klovnen Pennywise",
@@ -5353,7 +5324,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "itwelcometoderry",
-"rank": 2,
+"rank": 1,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -5367,7 +5338,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "deathbylightning",
-"rank": 3,
+"rank": 2,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5381,7 +5352,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanmanhuntosamabinladen",
-"rank": 4,
+"rank": 3,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5395,7 +5366,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "yellowjackets",
-"rank": 5,
+"rank": 4,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -5409,24 +5380,10 @@
 "genre": "True crime",
 "verified": true,
 "id": "devilindisguisejohnwaynegacy",
-"rank": 6,
+"rank": 5,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
-]
-},
-{
-"title": "Alien: Earth",
-"season": 1,
-"hook": "Romvesener styrter på jorda",
-"service": "Disney+",
-"genre": "Skrekk",
-"verified": true,
-"id": "alienearth",
-"rank": 7,
-"added": "2026-12-26",
-"services": [
-"Disney+"
 ]
 },
 {
@@ -5437,7 +5394,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "devilinthefamilythefallofrubyfranke",
-"rank": 8,
+"rank": 6,
 "added": "2026-12-26",
 "services": [
 "NRK TV"
@@ -5451,7 +5408,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "lockerbieasearchfortruth",
-"rank": 9,
+"rank": 7,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -5465,7 +5422,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "toxictown",
-"rank": 10,
+"rank": 8,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5479,7 +5436,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanmanhuntojsimpson",
-"rank": 11,
+"rank": 9,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5493,7 +5450,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanmurdergabbypetito",
-"rank": 12,
+"rank": 10,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5507,7 +5464,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "gonegirlsthelongislandserialkiller",
-"rank": 13,
+"rank": 11,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5521,7 +5478,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "applecidervinegar",
-"rank": 14,
+"rank": 12,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5535,7 +5492,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "murdaughdeathinthefamily",
-"rank": 15,
+"rank": 13,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5549,7 +5506,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "attackonlondonhuntingthe77bombers",
-"rank": 16,
+"rank": 14,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5563,7 +5520,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thefoxhollowmurdersplaygroundofaserialkiller",
-"rank": 17,
+"rank": 15,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5577,7 +5534,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "stalkingsamantha13yearsofterror",
-"rank": 18,
+"rank": 16,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5591,7 +5548,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "amybradleyismissing",
-"rank": 19,
+"rank": 17,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5605,7 +5562,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "scamanda",
-"rank": 20,
+"rank": 18,
 "added": "2026-12-26"
 },
 {
@@ -5616,7 +5573,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "conversationswithakillerthesonofsamtapes",
-"rank": 21,
+"rank": 19,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5630,7 +5587,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "seancombsthereckoning",
-"rank": 22,
+"rank": 20,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5644,7 +5601,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "monstertheedgeinstory",
-"rank": 23,
+"rank": 21,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5658,7 +5615,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "fredandrosewestabritishhorrorstory",
-"rank": 24,
+"rank": 22,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5672,7 +5629,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "suspecttheshootingofjeancharlesdemenezes",
-"rank": 25,
+"rank": 23,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5686,7 +5643,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "themortician",
-"rank": 26,
+"rank": 24,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -5700,7 +5657,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "spyhigh",
-"rank": 27,
+"rank": 25,
 "added": "2026-12-26",
 "services": [
 "Prime Video"
@@ -5714,7 +5671,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "coldcasethetylenolmurders",
-"rank": 28,
+"rank": 26,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5728,7 +5685,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "loveconrevenge",
-"rank": 29,
+"rank": 27,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5742,7 +5699,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "goodamericanfamily",
-"rank": 30,
+"rank": 28,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5756,7 +5713,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "badinfluencethedarksideofkidfluencing",
-"rank": 31,
+"rank": 29,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5770,7 +5727,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "theyogurtshopmurders",
-"rank": 32,
+"rank": 30,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -5784,7 +5741,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thetwistedtaleofamandaknox",
-"rank": 33,
+"rank": 31,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5798,24 +5755,10 @@
 "genre": "True crime",
 "verified": true,
 "id": "smoke",
-"rank": 34,
+"rank": 32,
 "added": "2026-12-26",
 "services": [
 "Apple TV"
-]
-},
-{
-"title": "The Rig",
-"season": 2,
-"hook": "Ukjent trussel fra havdypet",
-"service": "Prime Video",
-"genre": "Skrekk",
-"verified": true,
-"id": "therig",
-"rank": 35,
-"added": "2026-12-26",
-"services": [
-"Prime Video"
 ]
 },
 {
@@ -5826,7 +5769,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "onenightinidahothecollegemurders",
-"rank": 36,
+"rank": 33,
 "added": "2026-12-26"
 },
 {
@@ -5837,7 +5780,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "lockerbiethebombingofpanam103",
-"rank": 37,
+"rank": 34,
 "added": "2026-12-26"
 }
 ]
@@ -5947,20 +5890,6 @@
 ]
 },
 {
-"title": "The Devil's Hour",
-"season": 2,
-"hook": "Peter Capaldi og marerittene klokken 03.33",
-"service": "Prime Video",
-"genre": "Skrekk",
-"verified": true,
-"id": "thedevilshour",
-"rank": 8,
-"added": "2026-12-26",
-"services": [
-"Prime Video"
-]
-},
-{
 "title": "Quiet on Set: The Dark Side of Kids TV",
 "season": 1,
 "hook": "Overgrep bak barne-TV",
@@ -5968,7 +5897,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "quietonsetthedarksideofkidstv",
-"rank": 9,
+"rank": 8,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -5982,7 +5911,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "underthebridge",
-"rank": 10,
+"rank": 9,
 "added": "2026-12-26",
 "services": [
 "Viaplay"
@@ -5996,7 +5925,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "intothefirethelostdaughter",
-"rank": 11,
+"rank": 10,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6010,7 +5939,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "griselda",
-"rank": 12,
+"rank": 11,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6024,7 +5953,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "americanhorrorstory",
-"rank": 13,
+"rank": 12,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -6038,7 +5967,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "theprogramconscultsandkidnapping",
-"rank": 14,
+"rank": 13,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6052,7 +5981,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thisisthezodiacspeaking",
-"rank": 15,
+"rank": 14,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6066,7 +5995,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "worstroommateever",
-"rank": 16,
+"rank": 15,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6080,7 +6009,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "fightnightthemilliondollarheist",
-"rank": 17,
+"rank": 16,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -6094,7 +6023,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "mastermindtothinklikeakiller",
-"rank": 18,
+"rank": 17,
 "added": "2026-12-26"
 },
 {
@@ -6105,7 +6034,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "cultmassacreonedayinjonestown",
-"rank": 19,
+"rank": 18,
 "added": "2026-12-26",
 "services": [
 "NRK TV"
@@ -6119,7 +6048,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "chimpcrazy",
-"rank": 20,
+"rank": 19,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -6133,7 +6062,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "manhunt",
-"rank": 21,
+"rank": 20,
 "added": "2026-12-26",
 "services": [
 "Apple TV"
@@ -6147,7 +6076,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americansportsstoryaaronhernandez",
-"rank": 22,
+"rank": 21,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -6161,24 +6090,10 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanconspiracytheoctopusmurders",
-"rank": 23,
+"rank": 22,
 "added": "2026-12-26",
 "services": [
 "Netflix"
-]
-},
-{
-"title": "Constellation",
-"season": 1,
-"hook": "Noomi Rapace og skremmende hendelser etter romferd",
-"service": "Apple TV",
-"genre": "Skrekk",
-"verified": true,
-"id": "constellation",
-"rank": 24,
-"added": "2026-12-26",
-"services": [
-"Apple TV"
 ]
 },
 {
@@ -6189,7 +6104,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "breathoffire",
-"rank": 25,
+"rank": 23,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -6203,7 +6118,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "monstersthelyleanderikmenendezstory",
-"rank": 26,
+"rank": 24,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6217,7 +6132,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "themanwith1000kids",
-"rank": 27,
+"rank": 25,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6231,7 +6146,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "dirtypoptheboybandscam",
-"rank": 28,
+"rank": 26,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6245,7 +6160,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "hysteria",
-"rank": 29,
+"rank": 27,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -6259,7 +6174,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thetruthaboutjim",
-"rank": 30,
+"rank": 28,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -6273,7 +6188,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "before",
-"rank": 31,
+"rank": 29,
 "added": "2026-12-26",
 "services": [
 "Apple TV"
@@ -6287,7 +6202,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "dancingforthedevilthe7mtiktokcult",
-"rank": 32,
+"rank": 30,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6301,7 +6216,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "grotesquerie",
-"rank": 33,
+"rank": 31,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -6315,7 +6230,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "teacup",
-"rank": 34,
+"rank": 32,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -6329,7 +6244,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "thesynanonfix",
-"rank": 35,
+"rank": 33,
 "added": "2026-12-26"
 },
 {
@@ -6340,7 +6255,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "ashleymadisonsexliesandscandal",
-"rank": 36,
+"rank": 34,
 "added": "2026-12-26"
 },
 {
@@ -6351,7 +6266,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "homicidenewyork",
-"rank": 37,
+"rank": 35,
 "added": "2026-12-26"
 },
 {
@@ -6362,7 +6277,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "homicidelosangeles",
-"rank": 38,
+"rank": 36,
 "added": "2026-12-26"
 }
 ]

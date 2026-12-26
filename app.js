@@ -29,7 +29,23 @@ function everything(){
     .map(function(o,i){return Object.assign({},o.r,{id:norm(o.r.title),rank:i+1})});
   return {updated:updated,seeded:seeded,items:items};
 }
-function current(){return !LISTS?null:S.view==="alle"?everything():yearList(S.view)}
+function current(){return !LISTS?null:S.view==="alle"?everything():S.view==="gys"?horrorList():yearList(S.view)}
+// Bare grøsserne, fra alle år.
+function horrorList(){
+  var best={},seeded="",updated="";
+  ["y2015","y2024","y2025","topp","y2027"].forEach(function(y,n){
+    var d=LISTS["s_"+y];if(!d)return;
+    if(y!=="y2027"){seeded=d.seeded;updated=d.updated}
+    d.items.forEach(function(r){
+      if(r.genre!=="Skrekk")return;
+      var k=norm(r.title),old=best[k],p=(r.rank-.5)/d.items.length;
+      best[k]={r:r,n:n,p:old?Math.min(old.p,p):p};
+    });
+  });
+  var items=Object.keys(best).map(function(k){return best[k]}).sort(function(a,b){return a.p-b.p||b.n-a.n})
+    .map(function(o,i){return Object.assign({},o.r,{id:norm(o.r.title),rank:i+1})});
+  return {updated:updated,seeded:seeded,items:items};
+}
 function yearList(view){
   var d=LISTS[view],m=member(),x=LISTS["s_"+view];
   if(!d||!m||!m.horror||!x)return d;
@@ -45,7 +61,7 @@ function yearList(view){
   });
   return {updated:d.updated,seeded:d.seeded,items:items};
 }
-function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"?600:S.view==="y2015"?150:120):[]}
+function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"||S.view==="gys"?600:S.view==="y2015"?150:120):[]}
 function own(){return marks[S.prof]||(marks[S.prof]={})}
 /* Felles gjelder også for begge profilene. Fra profilene går det bare til Felles når begge har merket
    den «Sett», eller begge «Vil se». Ingenting kopieres i databasen; det regnes ut ved visning. */
@@ -92,6 +108,7 @@ function tabs(){
   var profs=[["felles","Felles"]].concat(members.map(function(x){return [x.profile,x.name]}));
   if(!profs.some(function(p){return p[0]===S.prof}))S.prof="felles";
   if(S.view==="mine"&&S.prof!=="a")S.view="topp";
+  if(S.view==="gys"&&!(member()&&member().horror))S.view="topp";
   if(S.htab==="kansellert"||S.htab==="underveis")S.htab="alle";
   var m=S.view==="mine";
   document.body.classList.toggle("locked",!!db&&!me);
@@ -99,6 +116,7 @@ function tabs(){
   $("profiles").hidden=!me;
   var views=[["alle","Alle år"],["y2015","2015–23"],["y2024","2024"],["y2025","2025"],["topp","2026"],["y2027","2027"]];
   if(S.prof==="a")views.push(["mine","Mine serier"]);
+  if(member()&&member().horror)views.push(["gys","Grøsser"]);
   buttons("views",views,"view");
   buttons("tabs",m?[["alle","Alle"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"]]:[["alle","Alle"],["usett","Ikke sett"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"],["ny","Nye"]],m?"htab":"tab");
   $("genre").hidden=$("service").hidden=$("sort").hidden=m;
