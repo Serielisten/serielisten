@@ -85,7 +85,7 @@ li,li.h{grid-template-columns:104px minmax(0,1fr);gap:12px}
 #views button:nth-child(7){flex-basis:100%}
 
 /* Hvem har sett serien */
-.who{display:inline-flex;gap:4px;margin-left:8px;vertical-align:middle}
+.who{display:flex;gap:4px;margin:5px 0 2px}
 .who span{width:20px;height:20px;border-radius:5px;background:#8a8d96;color:#fff;font-size:12px;font-weight:700;line-height:20px;text-align:center;opacity:.55}
 .who span.on{background:#1f9d55;opacity:1}
 li.seen .who{opacity:1}
