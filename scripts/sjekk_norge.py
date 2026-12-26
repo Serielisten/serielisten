@@ -34,6 +34,8 @@ ALIAS = {"Criminal Minds: Evolution": "Criminal Minds", "True Detective: Night C
          "Strike: The Running Grave": "Strike", "Strike: The Ink Black Heart": "Strike",
          "Monsters: Lyle and Erik Menendez": "Monster", "The Twelve: Cape Rock Killer": "The Twelve", "Them: The Scare": "Them"}
 
+OLD = set()
+
 def tidy(found):
     main_ = [n for n in MAIN if n in found]           # de vanlige tjenestene foran; Strim o.l. bare når ingen av dem har serien
     return main_ or found
@@ -45,7 +47,7 @@ def lookup(item):
     same = [s for s in res if norm(s["name"]) == norm(q) or norm(s["original_name"]) == norm(q)]
     today = datetime.date.today().isoformat()                 # engelsk, sendt, og mest kjent av dem med samme navn
     same.sort(key=lambda s: (s["original_language"] == "en", (s.get("first_air_date") or "9") <= today, s.get("popularity", 0)), reverse=True)
-    if season == 1:
+    if season == 1 and item not in OLD:          # gjelder ikke 2015–2023-listene
         same = [x for x in same if (x.get("first_air_date") or "9") >= "2023"]
     if not same:
         return item, None
@@ -66,6 +68,7 @@ def lookup(item):
 def main():
     lists = json.load(open("data/lists.json", encoding="utf-8"))
     wanted = sorted({(r["title"], r["season"]) for l in lists.values() for r in l["items"]})
+    OLD.update((r["title"], r["season"]) for k, l in lists.items() if k.endswith("y2015") for r in l["items"])
     with ThreadPoolExecutor(6) as ex:
         found = dict(ex.map(lookup, wanted))
     missing, unmatched = set(), set()

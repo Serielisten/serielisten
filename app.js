@@ -45,7 +45,7 @@ function yearList(view){
   });
   return {updated:d.updated,seeded:d.seeded,items:items};
 }
-function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,400):[]}
+function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"?400:100):[]}
 function own(){return marks[S.prof]||(marks[S.prof]={})}
 /* Felles gjelder også for begge profilene. Fra profilene går det bare til Felles når begge har merket
    den «Sett», eller begge «Vil se». Ingenting kopieres i databasen; det regnes ut ved visning. */
@@ -97,7 +97,7 @@ function tabs(){
   document.body.classList.toggle("locked",!!db&&!me);
   buttons("profiles",profs,"prof");
   $("profiles").hidden=!me;
-  var views=[["alle","Alle år"],["y2024","2024"],["y2025","2025"],["topp","2026"],["y2027","2027"]];
+  var views=[["alle","Alle år"],["y2015","2015–23"],["y2024","2024"],["y2025","2025"],["topp","2026"],["y2027","2027"]];
   if(S.prof==="a")views.push(["mine","Mine serier"]);
   buttons("views",views,"view");
   buttons("tabs",m?[["alle","Alle"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"]]:[["alle","Alle"],["usett","Ikke sett"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"],["ny","Nye"]],m?"htab":"tab");
@@ -223,7 +223,7 @@ function progress(box,title,h,eps){
 }
 function listed(title){
   var k=norm(title),hit=null;
-  ["y2024","y2025","topp","y2027","s_y2024","s_y2025","s_topp","s_y2027"].forEach(function(n){
+  ["y2015","y2024","y2025","topp","y2027","s_y2015","s_y2024","s_y2025","s_topp","s_y2027"].forEach(function(n){
     ((LISTS&&LISTS[n]||{}).items||[]).forEach(function(r){if(norm(r.title)===k&&(!hit||r.season>hit.season))hit=r});
   });
   return hit;

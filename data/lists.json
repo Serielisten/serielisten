@@ -596,6 +596,20 @@
 ]
 },
 {
+"id": "walking-dead-dead-city-s3",
+"rank": 41,
+"title": "The Walking Dead: Dead City",
+"season": 3,
+"hook": "Maggie og Negan i et zombiefylt Manhattan",
+"service": "Disney+",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
 "title": "The Terminal List",
 "season": 2,
 "hook": "Chris Pratt, Navy SEAL",
@@ -603,7 +617,7 @@
 "genre": "Action",
 "verified": true,
 "query": "the terminal list",
-"rank": 41,
+"rank": 42,
 "added": "2026-12-25",
 "id": "the-terminal-list",
 "services": [
@@ -618,7 +632,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "yellowjackets",
-"rank": 42,
+"rank": 43,
 "added": "2026-12-25",
 "id": "yellowjackets",
 "services": [
@@ -633,7 +647,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "steal 2026",
-"rank": 43,
+"rank": 44,
 "added": "2026-12-25",
 "id": "steal",
 "services": [
@@ -648,7 +662,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "below 2026",
-"rank": 44,
+"rank": 45,
 "added": "2026-12-25",
 "id": "below",
 "services": [
@@ -663,7 +677,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "nocturne 2026",
-"rank": 45,
+"rank": 46,
 "added": "2026-12-25",
 "id": "nocturne",
 "services": [
@@ -678,7 +692,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "hijack",
-"rank": 46,
+"rank": 47,
 "added": "2026-12-25",
 "id": "hijack",
 "services": [
@@ -693,7 +707,7 @@
 "genre": "Sci-fi",
 "verified": true,
 "query": "blade runner 2099",
-"rank": 47,
+"rank": 48,
 "added": "2026-12-25",
 "id": "blade-runner-2099",
 "services": [
@@ -708,7 +722,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "nemesis 2026",
-"rank": 48,
+"rank": 49,
 "added": "2026-12-25",
 "id": "nemesis",
 "services": [
@@ -723,7 +737,7 @@
 "genre": "Sci-fi",
 "verified": true,
 "query": "strange new worlds",
-"rank": 49,
+"rank": 50,
 "added": "2026-12-25",
 "id": "star-trek-strange-new-worlds",
 "services": [
@@ -738,7 +752,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "cape fear 2026",
-"rank": 50,
+"rank": 51,
 "added": "2026-12-25",
 "id": "cape-fear",
 "services": [
@@ -753,7 +767,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "cross 2024",
-"rank": 51,
+"rank": 52,
 "added": "2026-12-25",
 "id": "cross",
 "services": [
@@ -768,7 +782,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "run away 2026",
-"rank": 52,
+"rank": 53,
 "added": "2026-12-25",
 "id": "run-away",
 "services": [
@@ -783,7 +797,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "his and hers 2026",
-"rank": 53,
+"rank": 54,
 "added": "2026-12-25",
 "id": "his-hers",
 "services": [
@@ -798,7 +812,7 @@
 "genre": "Action",
 "verified": true,
 "query": "man on fire 2026",
-"rank": 54,
+"rank": 55,
 "added": "2026-12-25",
 "id": "man-on-fire",
 "services": [
@@ -813,7 +827,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "imperfect women",
-"rank": 55,
+"rank": 56,
 "added": "2026-12-25",
 "id": "imperfect-women",
 "services": [
@@ -828,7 +842,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "The Capture",
-"rank": 56,
+"rank": 57,
 "added": "2026-12-25",
 "id": "the-capture",
 "services": [
@@ -844,7 +858,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "The Lincoln Lawyer",
-"rank": 57,
+"rank": 58,
 "added": "2026-12-25",
 "id": "the-lincoln-lawyer",
 "services": [
@@ -859,7 +873,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "The Witness",
-"rank": 58,
+"rank": 59,
 "added": "2026-12-25",
 "id": "the-witness",
 "services": [
@@ -874,7 +888,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "A Thousand Blows",
-"rank": 59,
+"rank": 60,
 "added": "2026-12-25",
 "id": "a-thousand-blows",
 "services": [
@@ -889,7 +903,7 @@
 "genre": "Action",
 "verified": true,
 "query": "Spider-Noir",
-"rank": 60,
+"rank": 61,
 "added": "2026-12-25",
 "id": "spider-noir",
 "services": [
@@ -904,13 +918,13 @@
 "genre": "Krim",
 "verified": false,
 "query": "Mistenkt (Gone)",
-"rank": 61,
+"rank": 62,
 "added": "2026-12-25",
 "id": "mistenkt-gone"
 },
 {
 "id": "mayfair-witches-s3",
-"rank": 62,
+"rank": 63,
 "title": "Mayfair Witches",
 "season": 3,
 "hook": "Heksefamilien Mayfair i New Orleans",
@@ -930,7 +944,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "War",
-"rank": 63,
+"rank": 64,
 "added": "2026-12-25",
 "id": "war",
 "services": [
@@ -945,7 +959,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "The Devil's Hour",
-"rank": 64,
+"rank": 65,
 "added": "2026-12-25",
 "id": "the-devil-s-hour",
 "services": [
@@ -960,7 +974,7 @@
 "genre": "Sci-fi",
 "verified": true,
 "query": "VisionQuest",
-"rank": 65,
+"rank": 66,
 "added": "2026-12-25",
 "id": "visionquest",
 "services": [
@@ -975,7 +989,7 @@
 "genre": "Sci-fi",
 "verified": true,
 "query": "The Testaments",
-"rank": 66,
+"rank": 67,
 "added": "2026-12-25",
 "id": "the-testaments",
 "services": [
@@ -990,7 +1004,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "Half Man",
-"rank": 67,
+"rank": 68,
 "added": "2026-12-25",
 "id": "half-man",
 "services": [
@@ -1005,7 +1019,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Vigil",
-"rank": 68,
+"rank": 69,
 "added": "2026-12-25",
 "id": "vigil",
 "services": [
@@ -1014,7 +1028,7 @@
 },
 {
 "id": "the-lord-of-the-rings-the-rings-of-power-s3",
-"rank": 69,
+"rank": 70,
 "title": "The Lord of the Rings: The Rings of Power",
 "season": 3,
 "hook": "Krigen om ringene tilspisser seg",
@@ -1034,7 +1048,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Blue Lights",
-"rank": 70,
+"rank": 71,
 "added": "2026-12-25",
 "id": "blue-lights",
 "services": [
@@ -1049,7 +1063,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "This City Is Ours",
-"rank": 71,
+"rank": 72,
 "added": "2026-12-25",
 "id": "this-city-is-ours",
 "services": [
@@ -1064,7 +1078,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "Secret Service",
-"rank": 72,
+"rank": 73,
 "added": "2026-12-25",
 "id": "secret-service",
 "services": [
@@ -1079,7 +1093,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "12 12 12",
-"rank": 73,
+"rank": 74,
 "added": "2026-12-25",
 "id": "12-12-12",
 "services": [
@@ -1094,7 +1108,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Shetland",
-"rank": 74,
+"rank": 75,
 "added": "2026-12-25",
 "id": "shetland",
 "services": [
@@ -1109,7 +1123,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Strike: The Running Grave",
-"rank": 75,
+"rank": 76,
 "added": "2026-12-25",
 "id": "strike-the-running-grave",
 "services": [
@@ -1124,7 +1138,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "The Blame",
-"rank": 76,
+"rank": 77,
 "added": "2026-12-25",
 "id": "the-blame",
 "services": [
@@ -1139,7 +1153,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Will Trent",
-"rank": 77,
+"rank": 78,
 "added": "2026-12-25",
 "id": "will-trent",
 "services": [
@@ -1155,7 +1169,7 @@
 "genre": "Sci-fi",
 "verified": true,
 "query": "The Copenhagen Test",
-"rank": 78,
+"rank": 79,
 "added": "2026-12-25",
 "id": "the-copenhagen-test",
 "services": [
@@ -1170,7 +1184,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Agatha Christie's Seven Dials",
-"rank": 79,
+"rank": 80,
 "added": "2026-12-25",
 "id": "agatha-christie-s-seven-dials",
 "services": [
@@ -1185,7 +1199,7 @@
 "genre": "Sci-fi",
 "verified": true,
 "query": "The Beauty",
-"rank": 80,
+"rank": 81,
 "added": "2026-12-25",
 "id": "the-beauty",
 "services": [
@@ -1200,7 +1214,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Scarpetta",
-"rank": 81,
+"rank": 82,
 "added": "2026-12-25",
 "id": "scarpetta",
 "services": [
@@ -1215,7 +1229,7 @@
 "genre": "Spenning",
 "verified": false,
 "query": "The Nest",
-"rank": 82,
+"rank": 83,
 "added": "2026-12-25",
 "id": "the-nest"
 },
@@ -1227,7 +1241,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Patience",
-"rank": 83,
+"rank": 84,
 "added": "2026-12-25",
 "id": "patience",
 "services": [
@@ -1242,7 +1256,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Lynley",
-"rank": 84,
+"rank": 85,
 "added": "2026-12-25",
 "id": "lynley",
 "services": [
@@ -1257,7 +1271,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Criminal Minds: Evolution",
-"rank": 85,
+"rank": 86,
 "added": "2026-12-25",
 "id": "criminal-minds-evolution",
 "services": [
@@ -1272,7 +1286,7 @@
 "genre": "Action",
 "verified": true,
 "query": "Tracker",
-"rank": 86,
+"rank": 87,
 "added": "2026-12-25",
 "id": "tracker",
 "services": [
@@ -1287,7 +1301,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "I Will Find You",
-"rank": 87,
+"rank": 88,
 "added": "2026-12-25",
 "id": "i-will-find-you",
 "services": [
@@ -1302,7 +1316,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "Unchosen",
-"rank": 88,
+"rank": 89,
 "added": "2026-12-25",
 "id": "unchosen",
 "services": [
@@ -1317,7 +1331,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "56 Days",
-"rank": 89,
+"rank": 90,
 "added": "2026-12-25",
 "id": "56-days",
 "services": [
@@ -1332,7 +1346,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "The Murder of JonBenét Ramsey",
-"rank": 90,
+"rank": 91,
 "added": "2026-12-25",
 "id": "the-murder-of-jonben-t-ramsey",
 "services": [
@@ -1347,7 +1361,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Monster: The Lizzie Borden Story",
-"rank": 91,
+"rank": 92,
 "added": "2026-12-25",
 "id": "monster-the-lizzie-borden-story",
 "services": [
@@ -1362,7 +1376,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "Frisco King",
-"rank": 92,
+"rank": 93,
 "added": "2026-12-25",
 "id": "frisco-king",
 "services": [
@@ -1377,7 +1391,7 @@
 "genre": "Action",
 "verified": true,
 "query": "Kill Jackie",
-"rank": 93,
+"rank": 94,
 "added": "2026-12-25",
 "id": "kill-jackie",
 "services": [
@@ -1392,7 +1406,7 @@
 "genre": "Spenning",
 "verified": true,
 "query": "Vanished",
-"rank": 94,
+"rank": 95,
 "added": "2026-12-25",
 "id": "vanished",
 "services": [
@@ -1407,7 +1421,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "M.I.A.",
-"rank": 95,
+"rank": 96,
 "added": "2026-12-25",
 "id": "m-i-a",
 "services": [
@@ -1422,7 +1436,7 @@
 "genre": "Action",
 "verified": true,
 "query": "Prisoner",
-"rank": 96,
+"rank": 97,
 "added": "2026-12-25",
 "id": "prisoner",
 "services": [
@@ -1431,7 +1445,7 @@
 },
 {
 "id": "yaga-s1",
-"rank": 97,
+"rank": 98,
 "title": "YAGA",
 "season": 1,
 "hook": "Mørk thriller bygget på sagnet om heksen Baba Jaga",
@@ -1451,7 +1465,7 @@
 "genre": "Krim",
 "verified": true,
 "query": "The Twelve: Cape Rock Killer",
-"rank": 98,
+"rank": 99,
 "added": "2026-12-25",
 "id": "the-twelve-cape-rock-killer",
 "services": [
@@ -1466,97 +1480,11 @@
 "genre": "Krim",
 "verified": true,
 "query": "Human Error",
-"rank": 99,
+"rank": 100,
 "added": "2026-12-25",
 "id": "human-error",
 "services": [
 "Strim"
-]
-},
-{
-"title": "The Assassin",
-"season": 1,
-"hook": "Keeley Hawes, pensjonert leiemorder",
-"service": "TV 2 Play",
-"genre": "Action",
-"verified": true,
-"query": "The Assassin",
-"rank": 100,
-"added": "2026-12-25",
-"id": "the-assassin",
-"services": [
-"TV 2 Play"
-]
-},
-{
-"title": "Body in the Lake",
-"season": 1,
-"hook": "Britisk krim, lik i innsjøen",
-"service": "TV 2 Play",
-"genre": "Krim",
-"verified": false,
-"query": "Body in the Lake",
-"rank": 101,
-"added": "2026-12-25",
-"id": "body-in-the-lake"
-},
-{
-"title": "Citadel",
-"season": 2,
-"hook": "Richard Madden, spioner uten hukommelse",
-"service": "Prime Video",
-"genre": "Action",
-"verified": true,
-"query": "Citadel",
-"rank": 102,
-"added": "2026-12-25",
-"id": "citadel",
-"services": [
-"Prime Video"
-]
-},
-{
-"title": "The Last Thing He Told Me",
-"season": 2,
-"hook": "Jennifer Garner, ektemann på rømmen",
-"service": "Apple TV",
-"genre": "Spenning",
-"verified": true,
-"query": "The Last Thing He Told Me",
-"rank": 103,
-"added": "2026-12-25",
-"id": "the-last-thing-he-told-me",
-"services": [
-"Apple TV"
-]
-},
-{
-"title": "Memory of a Killer",
-"season": 1,
-"hook": "Patrick Dempsey, leiemorder med demens",
-"service": "TV 2 Play",
-"genre": "Spenning",
-"verified": true,
-"query": "Memory of a Killer",
-"rank": 104,
-"added": "2026-12-25",
-"id": "memory-of-a-killer",
-"services": [
-"TV 2 Play"
-]
-},
-{
-"id": "undersaltmarsh",
-"rank": 105,
-"title": "Under Salt Marsh",
-"season": 1,
-"hook": "Kelly Reilly, drap i walisisk kystby",
-"service": "SkyShowtime",
-"genre": "Krim",
-"verified": true,
-"added": "2026-12-25",
-"services": [
-"SkyShowtime"
 ]
 }
 ]
@@ -1710,8 +1638,23 @@
 ]
 },
 {
-"id": "lineofduty",
+"title": "The Walking Dead: Daryl Dixon",
+"season": 4,
+"hook": "Norman Reedus, siste sesong",
+"service": "Disney+",
+"genre": "Action",
+"verified": true,
+"premiere": "21. februar 2027",
+"id": "thewalkingdeaddaryldixon",
 "rank": 11,
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "lineofduty",
+"rank": 12,
 "title": "Line of Duty",
 "season": 7,
 "hook": "Martin Compston, korrupsjonsjegerne tilbake",
@@ -1726,7 +1669,7 @@
 },
 {
 "id": "daredevilbornagain",
-"rank": 12,
+"rank": 13,
 "title": "Daredevil: Born Again",
 "season": 3,
 "hook": "Charlie Cox, blind advokat",
@@ -1741,7 +1684,7 @@
 },
 {
 "id": "alienearth",
-"rank": 13,
+"rank": 14,
 "title": "Alien: Earth",
 "season": 2,
 "hook": "Sydney Chandler, romvesener på jorda",
@@ -1756,7 +1699,7 @@
 },
 {
 "id": "landman",
-"rank": 14,
+"rank": 15,
 "title": "Landman",
 "season": 3,
 "hook": "Billy Bob Thornton, oljekrig",
@@ -1771,7 +1714,7 @@
 },
 {
 "id": "mobland",
-"rank": 15,
+"rank": 16,
 "title": "MobLand",
 "season": 3,
 "hook": "Tom Hardy, mafiafikser",
@@ -1786,7 +1729,7 @@
 },
 {
 "id": "paradise",
-"rank": 16,
+"rank": 17,
 "title": "Paradise",
 "season": 3,
 "hook": "Sterling K. Brown, siste sesong",
@@ -1801,7 +1744,7 @@
 },
 {
 "id": "thewantedman",
-"rank": 17,
+"rank": 18,
 "title": "The Wanted Man",
 "season": 1,
 "hook": "Hugh Laurie, fengslet gangsterboss",
@@ -1813,7 +1756,7 @@
 },
 {
 "id": "presumedinnocent",
-"rank": 18,
+"rank": 19,
 "title": "Presumed Innocent",
 "season": 2,
 "hook": "Rachel Brosnahan, ny drapssak",
@@ -1828,7 +1771,7 @@
 },
 {
 "id": "thechain",
-"rank": 19,
+"rank": 20,
 "title": "The Chain",
 "season": 1,
 "hook": "Jodie Comer, kidnappet datter",
@@ -1840,7 +1783,7 @@
 },
 {
 "id": "deptq",
-"rank": 20,
+"rank": 21,
 "title": "Dept. Q",
 "season": 2,
 "hook": "Matthew Goode, gamle saker",
@@ -1855,7 +1798,7 @@
 },
 {
 "id": "thetwin",
-"rank": 21,
+"rank": 22,
 "title": "The Twin",
 "season": 1,
 "hook": "Jamie Dornan, dobbeltrolle",
@@ -1867,7 +1810,7 @@
 },
 {
 "id": "thesavant",
-"rank": 22,
+"rank": 23,
 "title": "The Savant",
 "season": 1,
 "hook": "Jessica Chastain, jakter ekstremister",
@@ -1879,7 +1822,7 @@
 },
 {
 "id": "thewoods",
-"rank": 23,
+"rank": 24,
 "title": "The Woods",
 "season": 1,
 "hook": "Michelle Keegan, Harlan Coben-mysterium",
@@ -1891,7 +1834,7 @@
 },
 {
 "id": "untamed",
-"rank": 24,
+"rank": 25,
 "title": "Untamed",
 "season": 2,
 "hook": "Eric Bana, drap i villmarken",
@@ -1906,7 +1849,7 @@
 },
 {
 "id": "ahsoka-s2",
-"rank": 25,
+"rank": 26,
 "title": "Ahsoka",
 "season": 2,
 "hook": "Jedien Ahsoka i Star Wars-universet",
@@ -1918,7 +1861,7 @@
 },
 {
 "id": "thelordsday",
-"rank": 26,
+"rank": 27,
 "title": "The Lords' Day",
 "season": 1,
 "hook": "Damson Idris, beleiret parlament",
@@ -1930,7 +1873,7 @@
 },
 {
 "id": "forallmankind",
-"rank": 27,
+"rank": 28,
 "title": "For All Mankind",
 "season": 6,
 "hook": "Edi Gathegi, siste romkappløp",
@@ -1945,7 +1888,7 @@
 },
 {
 "id": "myronbolitar",
-"rank": 28,
+"rank": 29,
 "title": "Myron Bolitar",
 "season": 1,
 "hook": "KJ Apa, Harlan Coben-krim",
@@ -1957,7 +1900,7 @@
 },
 {
 "id": "maya",
-"rank": 29,
+"rank": 30,
 "title": "Maya",
 "season": 1,
 "hook": "Bella Ramsey, britisk thriller",
@@ -1969,7 +1912,7 @@
 },
 {
 "id": "ballard",
-"rank": 30,
+"rank": 31,
 "title": "Ballard",
 "season": 2,
 "hook": "Maggie Q, uløste drap",
@@ -1984,7 +1927,7 @@
 },
 {
 "id": "willtrent",
-"rank": 31,
+"rank": 32,
 "title": "Will Trent",
 "season": 5,
 "hook": "Ramón Rodríguez, skarpsynt etterforsker",
@@ -2000,7 +1943,7 @@
 },
 {
 "id": "tracker",
-"rank": 32,
+"rank": 33,
 "title": "Tracker",
 "season": 4,
 "hook": "Justin Hartley, finner savnede",
@@ -2015,7 +1958,7 @@
 },
 {
 "id": "therookienorth",
-"rank": 33,
+"rank": 34,
 "title": "The Rookie: North",
 "season": 1,
 "hook": "Jay Ellis, ny politiserie",
@@ -2027,7 +1970,7 @@
 },
 {
 "id": "vought-rising-s1",
-"rank": 34,
+"rank": 35,
 "title": "Vought Rising",
 "season": 1,
 "hook": "Forløper til The Boys, lagt til 1950-tallet",
@@ -2039,7 +1982,7 @@
 },
 {
 "id": "kennedy-s1",
-"rank": 35,
+"rank": 36,
 "title": "Kennedy",
 "season": 1,
 "hook": "Kennedy-familiens vei til makten",
@@ -2248,8 +2191,22 @@
 ]
 },
 {
-"id": "daredevilbornagain",
+"title": "The Walking Dead: Dead City",
+"season": 2,
+"hook": "Maggie og Negan i Manhattan",
+"service": "Disney+",
+"genre": "Action",
+"verified": true,
+"id": "thewalkingdeaddeadcity",
 "rank": 15,
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "daredevilbornagain",
+"rank": 16,
 "title": "Daredevil: Born Again",
 "season": 1,
 "hook": "Charlie Cox, blind advokat",
@@ -2263,7 +2220,7 @@
 },
 {
 "id": "paradise",
-"rank": 16,
+"rank": 17,
 "title": "Paradise",
 "season": 1,
 "hook": "Sterling K. Brown, presidentens livvakt",
@@ -2277,7 +2234,7 @@
 },
 {
 "id": "thiscityisours",
-"rank": 17,
+"rank": 18,
 "title": "This City Is Ours",
 "season": 1,
 "hook": "Sean Bean, gangsterarv i Liverpool",
@@ -2291,7 +2248,7 @@
 },
 {
 "id": "reacher",
-"rank": 18,
+"rank": 19,
 "title": "Reacher",
 "season": 3,
 "hook": "Alan Ritchson, eksmilitær",
@@ -2305,7 +2262,7 @@
 },
 {
 "id": "thebeastinme",
-"rank": 19,
+"rank": 20,
 "title": "The Beast in Me",
 "season": 1,
 "hook": "Claire Danes, mistenkelig nabo",
@@ -2319,7 +2276,7 @@
 },
 {
 "id": "athousandblows",
-"rank": 20,
+"rank": 21,
 "title": "A Thousand Blows",
 "season": 1,
 "hook": "Stephen Graham, boksing og tyveri i London",
@@ -2333,7 +2290,7 @@
 },
 {
 "id": "darkwinds",
-"rank": 21,
+"rank": 22,
 "title": "Dark Winds",
 "season": 3,
 "hook": "Zahn McClarnon, navajo-politi",
@@ -2347,7 +2304,7 @@
 },
 {
 "id": "the-witcher-s4",
-"rank": 22,
+"rank": 23,
 "title": "The Witcher",
 "season": 4,
 "hook": "Monsterjegeren Geralt, nå spilt av Liam Hemsworth",
@@ -2361,7 +2318,7 @@
 },
 {
 "id": "blackmirror",
-"rank": 23,
+"rank": 24,
 "title": "Black Mirror",
 "season": 7,
 "hook": "Antologi om teknologi",
@@ -2375,7 +2332,7 @@
 },
 {
 "id": "suspecttheshootingofjeancharlesdemenezes",
-"rank": 24,
+"rank": 25,
 "title": "Suspect: The Shooting of Jean Charles de Menezes",
 "season": 1,
 "hook": "Edison Alcaide, politiets fatale feil",
@@ -2389,7 +2346,7 @@
 },
 {
 "id": "mobland",
-"rank": 25,
+"rank": 26,
 "title": "MobLand",
 "season": 1,
 "hook": "Tom Hardy, mafiafikser",
@@ -2403,7 +2360,7 @@
 },
 {
 "id": "sas-rogue-heroes-s2",
-"rank": 26,
+"rank": 27,
 "title": "SAS Rogue Heroes",
 "season": 2,
 "hook": "Britiske spesialsoldater i Italia under andre verdenskrig",
@@ -2417,7 +2374,7 @@
 },
 {
 "id": "the-sandman-s2",
-"rank": 27,
+"rank": 28,
 "title": "The Sandman",
 "season": 2,
 "hook": "Drømmenes herre i siste sesong",
@@ -2431,7 +2388,7 @@
 },
 {
 "id": "unforgotten",
-"rank": 28,
+"rank": 29,
 "title": "Unforgotten",
 "season": 6,
 "hook": "Sinéad Keenan, gamle drapssaker",
@@ -2445,7 +2402,7 @@
 },
 {
 "id": "allherfault",
-"rank": 29,
+"rank": 30,
 "title": "All Her Fault",
 "season": 1,
 "hook": "Sarah Snook, sønnen forsvinner",
@@ -2458,8 +2415,22 @@
 ]
 },
 {
+"title": "The Walking Dead: Daryl Dixon",
+"season": 3,
+"hook": "Daryl og Carol på vei hjem",
+"service": "Disney+",
+"genre": "Action",
+"verified": true,
+"id": "thewalkingdeaddaryldixon",
+"rank": 31,
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
+},
+{
 "id": "the-gilded-age-s3",
-"rank": 30,
+"rank": 32,
 "title": "The Gilded Age",
 "season": 3,
 "hook": "Rikdom og maktspill i New York på 1880-tallet",
@@ -2473,7 +2444,7 @@
 },
 {
 "id": "billy-the-kid-s3",
-"rank": 31,
+"rank": 33,
 "title": "Billy the Kid",
 "season": 3,
 "hook": "Den beryktede revolvermannen i Det ville vesten",
@@ -2487,7 +2458,7 @@
 },
 {
 "id": "americanprimeval",
-"rank": 32,
+"rank": 34,
 "title": "American Primeval",
 "season": 1,
 "hook": "Taylor Kitsch, brutal kamp i Vesten",
@@ -2501,7 +2472,7 @@
 },
 {
 "id": "devilindisguisejohnwaynegacy",
-"rank": 33,
+"rank": 35,
 "title": "Devil in Disguise: John Wayne Gacy",
 "season": 1,
 "hook": "Michael Chernus, seriemorderen Gacy",
@@ -2515,7 +2486,7 @@
 },
 {
 "id": "landman",
-"rank": 34,
+"rank": 36,
 "title": "Landman",
 "season": 2,
 "hook": "Billy Bob Thornton, oljebransjen i Texas",
@@ -2529,7 +2500,7 @@
 },
 {
 "id": "1923",
-"rank": 35,
+"rank": 37,
 "title": "1923",
 "season": 2,
 "hook": "Harrison Ford, familien forsvarer ranchen",
@@ -2543,7 +2514,7 @@
 },
 {
 "id": "dexterresurrection",
-"rank": 36,
+"rank": 38,
 "title": "Dexter: Resurrection",
 "season": 1,
 "hook": "Michael C. Hall, seriemorder",
@@ -2557,7 +2528,7 @@
 },
 {
 "id": "duster",
-"rank": 37,
+"rank": 39,
 "title": "Duster",
 "season": 1,
 "hook": "Josh Holloway, sjåfør for gangstere",
@@ -2571,7 +2542,7 @@
 },
 {
 "id": "the-wheel-of-time-s3",
-"rank": 38,
+"rank": 40,
 "title": "The Wheel of Time",
 "season": 3,
 "hook": "Kampen om verdens skjebne; avlyst etter denne sesongen",
@@ -2585,7 +2556,7 @@
 },
 {
 "id": "dopethief",
-"rank": 39,
+"rank": 41,
 "title": "Dope Thief",
 "season": 1,
 "hook": "Brian Tyree Henry, falske narkoagenter",
@@ -2599,7 +2570,7 @@
 },
 {
 "id": "thehandmaidstale",
-"rank": 40,
+"rank": 42,
 "title": "The Handmaid's Tale",
 "season": 6,
 "hook": "Elisabeth Moss, oppgjøret med Gilead",
@@ -2616,7 +2587,7 @@
 },
 {
 "id": "house-of-guinness-s1",
-"rank": 41,
+"rank": 43,
 "title": "House of Guinness",
 "season": 1,
 "hook": "Arvestrid i bryggerifamilien på 1860-tallet",
@@ -2630,7 +2601,7 @@
 },
 {
 "id": "blackrabbit",
-"rank": 42,
+"rank": 44,
 "title": "Black Rabbit",
 "season": 1,
 "hook": "Jude Law, brødre i trøbbel",
@@ -2644,7 +2615,7 @@
 },
 {
 "id": "genv",
-"rank": 43,
+"rank": 45,
 "title": "Gen V",
 "season": 2,
 "hook": "Jaz Sinclair, mørke hemmeligheter på superskole",
@@ -2658,7 +2629,7 @@
 },
 {
 "id": "monstertheedgeinstory",
-"rank": 44,
+"rank": 46,
 "title": "Monster: The Ed Gein Story",
 "season": 3,
 "hook": "Charlie Hunnam, seriemorder",
@@ -2672,7 +2643,7 @@
 },
 {
 "id": "startrekstrangenewworlds",
-"rank": 45,
+"rank": 47,
 "title": "Star Trek: Strange New Worlds",
 "season": 3,
 "hook": "Anson Mount, kaptein Pike",
@@ -2686,7 +2657,7 @@
 },
 {
 "id": "lockerbiethebombingofpanam103",
-"rank": 46,
+"rank": 48,
 "title": "Lockerbie: The Bombing of Pan Am 103",
 "season": 1,
 "hook": "Connor Swindells, etterforskningen av bomben",
@@ -2697,7 +2668,7 @@
 },
 {
 "id": "willtrent",
-"rank": 47,
+"rank": 49,
 "title": "Will Trent",
 "season": 3,
 "hook": "Ramón Rodríguez, etterforsker i Atlanta",
@@ -2711,7 +2682,7 @@
 },
 {
 "id": "downcemeteryroad",
-"rank": 48,
+"rank": 50,
 "title": "Down Cemetery Road",
 "season": 1,
 "hook": "Emma Thompson, privatdetektiv",
@@ -2725,7 +2696,7 @@
 },
 {
 "id": "shetland",
-"rank": 49,
+"rank": 51,
 "title": "Shetland",
 "season": 10,
 "hook": "Ashley Jensen, drap på øyene",
@@ -2739,7 +2710,7 @@
 },
 {
 "id": "tulsaking",
-"rank": 50,
+"rank": 52,
 "title": "Tulsa King",
 "season": 3,
 "hook": "Sylvester Stallone, mafiaboss",
@@ -2753,7 +2724,7 @@
 },
 {
 "id": "spartacus-house-of-ashur-s1",
-"rank": 51,
+"rank": 53,
 "title": "Spartacus: House of Ashur",
 "season": 1,
 "hook": "Brutal gladiatorserie i det gamle Roma",
@@ -2767,7 +2738,7 @@
 },
 {
 "id": "lockerbieasearchfortruth",
-"rank": 52,
+"rank": 54,
 "title": "Lockerbie: A Search for Truth",
 "season": 1,
 "hook": "Colin Firth, far søker sannheten",
@@ -2781,7 +2752,7 @@
 },
 {
 "id": "mayfair-witches-s2",
-"rank": 53,
+"rank": 55,
 "title": "Mayfair Witches",
 "season": 2,
 "hook": "Lege oppdager at hun tilhører en slekt av hekser",
@@ -2795,7 +2766,7 @@
 },
 {
 "id": "smoke",
-"rank": 54,
+"rank": 56,
 "title": "Smoke",
 "season": 1,
 "hook": "Taron Egerton, jakt på brannstiftere",
@@ -2809,7 +2780,7 @@
 },
 {
 "id": "longbrightriver",
-"rank": 55,
+"rank": 57,
 "title": "Long Bright River",
 "season": 1,
 "hook": "Amanda Seyfried, politi i Philadelphia",
@@ -2823,7 +2794,7 @@
 },
 {
 "id": "thegirlfriend",
-"rank": 56,
+"rank": 58,
 "title": "The Girlfriend",
 "season": 1,
 "hook": "Robin Wright, mor mot svigerdatter",
@@ -2837,7 +2808,7 @@
 },
 {
 "id": "foundation",
-"rank": 57,
+"rank": 59,
 "title": "Foundation",
 "season": 3,
 "hook": "Jared Harris, imperiets fall",
@@ -2851,7 +2822,7 @@
 },
 {
 "id": "criminalmindsevolution",
-"rank": 58,
+"rank": 60,
 "title": "Criminal Minds: Evolution",
 "season": 18,
 "hook": "Joe Mantegna, FBI-profilerere",
@@ -2865,7 +2836,7 @@
 },
 {
 "id": "king-conqueror-s1",
-"rank": 59,
+"rank": 61,
 "title": "King & Conqueror",
 "season": 1,
 "hook": "Veien til slaget ved Hastings i 1066",
@@ -2879,7 +2850,7 @@
 },
 {
 "id": "yellowjackets",
-"rank": 60,
+"rank": 62,
 "title": "Yellowjackets",
 "season": 3,
 "hook": "Melanie Lynskey, fortiden innhenter",
@@ -2893,7 +2864,7 @@
 },
 {
 "id": "the-narrow-road-to-the-deep-north-s1",
-"rank": 61,
+"rank": 63,
 "title": "The Narrow Road to the Deep North",
 "season": 1,
 "hook": "Krigsfange på Burmajernbanen",
@@ -2907,7 +2878,7 @@
 },
 {
 "id": "thenightagent",
-"rank": 62,
+"rank": 64,
 "title": "The Night Agent",
 "season": 2,
 "hook": "Gabriel Basso, FBI-agent",
@@ -2921,7 +2892,7 @@
 },
 {
 "id": "thewaterfront",
-"rank": 63,
+"rank": 65,
 "title": "The Waterfront",
 "season": 1,
 "hook": "Holt McCallany, familie med skitne penger",
@@ -2935,7 +2906,7 @@
 },
 {
 "id": "mayorofkingstown",
-"rank": 64,
+"rank": 66,
 "title": "Mayor of Kingstown",
 "season": 4,
 "hook": "Jeremy Renner, fengselsby",
@@ -2949,7 +2920,7 @@
 },
 {
 "id": "you",
-"rank": 65,
+"rank": 67,
 "title": "You",
 "season": 5,
 "hook": "Penn Badgley, forfører og morder",
@@ -2963,7 +2934,7 @@
 },
 {
 "id": "ballard",
-"rank": 66,
+"rank": 68,
 "title": "Ballard",
 "season": 1,
 "hook": "Maggie Q, uløste saker i LA",
@@ -2977,7 +2948,7 @@
 },
 {
 "id": "therecruit",
-"rank": 67,
+"rank": 69,
 "title": "The Recruit",
 "season": 2,
 "hook": "Noah Centineo, ung CIA-advokat",
@@ -2991,7 +2962,7 @@
 },
 {
 "id": "thehuntingwives",
-"rank": 68,
+"rank": 70,
 "title": "The Hunting Wives",
 "season": 1,
 "hook": "Malin Åkerman, rike fruer i Texas",
@@ -3005,7 +2976,7 @@
 },
 {
 "id": "theterminallistdarkwolf",
-"rank": 69,
+"rank": 71,
 "title": "The Terminal List: Dark Wolf",
 "season": 1,
 "hook": "Taylor Kitsch, soldat blir agent",
@@ -3019,7 +2990,7 @@
 },
 {
 "id": "wayward",
-"rank": 70,
+"rank": 72,
 "title": "Wayward",
 "season": 1,
 "hook": "Toni Collette, skole med mørk side",
@@ -3033,7 +3004,7 @@
 },
 {
 "id": "murdaughdeathinthefamily",
-"rank": 71,
+"rank": 73,
 "title": "Murdaugh: Death in the Family",
 "season": 1,
 "hook": "Jason Clarke, advokatdynasti faller",
@@ -3047,7 +3018,7 @@
 },
 {
 "id": "thetwistedtaleofamandaknox",
-"rank": 72,
+"rank": 74,
 "title": "The Twisted Tale of Amanda Knox",
 "season": 1,
 "hook": "Grace Van Patten, drapssaken i Italia",
@@ -3061,7 +3032,7 @@
 },
 {
 "id": "hostage",
-"rank": 73,
+"rank": 75,
 "title": "Hostage",
 "season": 1,
 "hook": "Suranne Jones, statsminister presses",
@@ -3075,7 +3046,7 @@
 },
 {
 "id": "untamed",
-"rank": 74,
+"rank": 76,
 "title": "Untamed",
 "season": 1,
 "hook": "Eric Bana, drap i nasjonalparken",
@@ -3089,7 +3060,7 @@
 },
 {
 "id": "therig",
-"rank": 75,
+"rank": 77,
 "title": "The Rig",
 "season": 2,
 "hook": "Iain Glen, ukjent kraft på havet",
@@ -3103,7 +3074,7 @@
 },
 {
 "id": "zeroday",
-"rank": 76,
+"rank": 78,
 "title": "Zero Day",
 "season": 1,
 "hook": "Robert De Niro, dataangrep på USA",
@@ -3117,7 +3088,7 @@
 },
 {
 "id": "911",
-"rank": 77,
+"rank": 79,
 "title": "9-1-1",
 "season": 8,
 "hook": "Angela Bassett, nødetatene i Los Angeles",
@@ -3131,7 +3102,7 @@
 },
 {
 "id": "oncall",
-"rank": 78,
+"rank": 80,
 "title": "On Call",
 "season": 1,
 "hook": "Troian Bellisario, patrulje i Long Beach",
@@ -3145,7 +3116,7 @@
 },
 {
 "id": "thebettersister",
-"rank": 79,
+"rank": 81,
 "title": "The Better Sister",
 "season": 1,
 "hook": "Jessica Biel, søstre og et drap",
@@ -3159,7 +3130,7 @@
 },
 {
 "id": "thesurvivors",
-"rank": 80,
+"rank": 82,
 "title": "The Survivors",
 "season": 1,
 "hook": "Charlie Vickers, drap i kystby",
@@ -3173,7 +3144,7 @@
 },
 {
 "id": "missingyou",
-"rank": 81,
+"rank": 83,
 "title": "Missing You",
 "season": 1,
 "hook": "Rosalind Eleazar, eksen dukker opp på datingapp",
@@ -3187,7 +3158,7 @@
 },
 {
 "id": "invasion",
-"rank": 82,
+"rank": 84,
 "title": "Invasion",
 "season": 3,
 "hook": "Golshifteh Farahani, romvesenangrep",
@@ -3201,7 +3172,7 @@
 },
 {
 "id": "surface",
-"rank": 83,
+"rank": 85,
 "title": "Surface",
 "season": 2,
 "hook": "Gugu Mbatha-Raw, jakt på egen fortid",
@@ -3215,7 +3186,7 @@
 },
 {
 "id": "malice",
-"rank": 84,
+"rank": 86,
 "title": "Malice",
 "season": 1,
 "hook": "Jack Whitehall, barnevakt med hevnplan",
@@ -3229,7 +3200,7 @@
 },
 {
 "id": "theirisaffair",
-"rank": 85,
+"rank": 87,
 "title": "The Iris Affair",
 "season": 1,
 "hook": "Niamh Algar, kodeknekker på flukt",
@@ -3243,7 +3214,7 @@
 },
 {
 "id": "thestolengirl",
-"rank": 86,
+"rank": 88,
 "title": "The Stolen Girl",
 "season": 1,
 "hook": "Denise Gough, datteren forsvinner",
@@ -3257,7 +3228,7 @@
 },
 {
 "id": "nineperfectstrangers",
-"rank": 87,
+"rank": 89,
 "title": "Nine Perfect Strangers",
 "season": 2,
 "hook": "Nicole Kidman, mystisk kuropphold",
@@ -3271,7 +3242,7 @@
 },
 {
 "id": "atomic",
-"rank": 88,
+"rank": 90,
 "title": "Atomic",
 "season": 1,
 "hook": "Alfie Allen, uran på avveie i ørkenen",
@@ -3285,7 +3256,7 @@
 },
 {
 "id": "lazarus",
-"rank": 89,
+"rank": 91,
 "title": "Lazarus",
 "season": 1,
 "hook": "Sam Claflin, Harlan Coben-mysterium",
@@ -3299,7 +3270,7 @@
 },
 {
 "id": "happyface",
-"rank": 90,
+"rank": 92,
 "title": "Happy Face",
 "season": 1,
 "hook": "Annaleigh Ashford, datter av seriemorder",
@@ -3313,7 +3284,7 @@
 },
 {
 "id": "thelastfrontier",
-"rank": 91,
+"rank": 93,
 "title": "The Last Frontier",
 "season": 1,
 "hook": "Jason Clarke, fanger løs i Alaska",
@@ -3327,7 +3298,7 @@
 },
 {
 "id": "littledisasters",
-"rank": 92,
+"rank": 94,
 "title": "Little Disasters",
 "season": 1,
 "hook": "Diane Kruger, skadet baby og mistanke",
@@ -3341,7 +3312,7 @@
 },
 {
 "id": "goodamericanfamily",
-"rank": 93,
+"rank": 95,
 "title": "Good American Family",
 "season": 1,
 "hook": "Ellen Pompeo, omstridt adopsjon",
@@ -3355,7 +3326,7 @@
 },
 {
 "id": "theabandons",
-"rank": 94,
+"rank": 96,
 "title": "The Abandons",
 "season": 1,
 "hook": "Lena Headey, to familier i krig",
@@ -3369,7 +3340,7 @@
 },
 {
 "id": "ironheart",
-"rank": 95,
+"rank": 97,
 "title": "Ironheart",
 "season": 1,
 "hook": "Dominique Thorne, ung oppfinner i rustning",
@@ -3383,7 +3354,7 @@
 },
 {
 "id": "911nashville",
-"rank": 96,
+"rank": 98,
 "title": "9-1-1: Nashville",
 "season": 1,
 "hook": "Chris O'Donnell, redningsmannskap i Nashville",
@@ -3397,7 +3368,7 @@
 },
 {
 "id": "butterfly",
-"rank": 97,
+"rank": 99,
 "title": "Butterfly",
 "season": 1,
 "hook": "Daniel Dae Kim, eksagent og datter",
@@ -3411,7 +3382,7 @@
 },
 {
 "id": "primetarget",
-"rank": 98,
+"rank": 100,
 "title": "Prime Target",
 "season": 1,
 "hook": "Leo Woodall, matematiker på flukt",
@@ -3421,20 +3392,6 @@
 "added": "2026-12-25",
 "services": [
 "Apple TV"
-]
-},
-{
-"id": "countdown",
-"rank": 99,
-"title": "Countdown",
-"season": 1,
-"hook": "Jensen Ackles, spesialenhet i LA",
-"service": "Prime Video",
-"genre": "Action",
-"verified": true,
-"added": "2026-12-25",
-"services": [
-"Prime Video"
 ]
 }
 ]
@@ -3794,8 +3751,36 @@
 ]
 },
 {
-"id": "sherwood",
+"id": "walking-dead-ones-who-live-s1",
 "rank": 26,
+"title": "The Walking Dead: The Ones Who Live",
+"season": 1,
+"hook": "Rick og Michonne finner tilbake til hverandre",
+"service": "Disney+",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
+"title": "The Walking Dead: Daryl Dixon",
+"season": 2,
+"hook": "Daryl og Carol i Frankrike",
+"service": "Disney+",
+"genre": "Action",
+"verified": true,
+"id": "thewalkingdeaddaryldixon",
+"rank": 27,
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "sherwood",
+"rank": 28,
 "title": "Sherwood",
 "season": 2,
 "hook": "David Morrissey, drap splitter gruveby",
@@ -3809,7 +3794,7 @@
 },
 {
 "id": "criminalrecord",
-"rank": 27,
+"rank": 29,
 "title": "Criminal Record",
 "season": 1,
 "hook": "Peter Capaldi, London-politi",
@@ -3823,7 +3808,7 @@
 },
 {
 "id": "mastersoftheair",
-"rank": 28,
+"rank": 30,
 "title": "Masters of the Air",
 "season": 1,
 "hook": "Austin Butler, bombefly i krigen",
@@ -3837,7 +3822,7 @@
 },
 {
 "id": "getmillieblack",
-"rank": 29,
+"rank": 31,
 "title": "Get Millie Black",
 "season": 1,
 "hook": "Tamara Lawrance, etterforsker på Jamaica",
@@ -3851,7 +3836,7 @@
 },
 {
 "id": "lioness",
-"rank": 30,
+"rank": 32,
 "title": "Lioness",
 "season": 2,
 "hook": "Zoe Saldaña, CIA-infiltratører",
@@ -3865,7 +3850,7 @@
 },
 {
 "id": "manhunt",
-"rank": 31,
+"rank": 33,
 "title": "Manhunt",
 "season": 1,
 "hook": "Tobias Menzies, jakten på Lincolns morder",
@@ -3879,7 +3864,7 @@
 },
 {
 "id": "interview-with-the-vampire-s2",
-"rank": 32,
+"rank": 34,
 "title": "Interview with the Vampire",
 "season": 2,
 "hook": "Vampyren Louis forteller livshistorien sin",
@@ -3893,7 +3878,7 @@
 },
 {
 "id": "theagency",
-"rank": 33,
+"rank": 35,
 "title": "The Agency",
 "season": 1,
 "hook": "Michael Fassbender, CIA",
@@ -3907,7 +3892,7 @@
 },
 {
 "id": "sugar",
-"rank": 34,
+"rank": 36,
 "title": "Sugar",
 "season": 1,
 "hook": "Colin Farrell, privatdetektiv",
@@ -3921,7 +3906,7 @@
 },
 {
 "id": "vikings-valhalla-s3",
-"rank": 35,
+"rank": 37,
 "title": "Vikings: Valhalla",
 "season": 3,
 "hook": "Vikingene hundre år etter Ragnar Lodbrok",
@@ -3935,7 +3920,7 @@
 },
 {
 "id": "thelincolnlawyer",
-"rank": 36,
+"rank": 38,
 "title": "The Lincoln Lawyer",
 "season": 3,
 "hook": "Manuel Garcia-Rulfo, advokat fra baksetet",
@@ -3949,7 +3934,7 @@
 },
 {
 "id": "we-were-the-lucky-ones-s1",
-"rank": 37,
+"rank": 39,
 "title": "We Were the Lucky Ones",
 "season": 1,
 "hook": "Jødisk familie på flukt under andre verdenskrig",
@@ -3963,7 +3948,7 @@
 },
 {
 "id": "the-new-look-s1",
-"rank": 38,
+"rank": 40,
 "title": "The New Look",
 "season": 1,
 "hook": "Christian Dior og Coco Chanel under okkupasjonen av Paris",
@@ -3977,7 +3962,7 @@
 },
 {
 "id": "wolf-hall-s2",
-"rank": 39,
+"rank": 41,
 "title": "Wolf Hall",
 "season": 2,
 "hook": "Thomas Cromwells fall ved Henrik 8.s hoff",
@@ -3991,7 +3976,7 @@
 },
 {
 "id": "underthebridge",
-"rank": 40,
+"rank": 42,
 "title": "Under the Bridge",
 "season": 1,
 "hook": "Riley Keough, drap på ungjente",
@@ -4005,7 +3990,7 @@
 },
 {
 "id": "dexteroriginalsin",
-"rank": 41,
+"rank": 43,
 "title": "Dexter: Original Sin",
 "season": 1,
 "hook": "Patrick Gibson, den unge Dexter",
@@ -4019,7 +4004,7 @@
 },
 {
 "id": "mayorofkingstown",
-"rank": 42,
+"rank": 44,
 "title": "Mayor of Kingstown",
 "season": 3,
 "hook": "Jeremy Renner, fengselsby",
@@ -4033,7 +4018,7 @@
 },
 {
 "id": "striketheinkblackheart",
-"rank": 43,
+"rank": 45,
 "title": "Strike: The Ink Black Heart",
 "season": 6,
 "hook": "Tom Burke, privatetterforsker i nettjungelen",
@@ -4047,7 +4032,7 @@
 },
 {
 "id": "from",
-"rank": 44,
+"rank": 46,
 "title": "From",
 "season": 3,
 "hook": "Harold Perrineau, byen ingen kan forlate",
@@ -4062,7 +4047,7 @@
 },
 {
 "id": "franklin-s1",
-"rank": 45,
+"rank": 47,
 "title": "Franklin",
 "season": 1,
 "hook": "Michael Douglas som Benjamin Franklin på hemmelig oppdrag i Frankrike",
@@ -4076,7 +4061,7 @@
 },
 {
 "id": "cross",
-"rank": 46,
+"rank": 48,
 "title": "Cross",
 "season": 1,
 "hook": "Aldis Hodge, drapsetterforsker",
@@ -4090,7 +4075,7 @@
 },
 {
 "id": "fightnightthemilliondollarheist",
-"rank": 47,
+"rank": 49,
 "title": "Fight Night: The Million Dollar Heist",
 "season": 1,
 "hook": "Kevin Hart, ran etter Ali-kampen",
@@ -4104,7 +4089,7 @@
 },
 {
 "id": "criminalmindsevolution",
-"rank": 48,
+"rank": 50,
 "title": "Criminal Minds: Evolution",
 "season": 17,
 "hook": "Joe Mantegna, FBI-profilerere",
@@ -4118,7 +4103,7 @@
 },
 {
 "id": "monsterslyleanderikmenendez",
-"rank": 49,
+"rank": 51,
 "title": "Monsters: Lyle and Erik Menendez",
 "season": 2,
 "hook": "Cooper Koch, brødre dreper foreldre",
@@ -4132,7 +4117,7 @@
 },
 {
 "id": "tracker",
-"rank": 50,
+"rank": 52,
 "title": "Tracker",
 "season": 1,
 "hook": "Justin Hartley, sporer opp savnede",
@@ -4146,7 +4131,7 @@
 },
 {
 "id": "rebus",
-"rank": 51,
+"rank": 53,
 "title": "Rebus",
 "season": 1,
 "hook": "Richard Rankin, politimann i Edinburgh",
@@ -4157,7 +4142,7 @@
 },
 {
 "id": "the-lord-of-the-rings-the-rings-of-power-s2",
-"rank": 52,
+"rank": 54,
 "title": "The Lord of the Rings: The Rings of Power",
 "season": 2,
 "hook": "Sauron bygger makt i Midgards andre tidsalder",
@@ -4171,7 +4156,7 @@
 },
 {
 "id": "yellowstone",
-"rank": 53,
+"rank": 55,
 "title": "Yellowstone",
 "season": 5,
 "hook": "Kelly Reilly, krigen om ranchen",
@@ -4185,7 +4170,7 @@
 },
 {
 "id": "duneprophecy",
-"rank": 54,
+"rank": 56,
 "title": "Dune: Prophecy",
 "season": 1,
 "hook": "Emily Watson, mektig søsterorden",
@@ -4199,7 +4184,7 @@
 },
 {
 "id": "disclaimer",
-"rank": 55,
+"rank": 57,
 "title": "Disclaimer",
 "season": 1,
 "hook": "Cate Blanchett, hemmelighet avsløres",
@@ -4213,7 +4198,7 @@
 },
 {
 "id": "shardlake",
-"rank": 56,
+"rank": 58,
 "title": "Shardlake",
 "season": 1,
 "hook": "Arthur Hughes, drap i Tudor-England",
@@ -4227,7 +4212,7 @@
 },
 {
 "id": "evil",
-"rank": 57,
+"rank": 59,
 "title": "Evil",
 "season": 4,
 "hook": "Katja Herbers, mystiske saker",
@@ -4241,7 +4226,7 @@
 },
 {
 "id": "mary-george-s1",
-"rank": 58,
+"rank": 60,
 "title": "Mary & George",
 "season": 1,
 "hook": "Intriger ved det engelske hoffet på 1600-tallet",
@@ -4255,7 +4240,7 @@
 },
 {
 "id": "themadness",
-"rank": 59,
+"rank": 61,
 "title": "The Madness",
 "season": 1,
 "hook": "Colman Domingo, anklaget for drap",
@@ -4269,7 +4254,7 @@
 },
 {
 "id": "echo",
-"rank": 60,
+"rank": 62,
 "title": "Echo",
 "season": 1,
 "hook": "Alaqua Cox, hevn i Oklahoma",
@@ -4283,7 +4268,7 @@
 },
 {
 "id": "startrekdiscovery",
-"rank": 61,
+"rank": 63,
 "title": "Star Trek: Discovery",
 "season": 5,
 "hook": "Sonequa Martin-Green, siste ferd i verdensrommet",
@@ -4297,7 +4282,7 @@
 },
 {
 "id": "911",
-"rank": 62,
+"rank": 64,
 "title": "9-1-1",
 "season": 7,
 "hook": "Angela Bassett, nødetatene i Los Angeles",
@@ -4311,7 +4296,7 @@
 },
 {
 "id": "sealteam",
-"rank": 63,
+"rank": 65,
 "title": "SEAL Team",
 "season": 7,
 "hook": "David Boreanaz, siste oppdrag",
@@ -4326,7 +4311,7 @@
 },
 {
 "id": "foolmeonce",
-"rank": 64,
+"rank": 66,
 "title": "Fool Me Once",
 "season": 1,
 "hook": "Michelle Keegan, død mann på overvåkningskamera",
@@ -4340,7 +4325,7 @@
 },
 {
 "id": "sexybeast",
-"rank": 65,
+"rank": 67,
 "title": "Sexy Beast",
 "season": 1,
 "hook": "James McArdle, ran i London på 90-tallet",
@@ -4354,7 +4339,7 @@
 },
 {
 "id": "the-umbrella-academy-s4",
-"rank": 66,
+"rank": 68,
 "title": "The Umbrella Academy",
 "season": 4,
 "hook": "Siste runde for søsknene med overnaturlige evner",
@@ -4368,7 +4353,7 @@
 },
 {
 "id": "territory",
-"rank": 67,
+"rank": 69,
 "title": "Territory",
 "season": 1,
 "hook": "Anna Torv, maktkamp på kvegfarm",
@@ -4382,7 +4367,7 @@
 },
 {
 "id": "theperfectcouple",
-"rank": 68,
+"rank": 70,
 "title": "The Perfect Couple",
 "season": 1,
 "hook": "Nicole Kidman, lik i bryllupet",
@@ -4396,7 +4381,7 @@
 },
 {
 "id": "constellation",
-"rank": 69,
+"rank": 71,
 "title": "Constellation",
 "season": 1,
 "hook": "Noomi Rapace, ulykke i rommet",
@@ -4410,7 +4395,7 @@
 },
 {
 "id": "a-gentleman-in-moscow-s1",
-"rank": 70,
+"rank": 72,
 "title": "A Gentleman in Moscow",
 "season": 1,
 "hook": "Russisk greve i husarrest på et hotell etter revolusjonen",
@@ -4424,7 +4409,7 @@
 },
 {
 "id": "eric",
-"rank": 71,
+"rank": 73,
 "title": "Eric",
 "season": 1,
 "hook": "Benedict Cumberbatch, sønnen forsvinner",
@@ -4438,7 +4423,7 @@
 },
 {
 "id": "outerrange",
-"rank": 72,
+"rank": 74,
 "title": "Outer Range",
 "season": 2,
 "hook": "Josh Brolin, mystisk hull på ranchen",
@@ -4452,7 +4437,7 @@
 },
 {
 "id": "theveil",
-"rank": 73,
+"rank": 75,
 "title": "The Veil",
 "season": 1,
 "hook": "Elisabeth Moss, agent på oppdrag",
@@ -4466,7 +4451,7 @@
 },
 {
 "id": "applesneverfall",
-"rank": 74,
+"rank": 76,
 "title": "Apples Never Fall",
 "season": 1,
 "hook": "Annette Bening, moren forsvinner",
@@ -4480,7 +4465,7 @@
 },
 {
 "id": "before",
-"rank": 75,
+"rank": 77,
 "title": "Before",
 "season": 1,
 "hook": "Billy Crystal, barnepsykiater på dypt vann",
@@ -4494,7 +4479,7 @@
 },
 {
 "id": "deathandotherdetails",
-"rank": 76,
+"rank": 78,
 "title": "Death and Other Details",
 "season": 1,
 "hook": "Mandy Patinkin, mord på luksuscruise",
@@ -4508,7 +4493,7 @@
 },
 {
 "id": "911lonestar",
-"rank": 77,
+"rank": 79,
 "title": "9-1-1: Lone Star",
 "season": 5,
 "hook": "Rob Lowe, brannmann i Texas",
@@ -4522,7 +4507,7 @@
 },
 {
 "id": "thoseabouttodie",
-"rank": 78,
+"rank": 80,
 "title": "Those About to Die",
 "season": 1,
 "hook": "Anthony Hopkins, intriger på arenaen i Roma",
@@ -4533,7 +4518,7 @@
 },
 {
 "id": "ladyinthelake",
-"rank": 79,
+"rank": 81,
 "title": "Lady in the Lake",
 "season": 1,
 "hook": "Natalie Portman, drap i Baltimore",
@@ -4547,7 +4532,7 @@
 },
 {
 "id": "insomnia",
-"rank": 80,
+"rank": 82,
 "title": "Insomnia",
 "season": 1,
 "hook": "Vicky McClure, søvnløs advokat mister grepet",
@@ -4561,7 +4546,7 @@
 },
 {
 "id": "halo",
-"rank": 81,
+"rank": 83,
 "title": "Halo",
 "season": 2,
 "hook": "Pablo Schreiber, krig i rommet",
@@ -4575,7 +4560,7 @@
 },
 {
 "id": "snowpiercer",
-"rank": 82,
+"rank": 84,
 "title": "Snowpiercer",
 "season": 4,
 "hook": "Daveed Diggs, toget etter istiden",
@@ -5154,21 +5139,6 @@
 ]
 },
 {
-"title": "The Walking Dead: Daryl Dixon",
-"season": 4,
-"hook": "Norman Reedus, siste sesong",
-"service": "Disney+",
-"genre": "Skrekk",
-"verified": true,
-"premiere": "21. februar 2027",
-"id": "thewalkingdeaddaryldixon",
-"rank": 6,
-"added": "2026-12-26",
-"services": [
-"Disney+"
-]
-},
-{
 "title": "Fear Not",
 "season": 1,
 "hook": "Anne Hathaway, ekte seriemordersak",
@@ -5177,7 +5147,7 @@
 "verified": false,
 "premiere": "2027, dato ikke satt",
 "id": "fearnot",
-"rank": 7,
+"rank": 6,
 "added": "2026-12-26"
 },
 {
@@ -5189,7 +5159,7 @@
 "verified": false,
 "premiere": "6. januar 2027",
 "id": "thebodyatthemansion",
-"rank": 8,
+"rank": 7,
 "added": "2026-12-26"
 },
 {
@@ -5201,7 +5171,7 @@
 "verified": false,
 "premiere": "14. januar 2027",
 "id": "thepalladinofileswithronanfarrow",
-"rank": 9,
+"rank": 8,
 "added": "2026-12-26"
 },
 {
@@ -5213,7 +5183,7 @@
 "verified": false,
 "premiere": "6. januar 2027",
 "id": "vanityfairnotorious",
-"rank": 10,
+"rank": 9,
 "added": "2026-12-26"
 },
 {
@@ -5225,7 +5195,7 @@
 "verified": false,
 "premiere": "2027, dato ikke satt",
 "id": "lovetrappedthecaseoflauraowens",
-"rank": 11,
+"rank": 10,
 "added": "2026-12-26"
 },
 {
@@ -5237,7 +5207,7 @@
 "verified": true,
 "premiere": "11. februar 2027",
 "id": "thescreammurderatrueteenhorrorstory",
-"rank": 12,
+"rank": 11,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5252,7 +5222,7 @@
 "verified": false,
 "premiere": "2027, dato ikke satt",
 "id": "thetrialofmaviseccleston",
-"rank": 13,
+"rank": 12,
 "added": "2026-12-26"
 }
 ]
@@ -5444,20 +5414,6 @@
 ]
 },
 {
-"title": "The Walking Dead: Dead City",
-"season": 2,
-"hook": "Maggie og Negan i Manhattan",
-"service": "Disney+",
-"genre": "Skrekk",
-"verified": true,
-"id": "thewalkingdeaddeadcity",
-"rank": 14,
-"added": "2026-12-26",
-"services": [
-"Disney+"
-]
-},
-{
 "title": "Conversations with a Killer: The Son of Sam Tapes",
 "season": 1,
 "hook": "Seriemorderen David Berkowitz",
@@ -5465,7 +5421,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "conversationswithakillerthesonofsamtapes",
-"rank": 15,
+"rank": 14,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5479,24 +5435,10 @@
 "genre": "True crime",
 "verified": true,
 "id": "attackonlondonhuntingthe77bombers",
-"rank": 16,
+"rank": 15,
 "added": "2026-12-26",
 "services": [
 "Netflix"
-]
-},
-{
-"title": "The Walking Dead: Daryl Dixon",
-"season": 3,
-"hook": "Daryl og Carol på vei hjem",
-"service": "Disney+",
-"genre": "Skrekk",
-"verified": true,
-"id": "thewalkingdeaddaryldixon",
-"rank": 17,
-"added": "2026-12-26",
-"services": [
-"Disney+"
 ]
 },
 {
@@ -5507,7 +5449,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "seancombsthereckoning",
-"rank": 18,
+"rank": 16,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5521,7 +5463,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "coldcasethetylenolmurders",
-"rank": 19,
+"rank": 17,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5535,7 +5477,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "suspecttheshootingofjeancharlesdemenezes",
-"rank": 20,
+"rank": 18,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5549,7 +5491,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanmanhuntojsimpson",
-"rank": 21,
+"rank": 19,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5563,7 +5505,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanmanhuntosamabinladen",
-"rank": 22,
+"rank": 20,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5577,7 +5519,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "smoke",
-"rank": 23,
+"rank": 21,
 "added": "2026-12-26",
 "services": [
 "Apple TV"
@@ -5591,7 +5533,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "onenightinidahothecollegemurders",
-"rank": 24,
+"rank": 22,
 "added": "2026-12-26"
 },
 {
@@ -5602,7 +5544,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "fredandrosewestabritishhorrorstory",
-"rank": 25,
+"rank": 23,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5616,7 +5558,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanmurdergabbypetito",
-"rank": 26,
+"rank": 24,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5630,7 +5572,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "lockerbiethebombingofpanam103",
-"rank": 27,
+"rank": 25,
 "added": "2026-12-26"
 },
 {
@@ -5641,7 +5583,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "monstertheedgeinstory",
-"rank": 28,
+"rank": 26,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5655,7 +5597,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thetwistedtaleofamandaknox",
-"rank": 29,
+"rank": 27,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5669,7 +5611,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "gonegirlsthelongislandserialkiller",
-"rank": 30,
+"rank": 28,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5683,7 +5625,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "murdaughdeathinthefamily",
-"rank": 31,
+"rank": 29,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5697,7 +5639,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "badinfluencethedarksideofkidfluencing",
-"rank": 32,
+"rank": 30,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5711,7 +5653,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "therig",
-"rank": 33,
+"rank": 31,
 "added": "2026-12-26",
 "services": [
 "Prime Video"
@@ -5725,7 +5667,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "scamanda",
-"rank": 34,
+"rank": 32,
 "added": "2026-12-26"
 },
 {
@@ -5736,7 +5678,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "amybradleyismissing",
-"rank": 35,
+"rank": 33,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5750,7 +5692,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "goodamericanfamily",
-"rank": 36,
+"rank": 34,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5764,7 +5706,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "spyhigh",
-"rank": 37,
+"rank": 35,
 "added": "2026-12-26",
 "services": [
 "Prime Video"
@@ -5778,7 +5720,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thefoxhollowmurdersplaygroundofaserialkiller",
-"rank": 38,
+"rank": 36,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5792,7 +5734,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "stalkingsamantha13yearsofterror",
-"rank": 39,
+"rank": 37,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5806,7 +5748,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "loveconrevenge",
-"rank": 40,
+"rank": 38,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6003,20 +5945,6 @@
 ]
 },
 {
-"title": "The Walking Dead: Daryl Dixon",
-"season": 2,
-"hook": "Daryl og Carol i Frankrike",
-"service": "Disney+",
-"genre": "Skrekk",
-"verified": true,
-"id": "thewalkingdeaddaryldixon",
-"rank": 14,
-"added": "2026-12-26",
-"services": [
-"Disney+"
-]
-},
-{
 "title": "The Synanon Fix",
 "season": 1,
 "hook": "Avrusningsprogrammet som ble sekt",
@@ -6024,7 +5952,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "thesynanonfix",
-"rank": 15,
+"rank": 14,
 "added": "2026-12-26"
 },
 {
@@ -6035,7 +5963,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "cultmassacreonedayinjonestown",
-"rank": 16,
+"rank": 15,
 "added": "2026-12-26",
 "services": [
 "NRK TV"
@@ -6049,7 +5977,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "monstersthelyleanderikmenendezstory",
-"rank": 17,
+"rank": 16,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6063,7 +5991,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "theprogramconscultsandkidnapping",
-"rank": 18,
+"rank": 17,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6077,7 +6005,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "intothefirethelostdaughter",
-"rank": 19,
+"rank": 18,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6091,7 +6019,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "griselda",
-"rank": 20,
+"rank": 19,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6105,7 +6033,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thisisthezodiacspeaking",
-"rank": 21,
+"rank": 20,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6119,7 +6047,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "themthescare",
-"rank": 22,
+"rank": 21,
 "added": "2026-12-26",
 "services": [
 "Prime Video"
@@ -6133,7 +6061,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "fightnightthemilliondollarheist",
-"rank": 23,
+"rank": 22,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -6147,7 +6075,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "teacup",
-"rank": 24,
+"rank": 23,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -6161,7 +6089,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "themanwith1000kids",
-"rank": 25,
+"rank": 24,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6175,7 +6103,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "grotesquerie",
-"rank": 26,
+"rank": 25,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -6189,7 +6117,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanconspiracytheoctopusmurders",
-"rank": 27,
+"rank": 26,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6203,7 +6131,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americansportsstoryaaronhernandez",
-"rank": 28,
+"rank": 27,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -6217,7 +6145,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "ashleymadisonsexliesandscandal",
-"rank": 29,
+"rank": 28,
 "added": "2026-12-26"
 },
 {
@@ -6228,7 +6156,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "breathoffire",
-"rank": 30,
+"rank": 29,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -6242,7 +6170,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "hysteria",
-"rank": 31,
+"rank": 30,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -6256,7 +6184,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "homicidenewyork",
-"rank": 32,
+"rank": 31,
 "added": "2026-12-26"
 },
 {
@@ -6267,7 +6195,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "worstroommateever",
-"rank": 33,
+"rank": 32,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6281,7 +6209,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "dirtypoptheboybandscam",
-"rank": 34,
+"rank": 33,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -6295,7 +6223,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "homicidelosangeles",
-"rank": 35,
+"rank": 34,
 "added": "2026-12-26"
 },
 {
@@ -6306,7 +6234,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "mastermindtothinklikeakiller",
-"rank": 36,
+"rank": 35,
 "added": "2026-12-26"
 },
 {
@@ -6317,7 +6245,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "constellation",
-"rank": 37,
+"rank": 36,
 "added": "2026-12-26",
 "services": [
 "Apple TV"
@@ -6331,7 +6259,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "americanhorrorstory",
-"rank": 38,
+"rank": 37,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -6345,10 +6273,1898 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "before",
-"rank": 39,
+"rank": 38,
 "added": "2026-12-26",
 "services": [
 "Apple TV"
+]
+}
+]
+},
+"y2015": {
+"seeded": "2026-12-25",
+"updated": "2026-12-26",
+"items": [
+{
+"id": "chernobyl-s1-gammel",
+"rank": 1,
+"title": "Chernobyl",
+"season": 1,
+"hook": "Atomulykken i 1986 og kampen for å begrense skadene",
+"service": "HBO Max",
+"genre": "Historie",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "better-call-saul-s6-gammel",
+"rank": 2,
+"title": "Better Call Saul",
+"season": 6,
+"hook": "Den småskurkete advokaten Jimmy blir til Saul Goodman",
+"service": "Netflix",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "stranger-things-s4-gammel",
+"rank": 3,
+"title": "Stranger Things",
+"season": 4,
+"hook": "Mystiske hendelser i småbyen Hawkins",
+"service": "Netflix",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "peaky-blinders-s6-gammel",
+"rank": 4,
+"title": "Peaky Blinders",
+"season": 6,
+"hook": "Gangsterfamilien Shelby i Birmingham etter første verdenskrig",
+"service": "Netflix",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "game-of-thrones-s8-gammel",
+"rank": 5,
+"title": "Game of Thrones",
+"season": 8,
+"hook": "Maktkampen om Jerntronen i Westeros",
+"service": "HBO Max",
+"genre": "Fantasy",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "sherlock-s4-gammel",
+"rank": 6,
+"title": "Sherlock",
+"season": 4,
+"hook": "Sherlock Holmes i dagens London",
+"service": "Disney+",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "the-boys-s3-gammel",
+"rank": 7,
+"title": "The Boys",
+"season": 3,
+"hook": "Superhelter uten hemninger, og dem som vil stoppe dem",
+"service": "Prime Video",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "the-mandalorian-s3-gammel",
+"rank": 8,
+"title": "The Mandalorian",
+"season": 3,
+"hook": "Dusørjeger i Star Wars-universet",
+"service": "Disney+",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "the-last-of-us-s1-gammel",
+"rank": 9,
+"title": "The Last of Us",
+"season": 1,
+"hook": "Overlevende krysser et ødelagt USA",
+"service": "HBO Max",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "house-of-the-dragon-s1-gammel",
+"rank": 10,
+"title": "House of the Dragon",
+"season": 1,
+"hook": "Targaryen-slekten før borgerkrigen",
+"service": "HBO Max",
+"genre": "Fantasy",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "severance-s1-gammel",
+"rank": 11,
+"title": "Severance",
+"season": 1,
+"hook": "Ansatte får skilt jobbminne og privatminne",
+"service": "Apple TV",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
+},
+{
+"id": "black-mirror-s6-gammel",
+"rank": 12,
+"title": "Black Mirror",
+"season": 6,
+"hook": "Frittstående historier om teknologiens skyggesider",
+"service": "Netflix",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "true-detective-s3-gammel",
+"rank": 13,
+"title": "True Detective",
+"season": 3,
+"hook": "Nye etterforskere og ny sak hver sesong",
+"service": "HBO Max",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "fargo-s5-gammel",
+"rank": 14,
+"title": "Fargo",
+"season": 5,
+"hook": "Mord og uflaks i amerikansk vinterlandskap",
+"service": "Netflix, Prime Video",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"Prime Video",
+"Viaplay"
+]
+},
+{
+"id": "mr-robot-s4-gammel",
+"rank": 15,
+"title": "Mr. Robot",
+"season": 4,
+"hook": "Hacker trekkes inn i et opprør mot et storkonsern",
+"service": "SkyShowtime",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
+},
+{
+"id": "yellowstone-s5-gammel",
+"rank": 16,
+"title": "Yellowstone",
+"season": 5,
+"hook": "Dutton-familien forsvarer ranchen sin",
+"service": "SkyShowtime",
+"genre": "Western",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
+},
+{
+"id": "andor-s1-gammel",
+"rank": 17,
+"title": "Andor",
+"season": 1,
+"hook": "Opprøret mot Imperiet tar form",
+"service": "Disney+",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "silo-s1-gammel",
+"rank": 18,
+"title": "Silo",
+"season": 1,
+"hook": "De siste menneskene bor i en underjordisk silo",
+"service": "Apple TV",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
+},
+{
+"id": "the-last-kingdom-s5-gammel",
+"rank": 19,
+"title": "The Last Kingdom",
+"season": 5,
+"hook": "Uthred kjemper mellom saksere og daner",
+"service": "Netflix",
+"genre": "Historie",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "snowfall-s6-gammel",
+"rank": 20,
+"title": "Snowfall",
+"season": 6,
+"hook": "Crack-epidemien i Los Angeles på 1980-tallet",
+"service": "Disney+",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "ozark-s4-gammel",
+"rank": 21,
+"title": "Ozark",
+"season": 4,
+"hook": "Familiefar hvitvasker penger for et meksikansk kartell",
+"service": "Netflix",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "the-crown-s6-gammel",
+"rank": 22,
+"title": "The Crown",
+"season": 6,
+"hook": "Dronning Elizabeth og maktspillet rundt tronen",
+"service": "Netflix",
+"genre": "Historie",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "the-walking-dead-s11-gammel",
+"rank": 23,
+"title": "The Walking Dead",
+"season": 11,
+"hook": "Overlevende etter zombieutbruddet",
+"service": "Netflix, HBO Max",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"HBO Max",
+"Viaplay"
+]
+},
+{
+"id": "mindhunter-s2-gammel",
+"rank": 24,
+"title": "Mindhunter",
+"season": 2,
+"hook": "FBI-agenter intervjuer seriemordere",
+"service": "Netflix",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "1883-s1-gammel",
+"rank": 25,
+"title": "1883",
+"season": 1,
+"hook": "Duttonfamiliens ferd vestover",
+"service": "Netflix, SkyShowtime",
+"genre": "Western",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"SkyShowtime"
+]
+},
+{
+"id": "vikings-s6-gammel",
+"rank": 26,
+"title": "Vikings",
+"season": 6,
+"hook": "Ragnar Lodbrok og sønnene hans",
+"service": "Netflix",
+"genre": "Historie",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "reacher-s2-gammel",
+"rank": 27,
+"title": "Reacher",
+"season": 2,
+"hook": "Tidligere militærpoliti rydder opp på egen hånd",
+"service": "Prime Video",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "1923-s1-gammel",
+"rank": 28,
+"title": "1923",
+"season": 1,
+"hook": "Duttonfamilien gjennom tørke og forbudstid",
+"service": "SkyShowtime",
+"genre": "Western",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
+},
+{
+"id": "narcos-s3-gammel",
+"rank": 29,
+"title": "Narcos",
+"season": 3,
+"hook": "Jakten på Pablo Escobar og kartellene",
+"service": "Netflix",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "mare-of-easttown-s1-gammel",
+"rank": 30,
+"title": "Mare of Easttown",
+"season": 1,
+"hook": "Småbypoliti etterforsker et drap mens eget liv raser",
+"service": "HBO Max",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "the-expanse-s6-gammel",
+"rank": 31,
+"title": "The Expanse",
+"season": 6,
+"hook": "Spenning mellom Jorden, Mars og asteroidebeltet",
+"service": "Prime Video",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "westworld-s4-gammel",
+"rank": 32,
+"title": "Westworld",
+"season": 4,
+"hook": "Vertene i en westernpark våkner til bevissthet",
+"service": "Viaplay",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Viaplay"
+]
+},
+{
+"id": "slow-horses-s3-gammel",
+"rank": 33,
+"title": "Slow Horses",
+"season": 3,
+"hook": "Avskiltede MI5-agenter med en slusket sjef",
+"service": "Apple TV",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
+},
+{
+"id": "your-honor-s2-gammel",
+"rank": 34,
+"title": "Your Honor",
+"season": 2,
+"hook": "En dommer bryter loven for å redde sønnen",
+"service": "TV 2 Play",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"TV 2 Play"
+]
+},
+{
+"id": "black-bird-s1-gammel",
+"rank": 35,
+"title": "Black Bird",
+"season": 1,
+"hook": "Fange skal få en mistenkt seriemorder til å tilstå",
+"service": "Apple TV",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
+},
+{
+"id": "seal-team-s6-gammel",
+"rank": 36,
+"title": "SEAL Team",
+"season": 6,
+"hook": "Elitesoldater på oppdrag og hjemme",
+"service": "Netflix, Viaplay",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"Viaplay"
+]
+},
+{
+"id": "banshee-s4-gammel",
+"rank": 37,
+"title": "Banshee",
+"season": 4,
+"hook": "Eks-fange utgir seg for å være sheriff",
+"service": "HBO Max, Viaplay",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max",
+"Viaplay"
+]
+},
+{
+"id": "the-night-of-s1-gammel",
+"rank": 38,
+"title": "The Night Of",
+"season": 1,
+"hook": "En student siktes for et drap han ikke husker",
+"service": "HBO Max, Viaplay",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max",
+"Viaplay"
+]
+},
+{
+"id": "line-of-duty-s6-gammel",
+"rank": 39,
+"title": "Line of Duty",
+"season": 6,
+"hook": "Internetterforskere jakter på korrupt politi",
+"service": "NRK TV",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"NRK TV"
+]
+},
+{
+"id": "the-terminal-list-s1-gammel",
+"rank": 40,
+"title": "The Terminal List",
+"season": 1,
+"hook": "Elitesoldat leter etter sannheten bak et bakholdsangrep",
+"service": "Prime Video",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "the-witcher-s3-gammel",
+"rank": 41,
+"title": "The Witcher",
+"season": 3,
+"hook": "Monsterjegeren Geralt i en brutal verden",
+"service": "Netflix",
+"genre": "Fantasy",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "narcos-mexico-s3-gammel",
+"rank": 42,
+"title": "Narcos: Mexico",
+"season": 3,
+"hook": "Framveksten av de meksikanske kartellene",
+"service": "Netflix",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "dexter-new-blood-s1-gammel",
+"rank": 43,
+"title": "Dexter: New Blood",
+"season": 1,
+"hook": "Dexter lever i skjul til mørket innhenter ham",
+"service": "SkyShowtime, Viaplay",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime",
+"Viaplay"
+]
+},
+{
+"id": "justified-s6-gammel",
+"rank": 44,
+"title": "Justified",
+"season": 6,
+"hook": "Føderal marshal Raylan Givens tilbake i hjemtraktene i Kentucky",
+"service": "Prime Video",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "taboo-s1-gammel",
+"rank": 45,
+"title": "Taboo",
+"season": 1,
+"hook": "Eventyrer vender hjem til London i 1814",
+"service": "Ikke funnet på norsk tjeneste",
+"genre": "Historie",
+"verified": false,
+"added": "2026-12-25"
+},
+{
+"id": "killing-eve-s4-gammel",
+"rank": 46,
+"title": "Killing Eve",
+"season": 4,
+"hook": "Katt og mus mellom en etterretningsagent og en leiemorder",
+"service": "Netflix",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "warrior-s3-gammel",
+"rank": 47,
+"title": "Warrior",
+"season": 3,
+"hook": "Gjengkrig i Chinatown i San Francisco på 1870-tallet",
+"service": "HBO Max",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "big-little-lies-s2-gammel",
+"rank": 48,
+"title": "Big Little Lies",
+"season": 2,
+"hook": "Hemmeligheter og et dødsfall i et velstående kystsamfunn",
+"service": "HBO Max",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "the-americans-s6-gammel",
+"rank": 49,
+"title": "The Americans",
+"season": 6,
+"hook": "Sovjetiske spioner lever som en amerikansk familie",
+"service": "Disney+",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "dopesick-s1-gammel",
+"rank": 50,
+"title": "Dopesick",
+"season": 1,
+"hook": "Opioidkrisen og selskapet bak",
+"service": "Disney+",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "broadchurch-s3-gammel",
+"rank": 51,
+"title": "Broadchurch",
+"season": 3,
+"hook": "Et drap ryster en liten kystby",
+"service": "TV 2 Play, Viaplay",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"TV 2 Play",
+"Viaplay"
+]
+},
+{
+"id": "the-sandman-s1-gammel",
+"rank": 52,
+"title": "The Sandman",
+"season": 1,
+"hook": "Drømmenes herre tar tilbake riket sitt",
+"service": "Netflix",
+"genre": "Fantasy",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "mayor-of-kingstown-s2-gammel",
+"rank": 53,
+"title": "Mayor of Kingstown",
+"season": 2,
+"hook": "Maktmegleren i en by bygget rundt fengsler",
+"service": "SkyShowtime",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
+},
+{
+"id": "bosch-s7-gammel",
+"rank": 54,
+"title": "Bosch",
+"season": 7,
+"hook": "Iherdig drapsetterforsker i Los Angeles",
+"service": "Prime Video, Viaplay",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video",
+"Viaplay"
+]
+},
+{
+"id": "luther-s5-gammel",
+"rank": 55,
+"title": "Luther",
+"season": 5,
+"hook": "Briljant og ustabil etterforsker i London",
+"service": "Prime Video",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "how-to-get-away-with-murder-s6-gammel",
+"rank": 56,
+"title": "How to Get Away with Murder",
+"season": 6,
+"hook": "Jusstudenter og professoren deres havner i en drapssak",
+"service": "Viaplay",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Viaplay"
+]
+},
+{
+"id": "orphan-black-s5-gammel",
+"rank": 57,
+"title": "Orphan Black",
+"season": 5,
+"hook": "Kvinne oppdager at hun er en av flere kloner",
+"service": "Ikke funnet på norsk tjeneste",
+"genre": "Sci-fi",
+"verified": false,
+"added": "2026-12-25"
+},
+{
+"id": "penny-dreadful-s3-gammel",
+"rank": 58,
+"title": "Penny Dreadful",
+"season": 3,
+"hook": "Mørke skikkelser i viktoriatidens London",
+"service": "SkyShowtime",
+"genre": "Fantasy",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
+},
+{
+"id": "bodyguard-s1-gammel",
+"rank": 59,
+"title": "Bodyguard",
+"season": 1,
+"hook": "Krigsveteran beskytter en politiker han er uenig med",
+"service": "Netflix",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "happy-valley-s3-gammel",
+"rank": 60,
+"title": "Happy Valley",
+"season": 3,
+"hook": "Politisersjant med egne sår i en engelsk dal",
+"service": "TV 2 Play",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"TV 2 Play"
+]
+},
+{
+"id": "sharp-objects-s1-gammel",
+"rank": 61,
+"title": "Sharp Objects",
+"season": 1,
+"hook": "Journalist dekker drap i hjembyen",
+"service": "HBO Max",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "foundation-s2-gammel",
+"rank": 62,
+"title": "Foundation",
+"season": 2,
+"hook": "Et galaktisk imperium går mot sammenbrudd",
+"service": "Apple TV",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
+},
+{
+"id": "the-night-manager-s1-gammel",
+"rank": 63,
+"title": "The Night Manager",
+"season": 1,
+"hook": "Hotellsjef infiltrerer en våpenhandlers krets",
+"service": "Prime Video",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "gangs-of-london-s2-gammel",
+"rank": 64,
+"title": "Gangs of London",
+"season": 2,
+"hook": "Brutal maktkamp i den kriminelle underverdenen",
+"service": "SkyShowtime, Viaplay",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime",
+"Viaplay"
+]
+},
+{
+"id": "for-all-mankind-s4-gammel",
+"rank": 65,
+"title": "For All Mankind",
+"season": 4,
+"hook": "Romkappløpet som aldri tok slutt",
+"service": "Apple TV",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
+},
+{
+"id": "the-night-agent-s1-gammel",
+"rank": 66,
+"title": "The Night Agent",
+"season": 1,
+"hook": "Ung FBI-agent avslører en konspirasjon",
+"service": "Netflix",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "power-s6-gammel",
+"rank": 67,
+"title": "Power",
+"season": 6,
+"hook": "Nattklubbeier med et dobbeltliv som dophandler",
+"service": "Netflix",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "animal-kingdom-s6-gammel",
+"rank": 68,
+"title": "Animal Kingdom",
+"season": 6,
+"hook": "Kriminell familie i Sør-California",
+"service": "Netflix",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "godless-s1-gammel",
+"rank": 69,
+"title": "Godless",
+"season": 1,
+"hook": "Fredløs på flukt i en by styrt av kvinner",
+"service": "Netflix",
+"genre": "Western",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "carnival-row-s2-gammel",
+"rank": 70,
+"title": "Carnival Row",
+"season": 2,
+"hook": "Drapssak i en by full av sagnskapninger",
+"service": "Prime Video",
+"genre": "Fantasy",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "altered-carbon-s2-gammel",
+"rank": 71,
+"title": "Altered Carbon",
+"season": 2,
+"hook": "Bevissthet kan flyttes mellom kropper",
+"service": "Netflix",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "fear-the-walking-dead-s8-gammel",
+"rank": 72,
+"title": "Fear the Walking Dead",
+"season": 8,
+"hook": "Begynnelsen på utbruddet, sett fra Los Angeles",
+"service": "HBO Max, Viaplay",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max",
+"Viaplay"
+]
+},
+{
+"id": "the-fall-s3-gammel",
+"rank": 73,
+"title": "The Fall",
+"season": 3,
+"hook": "Etterforsker jakter en seriemorder i Belfast",
+"service": "Prime Video, Viaplay",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video",
+"Viaplay"
+]
+},
+{
+"id": "homeland-s8-gammel",
+"rank": 74,
+"title": "Homeland",
+"season": 8,
+"hook": "CIA-agenten Carrie Mathison jakter terrorister",
+"service": "Netflix",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "black-sails-s4-gammel",
+"rank": 75,
+"title": "Black Sails",
+"season": 4,
+"hook": "Pirater og makt i Karibia",
+"service": "Viaplay",
+"genre": "Historie",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Viaplay"
+]
+},
+{
+"id": "the-magicians-s5-gammel",
+"rank": 76,
+"title": "The Magicians",
+"season": 5,
+"hook": "Studenter på en skole for magi",
+"service": "Kun kjøp/leie",
+"genre": "Fantasy",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Kun kjøp/leie"
+]
+},
+{
+"id": "the-oa-s2-gammel",
+"rank": 77,
+"title": "The OA",
+"season": 2,
+"hook": "Forsvunnet kvinne vender tilbake med synet i behold",
+"service": "Netflix",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "top-boy-s3-gammel",
+"rank": 78,
+"title": "Top Boy",
+"season": 3,
+"hook": "Gjengliv og narkotika i Øst-London",
+"service": "Netflix",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "the-man-in-the-high-castle-s4-gammel",
+"rank": 79,
+"title": "The Man in the High Castle",
+"season": 4,
+"hook": "Et USA der aksemaktene vant krigen",
+"service": "Netflix, Prime Video",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"Prime Video"
+]
+},
+{
+"id": "longmire-s6-gammel",
+"rank": 80,
+"title": "Longmire",
+"season": 6,
+"hook": "Sheriff etterforsker i Wyoming",
+"service": "TV 2 Play",
+"genre": "Western",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"TV 2 Play"
+]
+},
+{
+"id": "hell-on-wheels-s5-gammel",
+"rank": 81,
+"title": "Hell on Wheels",
+"season": 5,
+"hook": "Byggingen av den transkontinentale jernbanen",
+"service": "TV 2 Play",
+"genre": "Western",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"TV 2 Play"
+]
+},
+{
+"id": "queen-of-the-south-s5-gammel",
+"rank": 82,
+"title": "Queen of the South",
+"season": 5,
+"hook": "Kvinne på flukt bygger sitt eget narkoimperium",
+"service": "Ikke funnet på norsk tjeneste",
+"genre": "Krim",
+"verified": false,
+"added": "2026-12-25"
+},
+{
+"id": "the-sinner-s4-gammel",
+"rank": 83,
+"title": "The Sinner",
+"season": 4,
+"hook": "Hvorfor begikk en tilsynelatende vanlig person et drap",
+"service": "Netflix",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "humans-s3-gammel",
+"rank": 84,
+"title": "Humans",
+"season": 3,
+"hook": "Menneskelignende roboter begynner å tenke selv",
+"service": "Prime Video",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "12-monkeys-s4-gammel",
+"rank": 85,
+"title": "12 Monkeys",
+"season": 4,
+"hook": "Tidsreiser for å stoppe en pandemi",
+"service": "Prime Video, SkyShowtime",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video",
+"SkyShowtime"
+]
+},
+{
+"id": "hijack-s1-gammel",
+"rank": 86,
+"title": "Hijack",
+"season": 1,
+"hook": "Kapret fly, fortalt i sanntid",
+"service": "Apple TV",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
+},
+{
+"id": "counterpart-s2-gammel",
+"rank": 87,
+"title": "Counterpart",
+"season": 2,
+"hook": "Byråkrat oppdager en parallell verden",
+"service": "Ikke funnet på norsk tjeneste",
+"genre": "Sci-fi",
+"verified": false,
+"added": "2026-12-25"
+},
+{
+"id": "devs-s1-gammel",
+"rank": 88,
+"title": "Devs",
+"season": 1,
+"hook": "Forsvinning knyttet til et hemmelig teknologiprosjekt",
+"service": "Disney+",
+"genre": "Sci-fi",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "shetland-s8-gammel",
+"rank": 89,
+"title": "Shetland",
+"season": 8,
+"hook": "Drapssaker på Shetlandsøyene",
+"service": "NRK TV",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"NRK TV"
+]
+},
+{
+"id": "unforgotten-s5-gammel",
+"rank": 90,
+"title": "Unforgotten",
+"season": 5,
+"hook": "Gamle drapssaker tas opp igjen",
+"service": "BritBox",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"BritBox"
+]
+},
+{
+"id": "vera-s12-gammel",
+"rank": 91,
+"title": "Vera",
+"season": 12,
+"hook": "Egenrådig etterforsker i Nord-England",
+"service": "BritBox",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"BritBox"
+]
+},
+{
+"id": "six-s2-gammel",
+"rank": 92,
+"title": "Six",
+"season": 2,
+"hook": "Navy SEALs på oppdrag",
+"service": "Ikke funnet på norsk tjeneste",
+"genre": "Krig",
+"verified": false,
+"added": "2026-12-25"
+},
+{
+"id": "the-english-s1-gammel",
+"rank": 93,
+"title": "The English",
+"season": 1,
+"hook": "Hevntokt over slettene i 1890",
+"service": "Prime Video",
+"genre": "Western",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "world-on-fire-s2-gammel",
+"rank": 94,
+"title": "World on Fire",
+"season": 2,
+"hook": "Vanlige mennesker de første årene av andre verdenskrig",
+"service": "Ikke funnet på norsk tjeneste",
+"genre": "Krig",
+"verified": false,
+"added": "2026-12-25"
+},
+{
+"id": "the-old-man-s1-gammel",
+"rank": 95,
+"title": "The Old Man",
+"season": 1,
+"hook": "Tidligere CIA-agent på flukt",
+"service": "Disney+",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "berlin-station-s3-gammel",
+"rank": 96,
+"title": "Berlin Station",
+"season": 3,
+"hook": "CIA-kontoret i Berlin jakter en varsler",
+"service": "SkyShowtime, TV 2 Play",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime",
+"TV 2 Play"
+]
+},
+{
+"id": "we-own-this-city-s1-gammel",
+"rank": 97,
+"title": "We Own This City",
+"season": 1,
+"hook": "Korrupt politienhet i Baltimore",
+"service": "HBO Max",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "american-gods-s3-gammel",
+"rank": 98,
+"title": "American Gods",
+"season": 3,
+"hook": "Gamle og nye guder går mot krig",
+"service": "Kun kjøp/leie",
+"genre": "Fantasy",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Kun kjøp/leie"
+]
+},
+{
+"id": "bloodline-s3-gammel",
+"rank": 99,
+"title": "Bloodline",
+"season": 3,
+"hook": "Familiehemmeligheter i Florida Keys",
+"service": "Netflix",
+"genre": "Spenning",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "station-eleven-s1-gammel",
+"rank": 100,
+"title": "Station Eleven",
+"season": 1,
+"hook": "Livet etter en pandemi",
+"service": "Ikke funnet på norsk tjeneste",
+"genre": "Sci-fi",
+"verified": false,
+"added": "2026-12-25"
+}
+]
+},
+"s_y2015": {
+"seeded": "2026-12-25",
+"updated": "2026-12-26",
+"items": [
+{
+"id": "from-s2-gammel",
+"rank": 1,
+"title": "From",
+"season": 2,
+"hook": "Ingen slipper ut av den lille byen",
+"service": "Netflix, TV 2 Play",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"TV 2 Play"
+]
+},
+{
+"id": "hannibal-s3-gammel",
+"rank": 2,
+"title": "Hannibal",
+"season": 3,
+"hook": "Profileren Will Graham og doktor Lecter",
+"service": "HBO Max, Prime Video",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max",
+"Prime Video",
+"TV 2 Play"
+]
+},
+{
+"id": "american-horror-story-s12-gammel",
+"rank": 3,
+"title": "American Horror Story",
+"season": 12,
+"hook": "Ny skrekkhistorie hver sesong",
+"service": "Disney+",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
+},
+{
+"id": "the-haunting-of-hill-house-s1-gammel",
+"rank": 4,
+"title": "The Haunting of Hill House",
+"season": 1,
+"hook": "Søsken hjemsøkes av huset de vokste opp i",
+"service": "Netflix",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "when-they-see-us-s1-gammel",
+"rank": 5,
+"title": "When They See Us",
+"season": 1,
+"hook": "De fem guttene som ble uskyldig dømt",
+"service": "Netflix",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "bates-motel-s5-gammel",
+"rank": 6,
+"title": "Bates Motel",
+"season": 5,
+"hook": "Unge Norman Bates og moren",
+"service": "Prime Video, SkyShowtime",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video",
+"SkyShowtime",
+"Viaplay"
+]
+},
+{
+"id": "the-jinx-s1-gammel",
+"rank": 7,
+"title": "The Jinx",
+"season": 1,
+"hook": "Robert Durst og sakene rundt ham",
+"service": "HBO Max, Viaplay",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max",
+"Viaplay"
+]
+},
+{
+"id": "unbelievable-s1-gammel",
+"rank": 8,
+"title": "Unbelievable",
+"season": 1,
+"hook": "En voldtektssak som ikke ble trodd",
+"service": "Netflix",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "ash-vs-evil-dead-s3-gammel",
+"rank": 9,
+"title": "Ash vs Evil Dead",
+"season": 3,
+"hook": "Ash må slåss mot demonene igjen",
+"service": "Kun kjøp/leie",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Kun kjøp/leie"
+]
+},
+{
+"id": "making-a-murderer-s2-gammel",
+"rank": 10,
+"title": "Making a Murderer",
+"season": 2,
+"hook": "Steven Avery og en omstridt drapsdom",
+"service": "Netflix",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "the-act-s1-gammel",
+"rank": 11,
+"title": "The Act",
+"season": 1,
+"hook": "Mor og datter i en sak som endte med drap",
+"service": "SkyShowtime",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
+},
+{
+"id": "midnight-mass-s1-gammel",
+"rank": 12,
+"title": "Midnight Mass",
+"season": 1,
+"hook": "Underlige mirakler på en liten øy",
+"service": "Netflix",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "american-crime-story-s3-gammel",
+"rank": 13,
+"title": "American Crime Story",
+"season": 3,
+"hook": "Kjente rettssaker dramatisert",
+"service": "Viaplay",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Viaplay"
+]
+},
+{
+"id": "don-t-f-k-with-cats-hunting-an-internet-killer-s1-gammel",
+"rank": 14,
+"title": "Don't F**k with Cats: Hunting an Internet Killer",
+"season": 1,
+"hook": "Nettbrukere jakter en gjerningsmann",
+"service": "Netflix",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "the-haunting-of-bly-manor-s1-gammel",
+"rank": 15,
+"title": "The Haunting of Bly Manor",
+"season": 1,
+"hook": "Barnepike på et gods med mørke hemmeligheter",
+"service": "Netflix",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "the-fall-of-the-house-of-usher-s1-gammel",
+"rank": 16,
+"title": "The Fall of the House of Usher",
+"season": 1,
+"hook": "Et legemiddeldynasti går til grunne",
+"service": "Netflix",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "wild-wild-country-s1-gammel",
+"rank": 17,
+"title": "Wild Wild Country",
+"season": 1,
+"hook": "Sekten som bygde sin egen by i Oregon",
+"service": "Netflix",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "them-s1-gammel",
+"rank": 18,
+"title": "Them",
+"season": 1,
+"hook": "Familie terroriseres i et hvitt nabolag",
+"service": "Prime Video",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "servant-s4-gammel",
+"rank": 19,
+"title": "Servant",
+"season": 4,
+"hook": "En barnepike snur opp ned på et hjem",
+"service": "Apple TV",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
+},
+{
+"id": "yellowjackets-s2-gammel",
+"rank": 20,
+"title": "Yellowjackets",
+"season": 2,
+"hook": "Flystyrt i villmarken og følgene mange år senere",
+"service": "SkyShowtime",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
+},
+{
+"id": "the-terror-s2-gammel",
+"rank": 21,
+"title": "The Terror",
+"season": 2,
+"hook": "Polarekspedisjon fast i isen",
+"service": "TV 2 Play",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"TV 2 Play"
+]
+},
+{
+"id": "night-stalker-the-hunt-for-a-serial-killer-s1-gammel",
+"rank": 22,
+"title": "Night Stalker: The Hunt for a Serial Killer",
+"season": 1,
+"hook": "Jakten på Richard Ramirez",
+"service": "Netflix",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "the-outsider-s1-gammel",
+"rank": 23,
+"title": "The Outsider",
+"season": 1,
+"hook": "Drapssak som ikke lar seg forklare",
+"service": "HBO Max",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "conversations-with-a-killer-the-ted-bundy-tapes-s1-gammel",
+"rank": 24,
+"title": "Conversations with a Killer: The Ted Bundy Tapes",
+"season": 1,
+"hook": "Bundy forteller på lydbånd",
+"service": "Netflix",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "the-exorcist-s2-gammel",
+"rank": 25,
+"title": "The Exorcist",
+"season": 2,
+"hook": "Prester mot en demon",
+"service": "Ikke funnet på norsk tjeneste",
+"genre": "Skrekk",
+"verified": false,
+"added": "2026-12-25"
+},
+{
+"id": "the-keepers-s1-gammel",
+"rank": 26,
+"title": "The Keepers",
+"season": 1,
+"hook": "Uoppklart drap på en nonne",
+"service": "Netflix",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "castle-rock-s2-gammel",
+"rank": 27,
+"title": "Castle Rock",
+"season": 2,
+"hook": "Historier fra Stephen Kings småby",
+"service": "Prime Video",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
+},
+{
+"id": "archive-81-s1-gammel",
+"rank": 28,
+"title": "Archive 81",
+"season": 1,
+"hook": "Skadede videobånd skjuler noe ondt",
+"service": "Netflix",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "evil-genius-s1-gammel",
+"rank": 29,
+"title": "Evil Genius",
+"season": 1,
+"hook": "Et bankran med bombe rundt halsen",
+"service": "Netflix",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "lovecraft-country-s1-gammel",
+"rank": 30,
+"title": "Lovecraft Country",
+"season": 1,
+"hook": "Monstre og rasisme på 1950-tallet",
+"service": "HBO Max",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "the-vow-s2-gammel",
+"rank": 31,
+"title": "The Vow",
+"season": 2,
+"hook": "Avhoppere fra NXIVM forteller",
+"service": "HBO Max",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "i-ll-be-gone-in-the-dark-s1-gammel",
+"rank": 32,
+"title": "I'll Be Gone in the Dark",
+"season": 1,
+"hook": "Jakten på Golden State Killer",
+"service": "HBO Max",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
+},
+{
+"id": "brand-new-cherry-flavor-s1-gammel",
+"rank": 33,
+"title": "Brand New Cherry Flavor",
+"season": 1,
+"hook": "Hevn og forbannelser i Hollywood",
+"service": "Netflix",
+"genre": "Skrekk",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
+},
+{
+"id": "the-staircase-s1-gammel",
+"rank": 34,
+"title": "The Staircase",
+"season": 1,
+"hook": "Michael Peterson tiltalt for drapet på kona",
+"service": "Netflix, HBO Max",
+"genre": "True crime",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"HBO Max"
 ]
 }
 ]
