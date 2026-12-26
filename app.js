@@ -47,7 +47,9 @@ function yearList(view){
 }
 function off(){return S.off[S.prof]||(S.off[S.prof]={})}
 function label(g){return g==="Skrekk"?"Grøsser":g}
-function rows(){var d=current();return d?d.items.filter(function(r){return !off()[r.genre]}).sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"?600:S.view==="y2015"?150:120):[]}
+// Grøsser er en egen sjanger bare for den som har skrekk. For de andre teller f.eks. Widow's Bay som spenning.
+function genre(r){return r.genre==="Skrekk"&&!(member()&&member().horror)?"Spenning":r.genre}
+function rows(){var d=current();return d?d.items.filter(function(r){return !off()[genre(r)]}).sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"?600:S.view==="y2015"?150:120):[]}
 function own(){return marks[S.prof]||(marks[S.prof]={})}
 /* Felles gjelder også for begge profilene. Fra profilene går det bare til Felles når begge har merket
    den «Sett», eller begge «Vil se». Ingenting kopieres i databasen; det regnes ut ved visning. */
@@ -111,8 +113,8 @@ function tabs(){
 }
 function values(r,id){return id==="service"&&r.services&&r.services.length?r.services:[r[id]]}
 function genres(){
-  var box=$("genrelist"),vals=[],horror=!!(member()&&member().horror),d=current();
-  ((d&&d.items)||[]).forEach(function(r){if(r.genre&&vals.indexOf(r.genre)<0&&(r.genre!=="Skrekk"||horror))vals.push(r.genre)});
+  var box=$("genrelist"),vals=[],d=current();
+  ((d&&d.items)||[]).forEach(function(r){var g=genre(r);if(g&&vals.indexOf(g)<0)vals.push(g)});
   vals.sort(function(x,y){return label(x).localeCompare(label(y),"nb")});
   var on=vals.filter(function(g){return !off()[g]}).length;
   $("genresum").textContent=on===vals.length?"Alle sjangre":on+" av "+vals.length+" sjangre";
@@ -250,7 +252,7 @@ function listed(title){
 function about(body,r){
   body.appendChild(el("p","hook",r.hook));
   var tg=el("div","tags");tg.appendChild(el("b",null,r.service));
-  tg.appendChild(document.createTextNode(" · "+label(r.genre)+(r.premiere?" · "+r.premiere:"")));
+  tg.appendChild(document.createTextNode(" · "+label(genre(r))+(r.premiere?" · "+r.premiere:"")));
   body.appendChild(tg);
 }
 /* ---------- liste ---------- */
