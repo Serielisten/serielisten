@@ -8,9 +8,30 @@ function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null
 function norm(t){return t.toLowerCase().replace(/[^a-z0-9æøå]+/g,"")}
 function member(){return members.filter(function(m){return m.profile===S.prof})[0]}
 function canEdit(){return !!me}
-function current(){
-  if(!LISTS)return null;
-  var d=LISTS[S.view],m=member(),x=LISTS["s_"+S.view];
+function released(r){
+  var m=String(r.premiere||"").toLowerCase().match(/^(\d{1,2})\. ([a-z]+) (\d{4})$/);
+  var mn=["januar","februar","mars","april","mai","juni","juli","august","september","oktober","november","desember"];
+  return !!m&&mn.indexOf(m[2])>=0&&new Date(+m[3],mn.indexOf(m[2]),+m[1])<=new Date();
+}
+// Alle år samlet: beste plassering teller, og opplysningene hentes fra nyeste sesong.
+function everything(){
+  var best={},seeded="",updated="";
+  ["y2024","y2025","topp","y2027"].forEach(function(y,n){
+    var d=yearList(y);if(!d)return;
+    if(y!=="y2027"){seeded=d.seeded;updated=d.updated}
+    d.items.forEach(function(r){
+      if(y==="y2027"&&!released(r))return;
+      var k=norm(r.title),old=best[k];
+      best[k]={r:r,n:n,rank:old?Math.min(old.rank,r.rank):r.rank};
+    });
+  });
+  var items=Object.keys(best).map(function(k){return best[k]}).sort(function(a,b){return a.rank-b.rank||b.n-a.n}).slice(0,400)
+    .map(function(o,i){return Object.assign({},o.r,{id:norm(o.r.title),rank:i+1})});
+  return {updated:updated,seeded:seeded,items:items};
+}
+function current(){return !LISTS?null:S.view==="alle"?everything():yearList(S.view)}
+function yearList(view){
+  var d=LISTS[view],m=member(),x=LISTS["s_"+view];
   if(!d||!m||!m.horror||!x)return d;
   var seen={},all=[];
   [d,x].forEach(function(l){
@@ -24,7 +45,7 @@ function current(){
   });
   return {updated:d.updated,seeded:d.seeded,items:items};
 }
-function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,200):[]}
+function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,400):[]}
 function mine(){return marks[S.prof]||(marks[S.prof]={})}
 function entry(title){return mine()[norm(title)]||null}
 
@@ -48,7 +69,7 @@ function tabs(){
   document.body.classList.toggle("locked",!!db&&!me);
   buttons("profiles",profs,"prof");
   $("profiles").hidden=!me;
-  var views=[["y2024","2024"],["y2025","2025"],["topp","2026"],["y2027","2027"]];
+  var views=[["alle","Alle år"],["y2024","2024"],["y2025","2025"],["topp","2026"],["y2027","2027"]];
   if(S.prof==="a")views.push(["mine","Mine serier"]);
   buttons("views",views,"view");
   buttons("tabs",m?[["alle","Alle"],["serpaa","Ser på"],["vil","Vil se"],["underveis","På pause"],["ferdig","Sett"]]:[["alle","Alle"],["usett","Ikke sett"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"],["ny","Nye"]],m?"htab":"tab");
