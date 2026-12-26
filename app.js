@@ -448,6 +448,8 @@ $("ja").onclick=function(){$("trailer").close();window.open(youtube(),"_blank","
 $("nei").onclick=function(){$("trailer").close()};
 $("q").value=S.q;
 $("q").oninput=function(){S.q=this.value;keep();draw()};
+$("q").addEventListener("input",function(){$("qx").hidden=!this.value});
+$("qx").onclick=function(){$("q").value=S.q="";this.hidden=true;draw()};
 ["service"].forEach(function(id){$(id).onchange=function(){S[id]=this.value;keep();draw()}});
 $("sort").onchange=function(){S.order=this.value;keep();draw()};
 $("add").onsubmit=function(e){
