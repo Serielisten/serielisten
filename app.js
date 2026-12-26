@@ -80,9 +80,10 @@ function tabs(){
   var o=$("sort").options[1];o.hidden=o.disabled=S.view!=="y2027";
   $("sort").value=S.order==="dato"&&S.view!=="y2027"?"rang":S.order;
 }
+function values(r,id){return id==="service"&&r.services&&r.services.length?r.services:[r[id]]}
 function fill(id,label){
   var s=$(id),vals=[];
-  rows().forEach(function(r){if(r[id]&&vals.indexOf(r[id])<0)vals.push(r[id])});
+  rows().forEach(function(r){values(r,id).forEach(function(v){if(v&&vals.indexOf(v)<0)vals.push(v)})});
   vals.sort();s.textContent="";s.appendChild(new Option(label,""));
   vals.forEach(function(v){s.appendChild(new Option(v,v))});
   if(LISTS&&vals.indexOf(S[id])<0)S[id]="";
@@ -194,7 +195,7 @@ function listed(title){
 function about(body,r){
   body.appendChild(el("p","hook",r.hook));
   var tg=el("div","tags");tg.appendChild(el("b",null,r.service));
-  tg.appendChild(document.createTextNode(" · "+r.genre+(r.premiere?" · "+r.premiere:"")+(r.verified?"":" · ikke sjekket for Norge")));
+  tg.appendChild(document.createTextNode(" · "+r.genre+(r.premiere?" · "+r.premiere:"")));
   body.appendChild(tg);
 }
 /* ---------- liste ---------- */
@@ -262,7 +263,7 @@ function draw(){
       var h=entry(r.title),st=h&&h.status;
       if(q&&(r.title+" "+r.hook).toLowerCase().indexOf(q)<0)return;
       if(S.genre&&r.genre!==S.genre)return;
-      if(S.service&&r.service!==S.service)return;
+      if(S.service&&values(r,"service").indexOf(S.service)<0)return;
       if(S.tab==="usett"&&st&&st!=="vil")return;
       if((S.tab==="serpaa"||S.tab==="vil"||S.tab==="ferdig")&&st!==S.tab)return;
       if(S.tab==="ny"&&!isNew(r,d))return;

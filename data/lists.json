@@ -9,11 +9,14 @@
 "hook": "Keri Russell, ambassadør",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "the diplomat",
 "rank": 1,
 "added": "2026-12-25",
-"id": "the-diplomat"
+"id": "the-diplomat",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Furious",
@@ -25,13 +28,16 @@
 "query": "furious 2026",
 "rank": 2,
 "added": "2026-12-25",
-"id": "furious"
+"id": "furious",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "The Lowdown",
 "season": 2,
 "hook": "Ethan Hawke, journalist i Tulsa",
-"service": "Disney+",
+"service": "Ikke funnet på norsk tjeneste",
 "genre": "Krim",
 "verified": false,
 "query": "the lowdown",
@@ -45,11 +51,14 @@
 "hook": "Ella Purnell, etter atomkrigen",
 "service": "Prime Video",
 "genre": "Sci-fi",
-"verified": false,
+"verified": true,
 "query": "fallout",
 "rank": 4,
 "added": "2026-12-25",
-"id": "fallout"
+"id": "fallout",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Sugar",
@@ -57,11 +66,14 @@
 "hook": "Colin Farrell, privatdetektiv",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "sugar",
 "rank": 5,
 "added": "2026-12-25",
-"id": "sugar"
+"id": "sugar",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "widowsbay",
@@ -70,9 +82,12 @@
 "hook": "Matthew Rhys, hjemsøkt øysamfunn",
 "service": "Apple TV",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "added": "2026-12-26",
-"rank": 6
+"rank": 6,
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Slow Horses",
@@ -80,11 +95,14 @@
 "hook": "Gary Oldman, MI5",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "slow horses",
 "rank": 7,
 "added": "2026-12-25",
-"id": "slow-horses"
+"id": "slow-horses",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Legends",
@@ -92,11 +110,14 @@
 "hook": "Tom Burke, toller undercover",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "legends 2026",
 "rank": 8,
 "added": "2026-12-25",
-"id": "legends"
+"id": "legends",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Dexter: Resurrection",
@@ -108,7 +129,10 @@
 "query": "dexter resurrection",
 "rank": 9,
 "added": "2026-12-25",
-"id": "dexter-resurrection"
+"id": "dexter-resurrection",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Star City",
@@ -116,11 +140,14 @@
 "hook": "Rhys Ifans, sovjetisk romprogram",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
+"verified": true,
 "query": "star city",
 "rank": 10,
 "added": "2026-12-25",
-"id": "star-city"
+"id": "star-city",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Ponies",
@@ -132,19 +159,25 @@
 "query": "ponies",
 "rank": 11,
 "added": "2026-12-25",
-"id": "ponies"
+"id": "ponies",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Dark Winds",
 "season": 4,
 "hook": "Zahn McClarnon, navajo-politi",
-"service": "TV 2 Play",
+"service": "Netflix",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "dark winds",
 "rank": 12,
 "added": "2026-12-25",
-"id": "dark-winds"
+"id": "dark-winds",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "MobLand",
@@ -156,7 +189,10 @@
 "query": "mobland",
 "rank": 13,
 "added": "2026-12-25",
-"id": "mobland"
+"id": "mobland",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Silo",
@@ -164,11 +200,14 @@
 "hook": "Rebecca Ferguson, underjordisk silo",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
+"verified": true,
 "query": "silo",
 "rank": 14,
 "added": "2026-12-25",
-"id": "silo"
+"id": "silo",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Paradise",
@@ -180,7 +219,10 @@
 "query": "paradise",
 "rank": 15,
 "added": "2026-12-25",
-"id": "paradise"
+"id": "paradise",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "The Boroughs",
@@ -188,11 +230,14 @@
 "hook": "Alfred Molina, mystisk pensjonistsamfunn",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "the boroughs",
 "rank": 16,
 "added": "2026-12-25",
-"id": "the-boroughs"
+"id": "the-boroughs",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Daredevil: Born Again",
@@ -204,7 +249,10 @@
 "query": "daredevil born again",
 "rank": 17,
 "added": "2026-12-25",
-"id": "daredevil-born-again"
+"id": "daredevil-born-again",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Neagley",
@@ -212,11 +260,14 @@
 "hook": "Maria Sten, Reachers venn",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "neagley",
 "rank": 18,
 "added": "2026-12-25",
-"id": "neagley"
+"id": "neagley",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Black Doves",
@@ -224,11 +275,14 @@
 "hook": "Keira Knightley, spion i London",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "black doves",
 "rank": 19,
 "added": "2026-12-25",
-"id": "black-doves"
+"id": "black-doves",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Dark Matter",
@@ -236,11 +290,14 @@
 "hook": "Joel Edgerton, parallelle verdener",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
+"verified": true,
 "query": "dark matter 2024",
 "rank": 20,
 "added": "2026-12-25",
-"id": "dark-matter"
+"id": "dark-matter",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Criminal Record",
@@ -248,11 +305,14 @@
 "hook": "Peter Capaldi, London-politi",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "criminal record",
 "rank": 21,
 "added": "2026-12-25",
-"id": "criminal-record"
+"id": "criminal-record",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Reacher",
@@ -260,11 +320,14 @@
 "hook": "Alan Ritchson, eksmilitær",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "reacher",
 "rank": 22,
 "added": "2026-12-25",
-"id": "reacher"
+"id": "reacher",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "The Agency",
@@ -276,7 +339,10 @@
 "query": "the agency 2024",
 "rank": 23,
 "added": "2026-12-25",
-"id": "the-agency"
+"id": "the-agency",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Lanterns",
@@ -288,7 +354,10 @@
 "query": "lanterns",
 "rank": 24,
 "added": "2026-12-25",
-"id": "lanterns"
+"id": "lanterns",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Last Seen",
@@ -296,11 +365,14 @@
 "hook": "Patrick Brammall, savnet datter",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "last seen 2026",
 "rank": 25,
 "added": "2026-12-25",
-"id": "last-seen"
+"id": "last-seen",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "From",
@@ -312,7 +384,10 @@
 "query": "from 2022",
 "rank": 26,
 "added": "2026-12-25",
-"id": "from"
+"id": "from",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "title": "The Hunting Wives",
@@ -320,11 +395,14 @@
 "hook": "Malin Åkerman, rike fruer i Texas",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "the hunting wives",
 "rank": 27,
 "added": "2026-12-25",
-"id": "the-hunting-wives"
+"id": "the-hunting-wives",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Good Daughter",
@@ -336,7 +414,10 @@
 "query": "the good daughter 2026",
 "rank": 28,
 "added": "2026-12-25",
-"id": "the-good-daughter"
+"id": "the-good-daughter",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Lioness",
@@ -348,7 +429,10 @@
 "query": "lioness",
 "rank": 29,
 "added": "2026-12-25",
-"id": "lioness"
+"id": "lioness",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "The Night Manager",
@@ -356,11 +440,14 @@
 "hook": "Tom Hiddleston, våpenhandlere",
 "service": "Prime Video",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "the night manager",
 "rank": 30,
 "added": "2026-12-25",
-"id": "the-night-manager"
+"id": "the-night-manager",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "For All Mankind",
@@ -368,11 +455,14 @@
 "hook": "Joel Kinnaman, romkappløp og Mars",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
+"verified": true,
 "query": "for all mankind",
 "rank": 31,
 "added": "2026-12-25",
-"id": "for-all-mankind"
+"id": "for-all-mankind",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Monarch: Legacy of Monsters",
@@ -380,11 +470,14 @@
 "hook": "Kurt Russell, Godzillas verden",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
+"verified": true,
 "query": "monarch legacy of monsters",
 "rank": 32,
 "added": "2026-12-25",
-"id": "monarch-legacy-of-monsters"
+"id": "monarch-legacy-of-monsters",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "The Boys",
@@ -392,11 +485,14 @@
 "hook": "Karl Urban, korrupte superhelter",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "the boys",
 "rank": 33,
 "added": "2026-12-25",
-"id": "the-boys"
+"id": "the-boys",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Lucky",
@@ -404,11 +500,14 @@
 "hook": "Anya Taylor-Joy, svindler på flukt",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "lucky 2026",
 "rank": 34,
 "added": "2026-12-25",
-"id": "lucky"
+"id": "lucky",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "The Night Agent",
@@ -416,11 +515,14 @@
 "hook": "Gabriel Basso, FBI-agent",
 "service": "Netflix",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "the night agent",
 "rank": 35,
 "added": "2026-12-25",
-"id": "the-night-agent"
+"id": "the-night-agent",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Tulsa King",
@@ -432,7 +534,10 @@
 "query": "tulsa king",
 "rank": 36,
 "added": "2026-12-25",
-"id": "tulsa-king"
+"id": "tulsa-king",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "The Terminal List",
@@ -440,11 +545,14 @@
 "hook": "Chris Pratt, Navy SEAL",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "the terminal list",
 "rank": 37,
 "added": "2026-12-25",
-"id": "the-terminal-list"
+"id": "the-terminal-list",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Yellowjackets",
@@ -456,7 +564,10 @@
 "query": "yellowjackets",
 "rank": 38,
 "added": "2026-12-25",
-"id": "yellowjackets"
+"id": "yellowjackets",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Steal",
@@ -464,11 +575,14 @@
 "hook": "Sophie Turner, stort ran",
 "service": "Prime Video",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "steal 2026",
 "rank": 39,
 "added": "2026-12-25",
-"id": "steal"
+"id": "steal",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Below",
@@ -476,11 +590,14 @@
 "hook": "Josh Hartnett, sjømonster",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "below 2026",
 "rank": 40,
 "added": "2026-12-25",
-"id": "below"
+"id": "below",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Nocturne",
@@ -488,11 +605,14 @@
 "hook": "Liev Schreiber, drapsmann i fengsel",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "nocturne 2026",
 "rank": 41,
 "added": "2026-12-25",
-"id": "nocturne"
+"id": "nocturne",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Hijack",
@@ -500,11 +620,14 @@
 "hook": "Idris Elba, kapret T-bane i Berlin",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "hijack",
 "rank": 42,
 "added": "2026-12-25",
-"id": "hijack"
+"id": "hijack",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Blade Runner 2099",
@@ -512,11 +635,14 @@
 "hook": "Michelle Yeoh, replikant",
 "service": "Prime Video",
 "genre": "Sci-fi",
-"verified": false,
+"verified": true,
 "query": "blade runner 2099",
 "rank": 43,
 "added": "2026-12-25",
-"id": "blade-runner-2099"
+"id": "blade-runner-2099",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Nemesis",
@@ -524,11 +650,14 @@
 "hook": "politimann mot mestertyv",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "nemesis 2026",
 "rank": 44,
 "added": "2026-12-25",
-"id": "nemesis"
+"id": "nemesis",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Star Trek: Strange New Worlds",
@@ -540,7 +669,10 @@
 "query": "strange new worlds",
 "rank": 45,
 "added": "2026-12-25",
-"id": "star-trek-strange-new-worlds"
+"id": "star-trek-strange-new-worlds",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Cape Fear",
@@ -548,11 +680,14 @@
 "hook": "Javier Bardem, hevntokt",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "cape fear 2026",
 "rank": 46,
 "added": "2026-12-25",
-"id": "cape-fear"
+"id": "cape-fear",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Cross",
@@ -560,11 +695,14 @@
 "hook": "Aldis Hodge, drapsetterforsker",
 "service": "Prime Video",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "cross 2024",
 "rank": 47,
 "added": "2026-12-25",
-"id": "cross"
+"id": "cross",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Run Away",
@@ -572,11 +710,14 @@
 "hook": "James Nesbitt, datter på rømmen",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "run away 2026",
 "rank": 48,
 "added": "2026-12-25",
-"id": "run-away"
+"id": "run-away",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "His & Hers",
@@ -584,11 +725,14 @@
 "hook": "Tessa Thompson, drap i hjembyen",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "his and hers 2026",
 "rank": 49,
 "added": "2026-12-25",
-"id": "his-hers"
+"id": "his-hers",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Man on Fire",
@@ -596,11 +740,14 @@
 "hook": "Yahya Abdul-Mateen II, eksleiesoldat",
 "service": "Netflix",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "man on fire 2026",
 "rank": 50,
 "added": "2026-12-25",
-"id": "man-on-fire"
+"id": "man-on-fire",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Imperfect Women",
@@ -608,23 +755,30 @@
 "hook": "Elisabeth Moss, drap i vennegjengen",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "imperfect women",
 "rank": 51,
 "added": "2026-12-25",
-"id": "imperfect-women"
+"id": "imperfect-women",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "The Capture",
 "season": 3,
 "hook": "Holliday Grainger, deepfake-thriller",
-"service": "TV 2 Play",
+"service": "HBO Max, TV 2 Play",
 "genre": "Spenning",
 "verified": true,
 "query": "The Capture",
 "rank": 52,
 "added": "2026-12-25",
-"id": "the-capture"
+"id": "the-capture",
+"services": [
+"HBO Max",
+"TV 2 Play"
+]
 },
 {
 "title": "The Lincoln Lawyer",
@@ -632,11 +786,14 @@
 "hook": "Manuel Garcia-Rulfo, advokat i baksetet",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "The Lincoln Lawyer",
 "rank": 53,
 "added": "2026-12-25",
-"id": "the-lincoln-lawyer"
+"id": "the-lincoln-lawyer",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Witness",
@@ -644,11 +801,14 @@
 "hook": "Jordan Bolger, sann britisk drapssak",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "The Witness",
 "rank": 54,
 "added": "2026-12-25",
-"id": "the-witness"
+"id": "the-witness",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "A Thousand Blows",
@@ -656,11 +816,14 @@
 "hook": "Stephen Graham, boksing og underverden",
 "service": "Disney+",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "A Thousand Blows",
 "rank": 55,
 "added": "2026-12-25",
-"id": "a-thousand-blows"
+"id": "a-thousand-blows",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Spider-Noir",
@@ -668,11 +831,14 @@
 "hook": "Nicolas Cage, hardkokt 30-tallsdetektiv",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "Spider-Noir",
 "rank": 56,
 "added": "2026-12-25",
-"id": "spider-noir"
+"id": "spider-noir",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Mistenkt (Gone)",
@@ -680,7 +846,7 @@
 "hook": "David Morrissey, rektor under mistanke",
 "service": "NRK TV",
 "genre": "Krim",
-"verified": true,
+"verified": false,
 "query": "Mistenkt (Gone)",
 "rank": 57,
 "added": "2026-12-25",
@@ -690,13 +856,16 @@
 "title": "War",
 "season": 1,
 "hook": "Sienna Miller, skilsmissekrig i retten",
-"service": "HBO Max",
+"service": "Hayu",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "War",
 "rank": 58,
 "added": "2026-12-25",
-"id": "war"
+"id": "war",
+"services": [
+"Hayu"
+]
 },
 {
 "title": "The Devil's Hour",
@@ -704,11 +873,14 @@
 "hook": "Peter Capaldi, tidsløkker og drap",
 "service": "Prime Video",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "The Devil's Hour",
 "rank": 59,
 "added": "2026-12-25",
-"id": "the-devil-s-hour"
+"id": "the-devil-s-hour",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "VisionQuest",
@@ -720,7 +892,10 @@
 "query": "VisionQuest",
 "rank": 60,
 "added": "2026-12-25",
-"id": "visionquest"
+"id": "visionquest",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "The Testaments",
@@ -732,7 +907,10 @@
 "query": "The Testaments",
 "rank": 61,
 "added": "2026-12-25",
-"id": "the-testaments"
+"id": "the-testaments",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Half Man",
@@ -744,7 +922,10 @@
 "query": "Half Man",
 "rank": 62,
 "added": "2026-12-25",
-"id": "half-man"
+"id": "half-man",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Vigil",
@@ -756,7 +937,10 @@
 "query": "Vigil",
 "rank": 63,
 "added": "2026-12-25",
-"id": "vigil"
+"id": "vigil",
+"services": [
+"NRK TV"
+]
 },
 {
 "title": "Blue Lights",
@@ -764,11 +948,14 @@
 "hook": "Siân Brooke, politi i Belfast",
 "service": "NRK TV",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "Blue Lights",
 "rank": 64,
 "added": "2026-12-25",
-"id": "blue-lights"
+"id": "blue-lights",
+"services": [
+"NRK TV"
+]
 },
 {
 "title": "This City Is Ours",
@@ -780,7 +967,10 @@
 "query": "This City Is Ours",
 "rank": 65,
 "added": "2026-12-25",
-"id": "this-city-is-ours"
+"id": "this-city-is-ours",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "title": "Secret Service",
@@ -792,7 +982,10 @@
 "query": "Secret Service",
 "rank": 66,
 "added": "2026-12-25",
-"id": "secret-service"
+"id": "secret-service",
+"services": [
+"NRK TV"
+]
 },
 {
 "title": "12 12 12",
@@ -800,11 +993,14 @@
 "hook": "Anthony Mackie, bankkupp i Zürich",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "12 12 12",
 "rank": 67,
 "added": "2026-12-25",
-"id": "12-12-12"
+"id": "12-12-12",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Shetland",
@@ -816,7 +1012,10 @@
 "query": "Shetland",
 "rank": 68,
 "added": "2026-12-25",
-"id": "shetland"
+"id": "shetland",
+"services": [
+"NRK TV"
+]
 },
 {
 "title": "Strike: The Running Grave",
@@ -824,11 +1023,14 @@
 "hook": "Tom Burke, detektiv mot sekt",
 "service": "HBO Max",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "Strike: The Running Grave",
 "rank": 69,
 "added": "2026-12-25",
-"id": "strike-the-running-grave"
+"id": "strike-the-running-grave",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "The Blame",
@@ -840,19 +1042,26 @@
 "query": "The Blame",
 "rank": 70,
 "added": "2026-12-25",
-"id": "the-blame"
+"id": "the-blame",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "title": "Will Trent",
 "season": 4,
 "hook": "Ramón Rodríguez, skarpsynt GBI-agent",
-"service": "Disney+",
+"service": "Netflix, Disney+",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "Will Trent",
 "rank": 71,
 "added": "2026-12-25",
-"id": "will-trent"
+"id": "will-trent",
+"services": [
+"Netflix",
+"Disney+"
+]
 },
 {
 "title": "The Copenhagen Test",
@@ -864,7 +1073,10 @@
 "query": "The Copenhagen Test",
 "rank": 72,
 "added": "2026-12-25",
-"id": "the-copenhagen-test"
+"id": "the-copenhagen-test",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Agatha Christie's Seven Dials",
@@ -872,11 +1084,14 @@
 "hook": "Mia McKenna-Bruce, Christie-mysterium",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "Agatha Christie's Seven Dials",
 "rank": 73,
 "added": "2026-12-25",
-"id": "agatha-christie-s-seven-dials"
+"id": "agatha-christie-s-seven-dials",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Beauty",
@@ -884,11 +1099,14 @@
 "hook": "Evan Peters, dødelig skjønnhetsvirus",
 "service": "Disney+",
 "genre": "Sci-fi",
-"verified": false,
+"verified": true,
 "query": "The Beauty",
 "rank": 74,
 "added": "2026-12-25",
-"id": "the-beauty"
+"id": "the-beauty",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Scarpetta",
@@ -896,19 +1114,22 @@
 "hook": "Nicole Kidman, rettsmedisiner",
 "service": "Prime Video",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "Scarpetta",
 "rank": 75,
 "added": "2026-12-25",
-"id": "scarpetta"
+"id": "scarpetta",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "The Nest",
 "season": 1,
 "hook": "Sophie Rundle, surrogatmor-mareritt",
-"service": "TV 2 Play",
+"service": "Ikke funnet på norsk tjeneste",
 "genre": "Spenning",
-"verified": true,
+"verified": false,
 "query": "The Nest",
 "rank": 76,
 "added": "2026-12-25",
@@ -924,7 +1145,10 @@
 "query": "Patience",
 "rank": 77,
 "added": "2026-12-25",
-"id": "patience"
+"id": "patience",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "title": "Lynley",
@@ -936,7 +1160,10 @@
 "query": "Lynley",
 "rank": 78,
 "added": "2026-12-25",
-"id": "lynley"
+"id": "lynley",
+"services": [
+"NRK TV"
+]
 },
 {
 "title": "Criminal Minds: Evolution",
@@ -944,11 +1171,14 @@
 "hook": "Joe Mantegna, FBI-profilering",
 "service": "Disney+",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "Criminal Minds: Evolution",
 "rank": 79,
 "added": "2026-12-25",
-"id": "criminal-minds-evolution"
+"id": "criminal-minds-evolution",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Tracker",
@@ -956,11 +1186,14 @@
 "hook": "Justin Hartley, sporer savnede",
 "service": "Disney+",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "Tracker",
 "rank": 80,
 "added": "2026-12-25",
-"id": "tracker"
+"id": "tracker",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "I Will Find You",
@@ -968,11 +1201,14 @@
 "hook": "Sam Worthington, Harlan Coben-jakt",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "I Will Find You",
 "rank": 81,
 "added": "2026-12-25",
-"id": "i-will-find-you"
+"id": "i-will-find-you",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Unchosen",
@@ -980,11 +1216,14 @@
 "hook": "Asa Butterfield, innestengt i sekt",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "Unchosen",
 "rank": 82,
 "added": "2026-12-25",
-"id": "unchosen"
+"id": "unchosen",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "56 Days",
@@ -992,11 +1231,14 @@
 "hook": "Dove Cameron, lik i badekaret",
 "service": "Prime Video",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "56 Days",
 "rank": 83,
 "added": "2026-12-25",
-"id": "56-days"
+"id": "56-days",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "The Murder of JonBenét Ramsey",
@@ -1004,11 +1246,14 @@
 "hook": "Melissa McCarthy, uløst barnedrap",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "The Murder of JonBenét Ramsey",
 "rank": 84,
 "added": "2026-12-25",
-"id": "the-murder-of-jonben-t-ramsey"
+"id": "the-murder-of-jonben-t-ramsey",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Monster: The Lizzie Borden Story",
@@ -1016,11 +1261,14 @@
 "hook": "Ella Beatty, øksedrapene",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "Monster: The Lizzie Borden Story",
 "rank": 85,
 "added": "2026-12-25",
-"id": "monster-the-lizzie-borden-story"
+"id": "monster-the-lizzie-borden-story",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Frisco King",
@@ -1028,23 +1276,29 @@
 "hook": "Samuel L. Jackson, gangster i forstaden",
 "service": "SkyShowtime",
 "genre": "Krim",
-"verified": false,
+"verified": true,
 "query": "Frisco King",
 "rank": 86,
 "added": "2026-12-25",
-"id": "frisco-king"
+"id": "frisco-king",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Kill Jackie",
 "season": 1,
 "hook": "Catherine Zeta-Jones, jaget av leiemordere",
-"service": "Prime Video",
+"service": "HBO Max",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "Kill Jackie",
 "rank": 87,
 "added": "2026-12-25",
-"id": "kill-jackie"
+"id": "kill-jackie",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Vanished",
@@ -1052,11 +1306,14 @@
 "hook": "Kaley Cuoco, kjæresten forsvinner",
 "service": "TV 2 Play",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "Vanished",
 "rank": 88,
 "added": "2026-12-25",
-"id": "vanished"
+"id": "vanished",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "title": "M.I.A.",
@@ -1068,7 +1325,10 @@
 "query": "M.I.A.",
 "rank": 89,
 "added": "2026-12-25",
-"id": "m-i-a"
+"id": "m-i-a",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Prisoner",
@@ -1076,11 +1336,14 @@
 "hook": "Tahar Rahim, farlig fangetransport",
 "service": "SkyShowtime",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "Prisoner",
 "rank": 90,
 "added": "2026-12-25",
-"id": "prisoner"
+"id": "prisoner",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "The Twelve: Cape Rock Killer",
@@ -1092,19 +1355,25 @@
 "query": "The Twelve: Cape Rock Killer",
 "rank": 91,
 "added": "2026-12-25",
-"id": "the-twelve-cape-rock-killer"
+"id": "the-twelve-cape-rock-killer",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "title": "Human Error",
 "season": 1,
 "hook": "Leeanna Walsman, australsk drapsetterforsker",
-"service": "TV 2 Play",
+"service": "Strim",
 "genre": "Krim",
 "verified": true,
 "query": "Human Error",
 "rank": 92,
 "added": "2026-12-25",
-"id": "human-error"
+"id": "human-error",
+"services": [
+"Strim"
+]
 },
 {
 "title": "The Assassin",
@@ -1116,7 +1385,10 @@
 "query": "The Assassin",
 "rank": 93,
 "added": "2026-12-25",
-"id": "the-assassin"
+"id": "the-assassin",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "title": "Body in the Lake",
@@ -1124,7 +1396,7 @@
 "hook": "Britisk krim, lik i innsjøen",
 "service": "TV 2 Play",
 "genre": "Krim",
-"verified": true,
+"verified": false,
 "query": "Body in the Lake",
 "rank": 94,
 "added": "2026-12-25",
@@ -1136,11 +1408,14 @@
 "hook": "Richard Madden, spioner uten hukommelse",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
+"verified": true,
 "query": "Citadel",
 "rank": 95,
 "added": "2026-12-25",
-"id": "citadel"
+"id": "citadel",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "The Last Thing He Told Me",
@@ -1148,23 +1423,29 @@
 "hook": "Jennifer Garner, ektemann på rømmen",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
+"verified": true,
 "query": "The Last Thing He Told Me",
 "rank": 96,
 "added": "2026-12-25",
-"id": "the-last-thing-he-told-me"
+"id": "the-last-thing-he-told-me",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Memory of a Killer",
 "season": 1,
 "hook": "Patrick Dempsey, leiemorder med demens",
-"service": "Viaplay",
+"service": "TV 2 Play",
 "genre": "Spenning",
 "verified": true,
 "query": "Memory of a Killer",
 "rank": 97,
 "added": "2026-12-25",
-"id": "memory-of-a-killer"
+"id": "memory-of-a-killer",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "id": "undersaltmarsh",
@@ -1175,7 +1456,10 @@
 "service": "SkyShowtime",
 "genre": "Krim",
 "verified": true,
-"added": "2026-12-25"
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 }
 ]
 },
@@ -1192,8 +1476,11 @@
 "service": "Apple TV",
 "genre": "Spenning",
 "premiere": "ventet høsten 2027, ikke bekreftet",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "thelastofus",
@@ -1204,8 +1491,11 @@
 "service": "HBO Max",
 "genre": "Sci-fi",
 "premiere": "2027, dato ikke satt",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "3bodyproblem",
@@ -1216,8 +1506,11 @@
 "service": "Netflix",
 "genre": "Sci-fi",
 "premiere": "14. januar 2027",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "fallout",
@@ -1228,8 +1521,11 @@
 "service": "Prime Video",
 "genre": "Sci-fi",
 "premiere": "2027, dato ikke satt",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "silo",
@@ -1240,8 +1536,11 @@
 "service": "Apple TV",
 "genre": "Sci-fi",
 "premiere": "9. juli 2027",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "thenightagent",
@@ -1252,8 +1551,11 @@
 "service": "Netflix",
 "genre": "Action",
 "premiere": "2027, dato ikke satt",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "criminal",
@@ -1288,8 +1590,11 @@
 "service": "HBO Max",
 "genre": "Krim",
 "premiere": "2027, dato ikke satt",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "lineofduty",
@@ -1297,11 +1602,14 @@
 "title": "Line of Duty",
 "season": 7,
 "hook": "Martin Compston, korrupsjonsjegerne tilbake",
-"service": "Ukjent",
+"service": "NRK TV",
 "genre": "Krim",
 "premiere": "2027, dato ikke satt",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"NRK TV"
+]
 },
 {
 "id": "daredevilbornagain",
@@ -1312,8 +1620,11 @@
 "service": "Disney+",
 "genre": "Action",
 "premiere": "ventet mars 2027, ikke bekreftet",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "alienearth",
@@ -1324,8 +1635,11 @@
 "service": "Disney+",
 "genre": "Sci-fi",
 "premiere": "2027, dato ikke satt",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "landman",
@@ -1336,8 +1650,11 @@
 "service": "SkyShowtime",
 "genre": "Spenning",
 "premiere": "tidlig 2027",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "mobland",
@@ -1348,8 +1665,11 @@
 "service": "SkyShowtime",
 "genre": "Krim",
 "premiere": "2027, dato ikke satt",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "paradise",
@@ -1360,8 +1680,11 @@
 "service": "Disney+",
 "genre": "Spenning",
 "premiere": "26. april 2027",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "thewantedman",
@@ -1384,8 +1707,11 @@
 "service": "Apple TV",
 "genre": "Krim",
 "premiere": "19. februar 2027",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "thechain",
@@ -1408,8 +1734,11 @@
 "service": "Netflix",
 "genre": "Krim",
 "premiere": "2027, dato ikke satt",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "thetwin",
@@ -1456,8 +1785,11 @@
 "service": "Netflix",
 "genre": "Krim",
 "premiere": "2027, dato ikke satt",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "thelordsday",
@@ -1480,8 +1812,11 @@
 "service": "Apple TV",
 "genre": "Sci-fi",
 "premiere": "2027, dato ikke satt",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "myronbolitar",
@@ -1516,8 +1851,11 @@
 "service": "Prime Video",
 "genre": "Krim",
 "premiere": "24. februar 2027",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "willtrent",
@@ -1525,11 +1863,15 @@
 "title": "Will Trent",
 "season": 5,
 "hook": "Ramón Rodríguez, skarpsynt etterforsker",
-"service": "Ukjent",
+"service": "Netflix, Disney+",
 "genre": "Krim",
 "premiere": "5. januar 2027 i USA",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"Disney+"
+]
 },
 {
 "id": "tracker",
@@ -1537,11 +1879,14 @@
 "title": "Tracker",
 "season": 4,
 "hook": "Justin Hartley, finner savnede",
-"service": "Ukjent",
+"service": "Disney+",
 "genre": "Action",
 "premiere": "17. januar 2027 i USA",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "therookienorth",
@@ -1569,8 +1914,11 @@
 "hook": "Stephen Graham, sønnen siktet for drap",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "andor",
@@ -1580,8 +1928,11 @@
 "hook": "Diego Luna, opprør mot imperiet",
 "service": "Disney+",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "severance",
@@ -1591,8 +1942,11 @@
 "hook": "Adam Scott, delt hukommelse",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "pluribus",
@@ -1602,8 +1956,11 @@
 "hook": "Rhea Seehorn, verden blir ett sinn",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "slowhorses",
@@ -1613,8 +1970,11 @@
 "hook": "Gary Oldman, MI5",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "thelowdown",
@@ -1622,7 +1982,7 @@
 "title": "The Lowdown",
 "season": 1,
 "hook": "Ethan Hawke, journalist i Tulsa",
-"service": "Disney+",
+"service": "Ikke funnet på norsk tjeneste",
 "genre": "Krim",
 "verified": false,
 "added": "2026-12-25"
@@ -1635,8 +1995,11 @@
 "hook": "Sydney Chandler, romvesener på jorda",
 "service": "Disney+",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "task",
@@ -1646,8 +2009,11 @@
 "hook": "Mark Ruffalo, FBI mot ransbande",
 "service": "HBO Max",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "strangerthings",
@@ -1656,9 +2022,12 @@
 "hook": "Millie Bobby Brown, siste kamp mot Upside Down",
 "service": "Netflix",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "added": "2026-12-26",
-"rank": 9
+"rank": 9,
+"services": [
+"Netflix"
+]
 },
 {
 "id": "deptq",
@@ -1668,8 +2037,11 @@
 "hook": "Matthew Goode, gamle saker i Edinburgh",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "thelastofus",
@@ -1679,8 +2051,11 @@
 "hook": "Pedro Pascal, etter pandemien",
 "service": "HBO Max",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "bluelights",
@@ -1690,8 +2065,11 @@
 "hook": "Siân Brooke, politi i Belfast",
 "service": "NRK TV",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"NRK TV"
+]
 },
 {
 "id": "deathbylightning",
@@ -1701,8 +2079,11 @@
 "hook": "Michael Shannon, attentatet på president Garfield",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "thediplomat",
@@ -1712,8 +2093,11 @@
 "hook": "Keri Russell, ambassadør",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "daredevilbornagain",
@@ -1723,8 +2107,11 @@
 "hook": "Charlie Cox, blind advokat",
 "service": "Disney+",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "paradise",
@@ -1734,8 +2121,11 @@
 "hook": "Sterling K. Brown, presidentens livvakt",
 "service": "Disney+",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "thiscityisours",
@@ -1745,8 +2135,11 @@
 "hook": "Sean Bean, gangsterarv i Liverpool",
 "service": "TV 2 Play",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "id": "reacher",
@@ -1756,8 +2149,11 @@
 "hook": "Alan Ritchson, eksmilitær",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "thebeastinme",
@@ -1767,8 +2163,11 @@
 "hook": "Claire Danes, mistenkelig nabo",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "athousandblows",
@@ -1778,8 +2177,11 @@
 "hook": "Stephen Graham, boksing og tyveri i London",
 "service": "Disney+",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "darkwinds",
@@ -1787,10 +2189,13 @@
 "title": "Dark Winds",
 "season": 3,
 "hook": "Zahn McClarnon, navajo-politi",
-"service": "TV 2 Play",
+"service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "blackmirror",
@@ -1800,8 +2205,11 @@
 "hook": "Antologi om teknologi",
 "service": "Netflix",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "suspecttheshootingofjeancharlesdemenezes",
@@ -1811,8 +2219,11 @@
 "hook": "Edison Alcaide, politiets fatale feil",
 "service": "Disney+",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "mobland",
@@ -1822,8 +2233,11 @@
 "hook": "Tom Hardy, mafiafikser",
 "service": "SkyShowtime",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "unforgotten",
@@ -1831,10 +2245,13 @@
 "title": "Unforgotten",
 "season": 6,
 "hook": "Sinéad Keenan, gamle drapssaker",
-"service": "NRK TV",
+"service": "BritBox",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"BritBox"
+]
 },
 {
 "id": "allherfault",
@@ -1844,8 +2261,11 @@
 "hook": "Sarah Snook, sønnen forsvinner",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "americanprimeval",
@@ -1855,8 +2275,11 @@
 "hook": "Taylor Kitsch, brutal kamp i Vesten",
 "service": "Netflix",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "devilindisguisejohnwaynegacy",
@@ -1866,8 +2289,11 @@
 "hook": "Michael Chernus, seriemorderen Gacy",
 "service": "SkyShowtime",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "landman",
@@ -1877,8 +2303,11 @@
 "hook": "Billy Bob Thornton, oljebransjen i Texas",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "1923",
@@ -1888,8 +2317,11 @@
 "hook": "Harrison Ford, familien forsvarer ranchen",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "dexterresurrection",
@@ -1899,8 +2331,11 @@
 "hook": "Michael C. Hall, seriemorder",
 "service": "SkyShowtime",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "duster",
@@ -1910,8 +2345,11 @@
 "hook": "Josh Holloway, sjåfør for gangstere",
 "service": "HBO Max",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "dopethief",
@@ -1921,8 +2359,11 @@
 "hook": "Brian Tyree Henry, falske narkoagenter",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "thehandmaidstale",
@@ -1930,10 +2371,16 @@
 "title": "The Handmaid's Tale",
 "season": 6,
 "hook": "Elisabeth Moss, oppgjøret med Gilead",
-"service": "HBO Max",
+"service": "Netflix, HBO Max",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"HBO Max",
+"Prime Video",
+"Viaplay"
+]
 },
 {
 "id": "blackrabbit",
@@ -1943,8 +2390,11 @@
 "hook": "Jude Law, brødre i trøbbel",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "genv",
@@ -1954,8 +2404,11 @@
 "hook": "Jaz Sinclair, mørke hemmeligheter på superskole",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "monstertheedgeinstory",
@@ -1965,8 +2418,11 @@
 "hook": "Charlie Hunnam, seriemorder",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "startrekstrangenewworlds",
@@ -1976,8 +2432,11 @@
 "hook": "Anson Mount, kaptein Pike",
 "service": "SkyShowtime",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "lockerbiethebombingofpanam103",
@@ -1985,7 +2444,7 @@
 "title": "Lockerbie: The Bombing of Pan Am 103",
 "season": 1,
 "hook": "Connor Swindells, etterforskningen av bomben",
-"service": "Netflix",
+"service": "Ikke funnet på norsk tjeneste",
 "genre": "Krim",
 "verified": false,
 "added": "2026-12-25"
@@ -1996,10 +2455,13 @@
 "title": "Will Trent",
 "season": 3,
 "hook": "Ramón Rodríguez, etterforsker i Atlanta",
-"service": "Disney+",
+"service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "downcemeteryroad",
@@ -2009,8 +2471,11 @@
 "hook": "Emma Thompson, privatdetektiv",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "shetland",
@@ -2020,8 +2485,11 @@
 "hook": "Ashley Jensen, drap på øyene",
 "service": "NRK TV",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"NRK TV"
+]
 },
 {
 "id": "tulsaking",
@@ -2031,8 +2499,11 @@
 "hook": "Sylvester Stallone, mafiaboss",
 "service": "SkyShowtime",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "lockerbieasearchfortruth",
@@ -2042,8 +2513,11 @@
 "hook": "Colin Firth, far søker sannheten",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "smoke",
@@ -2053,8 +2527,11 @@
 "hook": "Taron Egerton, jakt på brannstiftere",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "longbrightriver",
@@ -2064,8 +2541,11 @@
 "hook": "Amanda Seyfried, politi i Philadelphia",
 "service": "Viaplay",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Viaplay"
+]
 },
 {
 "id": "thegirlfriend",
@@ -2075,8 +2555,11 @@
 "hook": "Robin Wright, mor mot svigerdatter",
 "service": "Prime Video",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "foundation",
@@ -2086,8 +2569,11 @@
 "hook": "Jared Harris, imperiets fall",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "criminalmindsevolution",
@@ -2097,8 +2583,11 @@
 "hook": "Joe Mantegna, FBI-profilerere",
 "service": "Disney+",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "yellowjackets",
@@ -2108,8 +2597,11 @@
 "hook": "Melanie Lynskey, fortiden innhenter",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "thenightagent",
@@ -2119,8 +2611,11 @@
 "hook": "Gabriel Basso, FBI-agent",
 "service": "Netflix",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "thewaterfront",
@@ -2130,8 +2625,11 @@
 "hook": "Holt McCallany, familie med skitne penger",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "mayorofkingstown",
@@ -2141,8 +2639,11 @@
 "hook": "Jeremy Renner, fengselsby",
 "service": "SkyShowtime",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "you",
@@ -2152,8 +2653,11 @@
 "hook": "Penn Badgley, forfører og morder",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "ballard",
@@ -2163,8 +2667,11 @@
 "hook": "Maggie Q, uløste saker i LA",
 "service": "Prime Video",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "therecruit",
@@ -2174,8 +2681,11 @@
 "hook": "Noah Centineo, ung CIA-advokat",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "thehuntingwives",
@@ -2185,8 +2695,11 @@
 "hook": "Malin Åkerman, rike fruer i Texas",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "theterminallistdarkwolf",
@@ -2196,8 +2709,11 @@
 "hook": "Taylor Kitsch, soldat blir agent",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "wayward",
@@ -2207,8 +2723,11 @@
 "hook": "Toni Collette, skole med mørk side",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "murdaughdeathinthefamily",
@@ -2218,8 +2737,11 @@
 "hook": "Jason Clarke, advokatdynasti faller",
 "service": "Disney+",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "thetwistedtaleofamandaknox",
@@ -2229,8 +2751,11 @@
 "hook": "Grace Van Patten, drapssaken i Italia",
 "service": "Disney+",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "hostage",
@@ -2240,8 +2765,11 @@
 "hook": "Suranne Jones, statsminister presses",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "untamed",
@@ -2251,8 +2779,11 @@
 "hook": "Eric Bana, drap i nasjonalparken",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "therig",
@@ -2262,8 +2793,11 @@
 "hook": "Iain Glen, ukjent kraft på havet",
 "service": "Prime Video",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "zeroday",
@@ -2273,8 +2807,11 @@
 "hook": "Robert De Niro, dataangrep på USA",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "911",
@@ -2284,8 +2821,11 @@
 "hook": "Angela Bassett, nødetatene i Los Angeles",
 "service": "Disney+",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "oncall",
@@ -2295,8 +2835,11 @@
 "hook": "Troian Bellisario, patrulje i Long Beach",
 "service": "Prime Video",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "thebettersister",
@@ -2306,8 +2849,11 @@
 "hook": "Jessica Biel, søstre og et drap",
 "service": "Prime Video",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "thesurvivors",
@@ -2317,8 +2863,11 @@
 "hook": "Charlie Vickers, drap i kystby",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "missingyou",
@@ -2328,8 +2877,11 @@
 "hook": "Rosalind Eleazar, eksen dukker opp på datingapp",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "invasion",
@@ -2339,8 +2891,11 @@
 "hook": "Golshifteh Farahani, romvesenangrep",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "surface",
@@ -2350,8 +2905,11 @@
 "hook": "Gugu Mbatha-Raw, jakt på egen fortid",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "malice",
@@ -2361,8 +2919,11 @@
 "hook": "Jack Whitehall, barnevakt med hevnplan",
 "service": "Prime Video",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "theirisaffair",
@@ -2372,8 +2933,11 @@
 "hook": "Niamh Algar, kodeknekker på flukt",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "thestolengirl",
@@ -2383,8 +2947,11 @@
 "hook": "Denise Gough, datteren forsvinner",
 "service": "Disney+",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "nineperfectstrangers",
@@ -2394,8 +2961,11 @@
 "hook": "Nicole Kidman, mystisk kuropphold",
 "service": "Prime Video",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "atomic",
@@ -2405,8 +2975,11 @@
 "hook": "Alfie Allen, uran på avveie i ørkenen",
 "service": "SkyShowtime",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "lazarus",
@@ -2414,10 +2987,13 @@
 "title": "Lazarus",
 "season": 1,
 "hook": "Sam Claflin, Harlan Coben-mysterium",
-"service": "Prime Video",
+"service": "HBO Max",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "happyface",
@@ -2427,8 +3003,11 @@
 "hook": "Annaleigh Ashford, datter av seriemorder",
 "service": "SkyShowtime",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "thelastfrontier",
@@ -2438,8 +3017,11 @@
 "hook": "Jason Clarke, fanger løs i Alaska",
 "service": "Apple TV",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "littledisasters",
@@ -2447,10 +3029,13 @@
 "title": "Little Disasters",
 "season": 1,
 "hook": "Diane Kruger, skadet baby og mistanke",
-"service": "SkyShowtime",
+"service": "TV 2 Play",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "id": "goodamericanfamily",
@@ -2460,8 +3045,11 @@
 "hook": "Ellen Pompeo, omstridt adopsjon",
 "service": "Disney+",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "theabandons",
@@ -2471,8 +3059,11 @@
 "hook": "Lena Headey, to familier i krig",
 "service": "Netflix",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "ironheart",
@@ -2482,8 +3073,11 @@
 "hook": "Dominique Thorne, ung oppfinner i rustning",
 "service": "Disney+",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "911nashville",
@@ -2493,8 +3087,11 @@
 "hook": "Chris O'Donnell, redningsmannskap i Nashville",
 "service": "Disney+",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "butterfly",
@@ -2504,8 +3101,11 @@
 "hook": "Daniel Dae Kim, eksagent og datter",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "primetarget",
@@ -2515,8 +3115,11 @@
 "hook": "Leo Woodall, matematiker på flukt",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "countdown",
@@ -2526,8 +3129,11 @@
 "hook": "Jensen Ackles, spesialenhet i LA",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 }
 ]
 },
@@ -2543,8 +3149,11 @@
 "hook": "Gary Oldman, MI5",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "thepenguin",
@@ -2554,8 +3163,11 @@
 "hook": "Colin Farrell, gangster i Gotham",
 "service": "HBO Max",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "saynothing",
@@ -2565,8 +3177,11 @@
 "hook": "Lola Petticrew, konflikten i Nord-Irland",
 "service": "Disney+",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "fallout",
@@ -2576,8 +3191,11 @@
 "hook": "Ella Purnell, etter atomkrigen",
 "service": "Prime Video",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "ripley",
@@ -2587,8 +3205,11 @@
 "hook": "Andrew Scott, bedrager i Italia",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "thedayofthejackal",
@@ -2598,8 +3219,11 @@
 "hook": "Eddie Redmayne, leiemorder",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "silo",
@@ -2609,8 +3233,11 @@
 "hook": "Rebecca Ferguson, underjordisk silo",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "truedetectivenightcountry",
@@ -2620,8 +3247,11 @@
 "hook": "Jodie Foster, drap i Alaska",
 "service": "HBO Max",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "theboys",
@@ -2631,8 +3261,11 @@
 "hook": "Karl Urban, korrupte superhelter",
 "service": "Prime Video",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "bluelights",
@@ -2642,8 +3275,11 @@
 "hook": "Siân Brooke, politi i Belfast",
 "service": "NRK TV",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"NRK TV"
+]
 },
 {
 "id": "thediplomat",
@@ -2653,8 +3289,11 @@
 "hook": "Keri Russell, ambassadør",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "presumedinnocent",
@@ -2664,8 +3303,11 @@
 "hook": "Jake Gyllenhaal, anklaget aktor",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "3bodyproblem",
@@ -2675,8 +3317,11 @@
 "hook": "Jess Hong, kontakt med verdensrommet",
 "service": "Netflix",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "tokyovice",
@@ -2686,8 +3331,11 @@
 "hook": "Ansel Elgort, journalist mot yakuza",
 "service": "HBO Max",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "darkmatter",
@@ -2697,8 +3345,11 @@
 "hook": "Joel Edgerton, parallelle verdener",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "boyswallowsuniverse",
@@ -2708,8 +3359,11 @@
 "hook": "Travis Fimmel, oppvekst blant gangstere",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "blackdoves",
@@ -2719,8 +3373,11 @@
 "hook": "Keira Knightley, spion i London",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "thesympathizer",
@@ -2730,8 +3387,11 @@
 "hook": "Hoa Xuande, spion med to lojaliteter",
 "service": "HBO Max",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "theoldman",
@@ -2741,8 +3401,11 @@
 "hook": "Jeff Bridges, eksagent på flukt",
 "service": "Disney+",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "landman",
@@ -2752,8 +3415,11 @@
 "hook": "Billy Bob Thornton, oljebransjen i Texas",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "tulsaking",
@@ -2763,8 +3429,11 @@
 "hook": "Sylvester Stallone, mafiaboss",
 "service": "SkyShowtime",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "supacell",
@@ -2774,8 +3443,11 @@
 "hook": "Tosin Cole, superkrefter i Sør-London",
 "service": "Netflix",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "sherwood",
@@ -2783,10 +3455,13 @@
 "title": "Sherwood",
 "season": 2,
 "hook": "David Morrissey, drap splitter gruveby",
-"service": "NRK TV",
+"service": "BritBox",
 "genre": "Krim",
 "verified": true,
-"added": "2026-12-25"
+"added": "2026-12-25",
+"services": [
+"BritBox"
+]
 },
 {
 "id": "criminalrecord",
@@ -2796,8 +3471,11 @@
 "hook": "Peter Capaldi, London-politi",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "mastersoftheair",
@@ -2807,8 +3485,11 @@
 "hook": "Austin Butler, bombefly i krigen",
 "service": "Apple TV",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "getmillieblack",
@@ -2818,8 +3499,11 @@
 "hook": "Tamara Lawrance, etterforsker på Jamaica",
 "service": "HBO Max",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "lioness",
@@ -2829,8 +3513,11 @@
 "hook": "Zoe Saldaña, CIA-infiltratører",
 "service": "SkyShowtime",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "manhunt",
@@ -2840,8 +3527,11 @@
 "hook": "Tobias Menzies, jakten på Lincolns morder",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "theagency",
@@ -2851,8 +3541,11 @@
 "hook": "Michael Fassbender, CIA",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "sugar",
@@ -2862,8 +3555,11 @@
 "hook": "Colin Farrell, privatdetektiv",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "thelincolnlawyer",
@@ -2873,8 +3569,11 @@
 "hook": "Manuel Garcia-Rulfo, advokat fra baksetet",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "underthebridge",
@@ -2882,10 +3581,13 @@
 "title": "Under the Bridge",
 "season": 1,
 "hook": "Riley Keough, drap på ungjente",
-"service": "Disney+",
+"service": "Viaplay",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Viaplay"
+]
 },
 {
 "id": "dexteroriginalsin",
@@ -2895,8 +3597,11 @@
 "hook": "Patrick Gibson, den unge Dexter",
 "service": "SkyShowtime",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "mayorofkingstown",
@@ -2906,8 +3611,11 @@
 "hook": "Jeremy Renner, fengselsby",
 "service": "SkyShowtime",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "striketheinkblackheart",
@@ -2917,8 +3625,11 @@
 "hook": "Tom Burke, privatetterforsker i nettjungelen",
 "service": "HBO Max",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "from",
@@ -2926,10 +3637,14 @@
 "title": "From",
 "season": 3,
 "hook": "Harold Perrineau, byen ingen kan forlate",
-"service": "TV 2 Play",
+"service": "Netflix, TV 2 Play",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"TV 2 Play"
+]
 },
 {
 "id": "cross",
@@ -2939,8 +3654,11 @@
 "hook": "Aldis Hodge, drapsetterforsker",
 "service": "Prime Video",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "fightnightthemilliondollarheist",
@@ -2950,8 +3668,11 @@
 "hook": "Kevin Hart, ran etter Ali-kampen",
 "service": "SkyShowtime",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "criminalmindsevolution",
@@ -2961,8 +3682,11 @@
 "hook": "Joe Mantegna, FBI-profilerere",
 "service": "Disney+",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "monsterslyleanderikmenendez",
@@ -2972,8 +3696,11 @@
 "hook": "Cooper Koch, brødre dreper foreldre",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "tracker",
@@ -2983,8 +3710,11 @@
 "hook": "Justin Hartley, sporer opp savnede",
 "service": "Disney+",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "rebus",
@@ -2992,7 +3722,7 @@
 "title": "Rebus",
 "season": 1,
 "hook": "Richard Rankin, politimann i Edinburgh",
-"service": "Viaplay",
+"service": "Ikke funnet på norsk tjeneste",
 "genre": "Krim",
 "verified": false,
 "added": "2026-12-25"
@@ -3005,8 +3735,11 @@
 "hook": "Kelly Reilly, krigen om ranchen",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "duneprophecy",
@@ -3016,8 +3749,11 @@
 "hook": "Emily Watson, mektig søsterorden",
 "service": "HBO Max",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"HBO Max"
+]
 },
 {
 "id": "disclaimer",
@@ -3027,8 +3763,11 @@
 "hook": "Cate Blanchett, hemmelighet avsløres",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "shardlake",
@@ -3038,8 +3777,11 @@
 "hook": "Arthur Hughes, drap i Tudor-England",
 "service": "Disney+",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "evil",
@@ -3049,8 +3791,11 @@
 "hook": "Katja Herbers, mystiske saker",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "themadness",
@@ -3060,8 +3805,11 @@
 "hook": "Colman Domingo, anklaget for drap",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "echo",
@@ -3071,8 +3819,11 @@
 "hook": "Alaqua Cox, hevn i Oklahoma",
 "service": "Disney+",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "startrekdiscovery",
@@ -3082,8 +3833,11 @@
 "hook": "Sonequa Martin-Green, siste ferd i verdensrommet",
 "service": "SkyShowtime",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "911",
@@ -3093,8 +3847,11 @@
 "hook": "Angela Bassett, nødetatene i Los Angeles",
 "service": "Disney+",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "sealteam",
@@ -3102,10 +3859,14 @@
 "title": "SEAL Team",
 "season": 7,
 "hook": "David Boreanaz, siste oppdrag",
-"service": "SkyShowtime",
+"service": "Netflix, Viaplay",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix",
+"Viaplay"
+]
 },
 {
 "id": "foolmeonce",
@@ -3115,8 +3876,11 @@
 "hook": "Michelle Keegan, død mann på overvåkningskamera",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "sexybeast",
@@ -3126,8 +3890,11 @@
 "hook": "James McArdle, ran i London på 90-tallet",
 "service": "SkyShowtime",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "territory",
@@ -3137,8 +3904,11 @@
 "hook": "Anna Torv, maktkamp på kvegfarm",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "theperfectcouple",
@@ -3148,8 +3918,11 @@
 "hook": "Nicole Kidman, lik i bryllupet",
 "service": "Netflix",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "constellation",
@@ -3159,8 +3932,11 @@
 "hook": "Noomi Rapace, ulykke i rommet",
 "service": "Apple TV",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "eric",
@@ -3170,8 +3946,11 @@
 "hook": "Benedict Cumberbatch, sønnen forsvinner",
 "service": "Netflix",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Netflix"
+]
 },
 {
 "id": "outerrange",
@@ -3181,8 +3960,11 @@
 "hook": "Josh Brolin, mystisk hull på ranchen",
 "service": "Prime Video",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
+]
 },
 {
 "id": "theveil",
@@ -3192,8 +3974,11 @@
 "hook": "Elisabeth Moss, agent på oppdrag",
 "service": "Disney+",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "applesneverfall",
@@ -3203,8 +3988,11 @@
 "hook": "Annette Bening, moren forsvinner",
 "service": "SkyShowtime",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "before",
@@ -3214,8 +4002,11 @@
 "hook": "Billy Crystal, barnepsykiater på dypt vann",
 "service": "Apple TV",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "deathandotherdetails",
@@ -3225,8 +4016,11 @@
 "hook": "Mandy Patinkin, mord på luksuscruise",
 "service": "Disney+",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "911lonestar",
@@ -3236,8 +4030,11 @@
 "hook": "Rob Lowe, brannmann i Texas",
 "service": "Disney+",
 "genre": "Action",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Disney+"
+]
 },
 {
 "id": "thoseabouttodie",
@@ -3245,7 +4042,7 @@
 "title": "Those About to Die",
 "season": 1,
 "hook": "Anthony Hopkins, intriger på arenaen i Roma",
-"service": "Prime Video",
+"service": "Ikke funnet på norsk tjeneste",
 "genre": "Action",
 "verified": false,
 "added": "2026-12-25"
@@ -3258,8 +4055,11 @@
 "hook": "Natalie Portman, drap i Baltimore",
 "service": "Apple TV",
 "genre": "Krim",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Apple TV"
+]
 },
 {
 "id": "insomnia",
@@ -3267,10 +4067,13 @@
 "title": "Insomnia",
 "season": 1,
 "hook": "Vicky McClure, søvnløs advokat mister grepet",
-"service": "SkyShowtime",
+"service": "Viaplay",
 "genre": "Spenning",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Viaplay"
+]
 },
 {
 "id": "halo",
@@ -3280,8 +4083,11 @@
 "hook": "Pablo Schreiber, krig i rommet",
 "service": "SkyShowtime",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "id": "snowpiercer",
@@ -3289,10 +4095,13 @@
 "title": "Snowpiercer",
 "season": 4,
 "hook": "Daveed Diggs, toget etter istiden",
-"service": "Netflix",
+"service": "SkyShowtime",
 "genre": "Sci-fi",
-"verified": false,
-"added": "2026-12-25"
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 }
 ]
 },
@@ -3309,7 +4118,10 @@
 "verified": true,
 "id": "from",
 "rank": 1,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "id": "widowsbay",
@@ -3318,9 +4130,12 @@
 "hook": "Matthew Rhys, hjemsøkt øysamfunn",
 "service": "Apple TV",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "added": "2026-12-26",
-"rank": 2
+"rank": 2,
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "The Witness",
@@ -3331,7 +4146,10 @@
 "verified": true,
 "id": "thewitness",
 "rank": 3,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Trust Me: The False Prophet",
@@ -3342,7 +4160,10 @@
 "verified": true,
 "id": "trustmethefalseprophet",
 "rank": 4,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "A Killer Story",
@@ -3350,10 +4171,13 @@
 "hook": "Dana Chandler, uskyldig dømt?",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "akillerstory",
 "rank": 5,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Something Very Bad Is Going to Happen",
@@ -3364,7 +4188,10 @@
 "verified": true,
 "id": "somethingverybadisgoingtohappen",
 "rank": 6,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Should I Marry a Murderer?",
@@ -3375,7 +4202,10 @@
 "verified": true,
 "id": "shouldimarryamurderer",
 "rank": 7,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Murder 101",
@@ -3386,7 +4216,10 @@
 "verified": true,
 "id": "murder101",
 "rank": 8,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Yellowjackets",
@@ -3397,7 +4230,10 @@
 "verified": true,
 "id": "yellowjackets",
 "rank": 9,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Carrie",
@@ -3408,7 +4244,10 @@
 "verified": true,
 "id": "carrie",
 "rank": 10,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Monster: The Lizzie Borden Story",
@@ -3419,7 +4258,10 @@
 "verified": true,
 "id": "monsterthelizziebordenstory",
 "rank": 11,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Believe Me",
@@ -3430,7 +4272,10 @@
 "verified": true,
 "id": "believeme",
 "rank": 12,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"TV 2 Play"
+]
 },
 {
 "title": "Below",
@@ -3441,7 +4286,10 @@
 "verified": true,
 "id": "below",
 "rank": 13,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Trials of Karen Read",
@@ -3452,7 +4300,10 @@
 "verified": true,
 "id": "thetrialsofkarenread",
 "rank": 14,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Devil's Hour",
@@ -3460,10 +4311,13 @@
 "hook": "Jessica Raine, marerittaktige syner",
 "service": "Prime Video",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "thedevilshour",
 "rank": 15,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "The Body",
@@ -3474,7 +4328,10 @@
 "verified": true,
 "id": "thebody",
 "rank": 16,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Legends",
@@ -3485,7 +4342,10 @@
 "verified": true,
 "id": "legends",
 "rank": 17,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Death of the Pastor's Wife",
@@ -3496,7 +4356,10 @@
 "verified": true,
 "id": "deathofthepastorswife",
 "rank": 18,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Idaho Murders: College Nightmare",
@@ -3507,7 +4370,10 @@
 "verified": true,
 "id": "theidahomurderscollegenightmare",
 "rank": 19,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Michael Jackson: The Verdict",
@@ -3518,7 +4384,10 @@
 "verified": true,
 "id": "michaeljacksontheverdict",
 "rank": 20,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Taken: Natalee Holloway",
@@ -3529,7 +4398,10 @@
 "verified": true,
 "id": "takennataleeholloway",
 "rank": 21,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Altruists",
@@ -3540,7 +4412,10 @@
 "verified": true,
 "id": "thealtruists",
 "rank": 22,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Murder of JonBenét Ramsey",
@@ -3551,7 +4426,10 @@
 "verified": true,
 "id": "themurderofjonbentramsey",
 "rank": 23,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Crystal Lake",
@@ -3562,7 +4440,10 @@
 "verified": true,
 "id": "crystallake",
 "rank": 24,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Twisted Yoga",
@@ -3573,7 +4454,10 @@
 "verified": true,
 "id": "twistedyoga",
 "rank": 25,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "Murder in Glitterball City",
@@ -3581,10 +4465,13 @@
 "hook": "Drap i Louisville, to mistenkte",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "murderinglitterballcity",
 "rank": 26,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Lost Women of Alaska",
@@ -3592,16 +4479,19 @@
 "hook": "Drepte urfolkskvinner i Anchorage",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "lostwomenofalaska",
 "rank": 27,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Friends Like These: The Murder of Skylar Neese",
 "season": 1,
 "hook": "Skylar Neese, sveket av venner",
-"service": "Disney+",
+"service": "Ikke funnet på norsk tjeneste",
 "genre": "True crime",
 "verified": false,
 "id": "friendslikethesethemurderofskylarneese",
@@ -3614,10 +4504,13 @@
 "hook": "Gammel drapssak og spøkelse",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "thepetcemeterymurdersaghoststory",
 "rank": 29,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Bring Me the Beauties: A Model Cult",
@@ -3625,10 +4518,13 @@
 "hook": "Dommedagssekt rekrutterte modeller",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "bringmethebeautiesamodelcult",
 "rank": 30,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "One Night in Idaho: Catching a Killer",
@@ -3650,7 +4546,10 @@
 "verified": true,
 "id": "theboroughs",
 "rank": 32,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Beauty",
@@ -3658,10 +4557,13 @@
 "hook": "Evan Peters, dødelig skjønnhetsvirus",
 "service": "Disney+",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "thebeauty",
 "rank": 33,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Unmasking a Monster: Aileen Wuornos",
@@ -3669,10 +4571,13 @@
 "hook": "Aileen Wuornos, kvinnelig seriemorder",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "unmaskingamonsteraileenwuornos",
 "rank": 34,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "American Horror Story",
@@ -3680,10 +4585,13 @@
 "hook": "Heksene og Marie Laveau tilbake",
 "service": "Disney+",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "americanhorrorstory",
 "rank": 35,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 }
 ]
 },
@@ -3695,13 +4603,17 @@
 "title": "From",
 "season": 5,
 "hook": "Harold Perrineau, siste sesong",
-"service": "TV 2 Play",
+"service": "Netflix, TV 2 Play",
 "genre": "Skrekk",
 "verified": true,
 "premiere": "2027, dato ikke satt",
 "id": "from",
 "rank": 1,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix",
+"TV 2 Play"
+]
 },
 {
 "title": "Ascension",
@@ -3709,7 +4621,7 @@
 "hook": "Caitríona Balfe, mystisk sekt",
 "service": "Apple TV",
 "genre": "Skrekk",
-"verified": true,
+"verified": false,
 "premiere": "2027, dato ikke satt",
 "id": "ascension",
 "rank": 2,
@@ -3721,11 +4633,14 @@
 "hook": "Sydney Chandler, romvesener på jorda",
 "service": "Disney+",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "premiere": "2027, dato ikke satt",
 "id": "alienearth",
 "rank": 3,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Guilty Creatures",
@@ -3733,7 +4648,7 @@
 "hook": "Julia Garner, drap i Tallahassee",
 "service": "Apple TV",
 "genre": "True crime",
-"verified": true,
+"verified": false,
 "premiere": "2027, dato ikke satt",
 "id": "guiltycreatures",
 "rank": 4,
@@ -3745,23 +4660,29 @@
 "hook": "Skrekkantologi, ny sesong",
 "service": "Disney+",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "premiere": "2027, dato ikke satt",
 "id": "americanhorrorstory",
 "rank": 5,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "The Walking Dead: Daryl Dixon",
 "season": 4,
 "hook": "Norman Reedus, siste sesong",
-"service": "Ukjent",
+"service": "Disney+",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "premiere": "21. februar 2027",
 "id": "thewalkingdeaddaryldixon",
 "rank": 6,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Fear Not",
@@ -3781,7 +4702,7 @@
 "hook": "Mystiske dødsfall i Coronado",
 "service": "Netflix",
 "genre": "True crime",
-"verified": true,
+"verified": false,
 "premiere": "6. januar 2027",
 "id": "thebodyatthemansion",
 "rank": 8,
@@ -3829,11 +4750,14 @@
 "hook": "Cassie Jo Stoddart, drept 2006",
 "service": "Disney+",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "premiere": "11. februar 2027",
 "id": "thescreammurderatrueteenhorrorstory",
 "rank": 12,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "The Trial of Mavis Eccleston",
@@ -3860,9 +4784,12 @@
 "hook": "Millie Bobby Brown, siste kamp mot Upside Down",
 "service": "Netflix",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "added": "2026-12-26",
-"rank": 1
+"rank": 1,
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Alien: Earth",
@@ -3873,7 +4800,10 @@
 "verified": true,
 "id": "alienearth",
 "rank": 2,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "The Last of Us",
@@ -3881,10 +4811,13 @@
 "hook": "Hevn etter pandemien",
 "service": "HBO Max",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "thelastofus",
 "rank": 3,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "The Mortician",
@@ -3892,10 +4825,13 @@
 "hook": "Begravelsesbyrå med mørke hemmeligheter",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "themortician",
 "rank": 4,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "IT: Welcome to Derry",
@@ -3903,10 +4839,13 @@
 "hook": "Forhistorien til klovnen Pennywise",
 "service": "HBO Max",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "itwelcometoderry",
 "rank": 5,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "The Yogurt Shop Murders",
@@ -3914,10 +4853,13 @@
 "hook": "Uoppklart firedobbeltdrap i Texas",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "theyogurtshopmurders",
 "rank": 6,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Death by Lightning",
@@ -3925,10 +4867,13 @@
 "hook": "Attentatet mot president Garfield",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "deathbylightning",
 "rank": 7,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Devil in Disguise: John Wayne Gacy",
@@ -3936,10 +4881,13 @@
 "hook": "Seriemorderen bak klovnemasken",
 "service": "SkyShowtime",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "devilindisguisejohnwaynegacy",
 "rank": 8,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Yellowjackets",
@@ -3947,21 +4895,27 @@
 "hook": "Overlevende hjemsøkes av villmarken",
 "service": "SkyShowtime",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "yellowjackets",
 "rank": 9,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Devil in the Family: The Fall of Ruby Franke",
 "season": 1,
 "hook": "Familiebloggeren dømt for barnemishandling",
-"service": "Disney+",
+"service": "NRK TV",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "devilinthefamilythefallofrubyfranke",
 "rank": 10,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"NRK TV"
+]
 },
 {
 "title": "Toxic Town",
@@ -3969,10 +4923,13 @@
 "hook": "Giftskandalen i Corby",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "toxictown",
 "rank": 11,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Lockerbie: A Search for Truth",
@@ -3980,10 +4937,13 @@
 "hook": "En far jakter sannheten om flybomben",
 "service": "SkyShowtime",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "lockerbieasearchfortruth",
 "rank": 12,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Apple Cider Vinegar",
@@ -3991,10 +4951,13 @@
 "hook": "Influenseren som løy om kreft",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "applecidervinegar",
 "rank": 13,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Walking Dead: Dead City",
@@ -4002,10 +4965,13 @@
 "hook": "Maggie og Negan i Manhattan",
 "service": "Disney+",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "thewalkingdeaddeadcity",
 "rank": 14,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Conversations with a Killer: The Son of Sam Tapes",
@@ -4013,10 +4979,13 @@
 "hook": "Seriemorderen David Berkowitz",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "conversationswithakillerthesonofsamtapes",
 "rank": 15,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Attack on London: Hunting the 7/7 Bombers",
@@ -4024,10 +4993,13 @@
 "hook": "Jakten etter terroren i London",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "attackonlondonhuntingthe77bombers",
 "rank": 16,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Walking Dead: Daryl Dixon",
@@ -4038,7 +5010,10 @@
 "verified": true,
 "id": "thewalkingdeaddaryldixon",
 "rank": 17,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Sean Combs: The Reckoning",
@@ -4046,10 +5021,13 @@
 "hook": "Anklagene mot Diddy",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "seancombsthereckoning",
 "rank": 18,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Cold Case: The Tylenol Murders",
@@ -4057,10 +5035,13 @@
 "hook": "Uoppklarte forgiftninger",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "coldcasethetylenolmurders",
 "rank": 19,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Suspect: The Shooting of Jean Charles de Menezes",
@@ -4068,10 +5049,13 @@
 "hook": "Uskyldig skutt av politiet",
 "service": "Disney+",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "suspecttheshootingofjeancharlesdemenezes",
 "rank": 20,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "American Manhunt: O.J. Simpson",
@@ -4079,10 +5063,13 @@
 "hook": "Drapssaken som lamslo USA",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "americanmanhuntojsimpson",
 "rank": 21,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "American Manhunt: Osama bin Laden",
@@ -4090,10 +5077,13 @@
 "hook": "Den lange terroristjakten",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "americanmanhuntosamabinladen",
 "rank": 22,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Smoke",
@@ -4101,10 +5091,13 @@
 "hook": "Jakten på en brannstifter, løst basert på ekte sak",
 "service": "Apple TV",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "smoke",
 "rank": 23,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "One Night in Idaho: The College Murders",
@@ -4123,10 +5116,13 @@
 "hook": "Britisk seriemorderpar",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "fredandrosewestabritishhorrorstory",
 "rank": 25,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "American Murder: Gabby Petito",
@@ -4134,16 +5130,19 @@
 "hook": "Forsvinningen som gikk viralt",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "americanmurdergabbypetito",
 "rank": 26,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Lockerbie: The Bombing of Pan Am 103",
 "season": 1,
 "hook": "Etterforskningen av flybomben",
-"service": "Netflix",
+"service": "Ikke funnet på norsk tjeneste",
 "genre": "True crime",
 "verified": false,
 "id": "lockerbiethebombingofpanam103",
@@ -4156,10 +5155,13 @@
 "hook": "Morderen som inspirerte Psycho",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "monstertheedgeinstory",
 "rank": 28,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Twisted Tale of Amanda Knox",
@@ -4167,10 +5169,13 @@
 "hook": "Drapssiktet utvekslingsstudent",
 "service": "Disney+",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "thetwistedtaleofamandaknox",
 "rank": 29,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Gone Girls: The Long Island Serial Killer",
@@ -4178,10 +5183,13 @@
 "hook": "Drapene ved Gilgo Beach",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "gonegirlsthelongislandserialkiller",
 "rank": 30,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Murdaugh: Death in the Family",
@@ -4189,10 +5197,13 @@
 "hook": "Advokatdynastiet som raknet",
 "service": "Disney+",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "murdaughdeathinthefamily",
 "rank": 31,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Bad Influence: The Dark Side of Kidfluencing",
@@ -4200,10 +5211,13 @@
 "hook": "Overgrep bak barnekanaler",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "badinfluencethedarksideofkidfluencing",
 "rank": 32,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Rig",
@@ -4211,16 +5225,19 @@
 "hook": "Ukjent trussel fra havdypet",
 "service": "Prime Video",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "therig",
 "rank": 33,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Scamanda",
 "season": 1,
 "hook": "Bloggeren som fabrikkerte kreft",
-"service": "Disney+",
+"service": "Ikke funnet på norsk tjeneste",
 "genre": "True crime",
 "verified": false,
 "id": "scamanda",
@@ -4233,10 +5250,13 @@
 "hook": "Forsvant fra et cruiseskip",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "amybradleyismissing",
 "rank": 35,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Good American Family",
@@ -4244,10 +5264,13 @@
 "hook": "Adoptivsaken rundt Natalia Grace",
 "service": "Disney+",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "goodamericanfamily",
 "rank": 36,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Spy High",
@@ -4255,10 +5278,13 @@
 "hook": "Skolen som overvåket elever via webkamera",
 "service": "Prime Video",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "spyhigh",
 "rank": 37,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "The Fox Hollow Murders: Playground of a Serial Killer",
@@ -4266,10 +5292,13 @@
 "hook": "Likfunn på en gård i Indiana",
 "service": "Disney+",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "thefoxhollowmurdersplaygroundofaserialkiller",
 "rank": 38,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Stalking Samantha: 13 Years of Terror",
@@ -4277,10 +5306,13 @@
 "hook": "Forfulgt i tretten år",
 "service": "Disney+",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "stalkingsamantha13yearsofterror",
 "rank": 39,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Love Con Revenge",
@@ -4288,10 +5320,13 @@
 "hook": "Kjærlighetssvindlere avsløres",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "loveconrevenge",
 "rank": 40,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 }
 ]
 },
@@ -4305,10 +5340,13 @@
 "hook": "IRA og forsvinningene i Belfast",
 "service": "Disney+",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "saynothing",
 "rank": 1,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Baby Reindeer",
@@ -4316,32 +5354,43 @@
 "hook": "Komiker utsatt for stalker",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "babyreindeer",
 "rank": 2,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Jinx",
 "season": 2,
 "hook": "Robert Durst-saken fortsetter",
-"service": "HBO Max",
+"service": "HBO Max, Viaplay",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "thejinx",
 "rank": 3,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max",
+"Viaplay"
+]
 },
 {
 "title": "From",
 "season": 3,
 "hook": "Fanget i en by med monstre",
-"service": "HBO Max",
+"service": "Netflix, TV 2 Play",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "from",
 "rank": 4,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix",
+"TV 2 Play"
+]
 },
 {
 "title": "Evil",
@@ -4352,7 +5401,10 @@
 "verified": true,
 "id": "evil",
 "rank": 5,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Quiet on Set: The Dark Side of Kids TV",
@@ -4360,10 +5412,13 @@
 "hook": "Overgrep bak barne-TV",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "quietonsetthedarksideofkidstv",
 "rank": 6,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "American Nightmare",
@@ -4371,21 +5426,27 @@
 "hook": "Kidnappingen ingen trodde på",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "americannightmare",
 "rank": 7,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Under the Bridge",
 "season": 1,
 "hook": "Drapet på Reena Virk",
-"service": "Disney+",
+"service": "Viaplay",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "underthebridge",
 "rank": 8,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Viaplay"
+]
 },
 {
 "title": "Chimp Crazy",
@@ -4393,10 +5454,13 @@
 "hook": "Sjimpanseeiere og bortføringsmysterium",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "chimpcrazy",
 "rank": 9,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Dancing for the Devil: The 7M TikTok Cult",
@@ -4404,10 +5468,13 @@
 "hook": "Dansere i en sekt",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "dancingforthedevilthe7mtiktokcult",
 "rank": 10,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Devil's Hour",
@@ -4415,10 +5482,13 @@
 "hook": "Peter Capaldi og marerittene klokken 03.33",
 "service": "Prime Video",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "thedevilshour",
 "rank": 11,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Manhunt",
@@ -4426,10 +5496,13 @@
 "hook": "Jakten på Lincolns drapsmann",
 "service": "Apple TV",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "manhunt",
 "rank": 12,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "The Truth About Jim",
@@ -4437,10 +5510,13 @@
 "hook": "Var stefaren en seriemorder?",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "thetruthaboutjim",
 "rank": 13,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "The Walking Dead: Daryl Dixon",
@@ -4451,7 +5527,10 @@
 "verified": true,
 "id": "thewalkingdeaddaryldixon",
 "rank": 14,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "The Synanon Fix",
@@ -4468,12 +5547,15 @@
 "title": "Cult Massacre: One Day in Jonestown",
 "season": 1,
 "hook": "Massedøden i Guyana",
-"service": "Disney+",
+"service": "NRK TV",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "cultmassacreonedayinjonestown",
 "rank": 16,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"NRK TV"
+]
 },
 {
 "title": "Monsters: The Lyle and Erik Menendez Story",
@@ -4481,10 +5563,13 @@
 "hook": "Brødrene som drepte foreldrene",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "monstersthelyleanderikmenendezstory",
 "rank": 17,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "The Program: Cons, Cults and Kidnapping",
@@ -4492,10 +5577,13 @@
 "hook": "Oppgjør med brutale ungdomsinstitusjoner",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "theprogramconscultsandkidnapping",
 "rank": 18,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Into the Fire: The Lost Daughter",
@@ -4503,10 +5591,13 @@
 "hook": "Mor leter etter bortadoptert datter",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "intothefirethelostdaughter",
 "rank": 19,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Griselda",
@@ -4514,10 +5605,13 @@
 "hook": "Sofía Vergara som narkobaron",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "griselda",
 "rank": 20,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "This Is the Zodiac Speaking",
@@ -4525,10 +5619,13 @@
 "hook": "Nye spor om Zodiac-morderen",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "thisisthezodiacspeaking",
 "rank": 21,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Them: The Scare",
@@ -4536,10 +5633,13 @@
 "hook": "Grufulle drap i 1990-tallets Los Angeles",
 "service": "Prime Video",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "themthescare",
 "rank": 22,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Prime Video"
+]
 },
 {
 "title": "Fight Night: The Million Dollar Heist",
@@ -4547,10 +5647,13 @@
 "hook": "Ranet etter Ali-kampen",
 "service": "SkyShowtime",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "fightnightthemilliondollarheist",
 "rank": 23,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Teacup",
@@ -4561,7 +5664,10 @@
 "verified": true,
 "id": "teacup",
 "rank": 24,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "The Man with 1000 Kids",
@@ -4569,10 +5675,13 @@
 "hook": "Sæddonoren som løy",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "themanwith1000kids",
 "rank": 25,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Grotesquerie",
@@ -4580,10 +5689,13 @@
 "hook": "Niecy Nash jakter en bestialsk morder",
 "service": "Disney+",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "grotesquerie",
 "rank": 26,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "American Conspiracy: The Octopus Murders",
@@ -4591,10 +5703,13 @@
 "hook": "Journalistdød og konspirasjon",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "americanconspiracytheoctopusmurders",
 "rank": 27,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "American Sports Story: Aaron Hernandez",
@@ -4602,10 +5717,13 @@
 "hook": "NFL-stjernen dømt for drap",
 "service": "Disney+",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "americansportsstoryaaronhernandez",
 "rank": 28,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Ashley Madison: Sex, Lies and Scandal",
@@ -4624,10 +5742,13 @@
 "hook": "Yogaguru og overgrepsanklager",
 "service": "HBO Max",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "breathoffire",
 "rank": 30,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"HBO Max"
+]
 },
 {
 "title": "Hysteria!",
@@ -4638,7 +5759,10 @@
 "verified": true,
 "id": "hysteria",
 "rank": 31,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"SkyShowtime"
+]
 },
 {
 "title": "Homicide: New York",
@@ -4657,10 +5781,13 @@
 "hook": "Romkamerater fra helvete",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "worstroommateever",
 "rank": 33,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Dirty Pop: The Boy Band Scam",
@@ -4668,10 +5795,13 @@
 "hook": "Svindelen bak boybandene",
 "service": "Netflix",
 "genre": "True crime",
-"verified": false,
+"verified": true,
 "id": "dirtypoptheboybandscam",
 "rank": 34,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Netflix"
+]
 },
 {
 "title": "Homicide: Los Angeles",
@@ -4688,7 +5818,7 @@
 "title": "Mastermind: To Think Like a Killer",
 "season": 1,
 "hook": "Pioneren innen gjerningsmannsprofiler",
-"service": "Disney+",
+"service": "Ikke funnet på norsk tjeneste",
 "genre": "True crime",
 "verified": false,
 "id": "mastermindtothinklikeakiller",
@@ -4701,10 +5831,13 @@
 "hook": "Noomi Rapace og skremmende hendelser etter romferd",
 "service": "Apple TV",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "constellation",
 "rank": 37,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Apple TV"
+]
 },
 {
 "title": "American Horror Story",
@@ -4715,7 +5848,10 @@
 "verified": true,
 "id": "americanhorrorstory",
 "rank": 38,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Disney+"
+]
 },
 {
 "title": "Before",
@@ -4723,10 +5859,13 @@
 "hook": "Billy Crystal i psykologisk grøsser",
 "service": "Apple TV",
 "genre": "Skrekk",
-"verified": false,
+"verified": true,
 "id": "before",
 "rank": 39,
-"added": "2026-12-26"
+"added": "2026-12-26",
+"services": [
+"Apple TV"
+]
 }
 ]
 }
