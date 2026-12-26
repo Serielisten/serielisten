@@ -64,7 +64,7 @@ function tabs(){
   var profs=[["felles","Felles"]].concat(members.map(function(x){return [x.profile,x.name]}));
   if(!profs.some(function(p){return p[0]===S.prof}))S.prof="felles";
   if(S.view==="mine"&&S.prof!=="a")S.view="topp";
-  if(S.htab==="kansellert")S.htab="alle";
+  if(S.htab==="kansellert"||S.htab==="underveis")S.htab="alle";
   var m=S.view==="mine";
   document.body.classList.toggle("locked",!!db&&!me);
   buttons("profiles",profs,"prof");
@@ -72,7 +72,7 @@ function tabs(){
   var views=[["alle","Alle år"],["y2024","2024"],["y2025","2025"],["topp","2026"],["y2027","2027"]];
   if(S.prof==="a")views.push(["mine","Mine serier"]);
   buttons("views",views,"view");
-  buttons("tabs",m?[["alle","Alle"],["serpaa","Ser på"],["vil","Vil se"],["underveis","På pause"],["ferdig","Sett"]]:[["alle","Alle"],["usett","Ikke sett"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"],["ny","Nye"]],m?"htab":"tab");
+  buttons("tabs",m?[["alle","Alle"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"]]:[["alle","Alle"],["usett","Ikke sett"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"],["ny","Nye"]],m?"htab":"tab");
   $("genre").hidden=$("service").hidden=$("sort").hidden=m;
   $("add").hidden=!(m&&canEdit());
   $("import").hidden=!(m&&me&&S.prof===me.profile);
@@ -203,7 +203,7 @@ function about(body,r){
 /* ---------- liste ---------- */
 function controls(body,title,h){
   var acts=el("div","acts");
-  [["ferdig","Sett"],["serpaa","Ser på"],["vil","Vil se"],["underveis","På pause"]].forEach(function(k){
+  [["ferdig","Sett"],["serpaa","Ser på"],["vil","Vil se"]].forEach(function(k){
     var b=el("button",null,k[1]);b.type="button";b.setAttribute("aria-pressed",!!h&&h.status===k[0]);
     b.disabled=!!me&&!canEdit();b.onclick=function(){setStatus(title,k[0])};acts.appendChild(b);
   });
@@ -217,7 +217,7 @@ function card(cls,rank,title,h,head,season,extra){
   side.appendChild(shot);li.appendChild(side);
   head(body);
   var facts=el("div","tags"),next=h&&h.status==="serpaa"?el("div","next","Henter neste episode …"):null;
-  var tracking=!!h&&(h.status==="serpaa"||h.status==="underveis"),prog=el("div");
+  var tracking=!!h&&h.status==="serpaa",prog=el("div");
   body.appendChild(facts);
   if(next)body.appendChild(next);
   controls(body,title,h);
@@ -318,7 +318,8 @@ function setStatus(title,status){
   if(h&&h.status===status){
     if(d.prev&&d.prev!==status)d.status=d.prev;
     else if((!d.at||(status==="ferdig"&&d.at===lastAired(title)))&&!d.note&&!d.service){write(title,null);return}
-    else d.status="underveis";
+    else if(status==="serpaa"){toast("Velg «Ingen episoder sett» først hvis dere vil fjerne den.");return}
+    else d.status="serpaa";
     d.prev=null;
   }else{
     if(h)d.prev=h.status;d.status=status;
@@ -339,7 +340,9 @@ function load(){
     if(r[0].error||r[1].error){failed(r[0].error||r[1].error);return}
     members=r[0].data;
     me=members.filter(function(m){return m.user_id===uid})[0]||null;
-    marks={};r[1].data.forEach(function(x){(marks[x.profile]||(marks[x.profile]={}))[x.key]=x});
+    marks={};r[1].data.forEach(function(x){
+      if(x.status==="underveis")x.status="serpaa";          // «På pause» er fjernet
+      if(x.prev==="underveis")x.prev="serpaa";(marks[x.profile]||(marks[x.profile]={}))[x.key]=x});
     note=me?"":"Kontoen er ikke lagt til som medlem ennå.";
     account();redraw();
   });
@@ -389,7 +392,7 @@ $("file").onchange=function(){
     [["own",me.profile],["felles","felles"]].forEach(function(p){
       Object.keys(data[p[0]]||{}).forEach(function(k){
         var h=data[p[0]][k];
-        all.push({profile:p[1],key:norm(h.title),title:h.title,status:h.status,at:h.at||"",service:h.service||"",note:h.note||""});
+        all.push({profile:p[1],key:norm(h.title),title:h.title,status:h.status==="underveis"?"serpaa":h.status,at:h.at||"",service:h.service||"",note:h.note||""});
       });
     });
     return db.from("marks").upsert(all,{ignoreDuplicates:true}).then(function(r){
