@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Serielisten</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#b4431f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Serielisten">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Serielisten</h1>
+<p class="sub" id="sub"></p>
+<form id="account" hidden></form>
+<div class="tabs" id="profiles" role="group" aria-label="Profil"></div>
+<div class="tabs" id="views"></div>
+<div class="tabs" id="cats" hidden></div>
+<div class="tools">
+<input id="q" type="search" placeholder="Søk på tittel eller skuespiller" aria-label="Søk">
+<select id="genre" aria-label="Sjanger"></select>
+<select id="service" aria-label="Strømmetjeneste"></select>
+</div>
+<select id="sort" aria-label="Sortering"><option value="rang">Sorter: rangering</option><option value="dato">Sorter: premieredato</option><option value="tittel">Sorter: tittel A–Å</option></select>
+<div class="tabs" id="tabs"></div>
+<form id="add" class="add" hidden><input id="nt" placeholder="Ny serie" aria-label="Tittel"><input id="na" placeholder="S01E01" aria-label="Episode"><button>Legg til</button></form>
+<label id="import" hidden>Importer serielisten fra fil: <input type="file" id="file" accept=".json,application/json"></label>
+<ol id="list"></ol>
+<p id="msg">Henter listen …</p>
+<footer>Bilder og episodedatoer fra <a href="https://www.tvmaze.com" target="_blank" rel="noopener">TVmaze</a> (CC BY-SA)</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

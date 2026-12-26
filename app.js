@@ -1,0 +1,283 @@
+(function(){
+var $=function(i){return document.getElementById(i)};
+var S={q:"",genre:"",service:"",tab:"alle",view:"topp",htab:"alle",order:"rang",cat:"skrekk",prof:"felles"};
+try{Object.assign(S,JSON.parse(localStorage.getItem("valg"))||{})}catch(e){}
+function keep(){try{localStorage.setItem("valg",JSON.stringify(S))}catch(e){}}
+var LISTS=null,marks={},members=[],me=null,db=null,note="";
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function norm(t){return t.toLowerCase().replace(/[^a-z0-9æøå]+/g,"")}
+function member(){return members.filter(function(m){return m.profile===S.prof})[0]}
+function canEdit(){return !!me&&(S.prof==="felles"||S.prof===me.profile)}
+function skrekk(){var m=member();return !!(m&&m.horror)&&S.cat==="skrekk"}
+function listKey(){return (skrekk()?"s_":"")+S.view}
+function current(){return LISTS&&LISTS[listKey()]}
+function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,100):[]}
+function mine(){return marks[S.prof]||(marks[S.prof]={})}
+function entry(title){return mine()[norm(title)]||null}
+
+/* ---------- visning ---------- */
+function buttons(id,items,key){
+  var box=$(id);box.textContent="";
+  items.forEach(function(t){
+    var b=el("button",null,t[1]);b.type="button";b.setAttribute("aria-pressed",S[key]===t[0]);
+    b.onclick=function(){
+      if(document.activeElement&&document.activeElement.tagName==="INPUT")document.activeElement.blur();
+      S[key]=t[0];keep();tabs();draw();
+    };box.appendChild(b);
+  });
+}
+function tabs(){
+  var m=S.view==="mine";
+  var profs=[["felles","Felles"]].concat(members.map(function(x){return [x.profile,x.name]}));
+  if(!profs.some(function(p){return p[0]===S.prof}))S.prof="felles";
+  buttons("profiles",profs,"prof");
+  $("profiles").hidden=!me;
+  buttons("views",[["topp","2026"],["y2027","2027"],["y2025","2025"],["y2024","2024"],["mine","Mine serier"]],"view");
+  var h=member();$("cats").hidden=!(h&&h.horror)||m;
+  buttons("cats",[["skrekk","Skrekk og true crime"],["krim","Krim og spenning"]],"cat");
+  buttons("tabs",m?[["alle","Alle"],["serpaa","Ser på"],["vil","Vil se"],["underveis","På pause"],["ferdig","Sett"],["kansellert","Kansellert"]]:[["alle","Alle"],["usett","Ikke sett"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"],["ny","Nye"]],m?"htab":"tab");
+  $("genre").hidden=$("service").hidden=$("sort").hidden=m;
+  $("add").hidden=!(m&&canEdit());
+  $("import").hidden=!(m&&me&&S.prof===me.profile);
+  if(!m){fill("genre","Alle sjangre");fill("service","Alle tjenester")}
+  var o=$("sort").options[1];o.hidden=o.disabled=S.view!=="y2027";
+  $("sort").value=S.order==="dato"&&S.view!=="y2027"?"rang":S.order;
+  var d=current(),t=skrekk()?"Skrekk og true crime":"Krim, spenning, action og sci-fi";
+  if(!m&&d)t+=" · "+rows().length+" serier · oppdatert "+d.updated.split("-").reverse().join(".");
+  if(me&&!canEdit())t+=" · du kan se, men ikke endre";
+  $("sub").textContent=t;
+}
+function fill(id,label){
+  var s=$(id),vals=[];
+  rows().forEach(function(r){if(r[id]&&vals.indexOf(r[id])<0)vals.push(r[id])});
+  vals.sort();s.textContent="";s.appendChild(new Option(label,""));
+  vals.forEach(function(v){s.appendChild(new Option(v,v))});
+  if(LISTS&&vals.indexOf(S[id])<0)S[id]="";
+  s.value=S[id];
+}
+function when(p){
+  p=(p||"").toLowerCase();
+  if(p.indexOf("ikke satt")>=0)return 9999;
+  var mn=["januar","februar","mars","april","mai","juni","juli","august","september","oktober","november","desember"];
+  for(var m=0;m<12;m++){
+    var x=p.match(new RegExp("(?:(\\d{1,2})\\.\\s*)?\\b"+mn[m]+"\\b"));
+    if(x)return (m+1)*100+(x[1]?+x[1]:32);
+  }
+  if(p.indexOf("tidlig")>=0)return 232;
+  if(p.indexOf("våren")>=0)return 450;
+  if(p.indexOf("sommer")>=0)return 750;
+  if(p.indexOf("høst")>=0)return 1050;
+  return 9999;
+}
+
+/* ---------- bilder og neste episode fra TVmaze ---------- */
+var queue=[],busy=false,cache={};
+try{cache=JSON.parse(localStorage.getItem("tv"))||{}}catch(e){}
+function info(title,done){
+  var k=norm(title),c=cache[k];
+  if(c&&Date.now()-c.t<864e5){done(c);return}
+  queue.push({title:title,k:k,done:done});pump();
+}
+function pump(){
+  if(busy||!queue.length)return;
+  var j=queue.shift();
+  if(cache[j.k]&&Date.now()-cache[j.k].t<864e5){j.done(cache[j.k]);pump();return}
+  busy=true;
+  var q=j.title.replace(/\s*\(.*\)$/,"");
+  fetch("https://api.tvmaze.com/search/shows?q="+encodeURIComponent(q)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(res){
+    var same=res.filter(function(x){return norm(x.show.name)===norm(q)});
+    same.sort(function(a,b){return String(b.show.premiered||"").localeCompare(String(a.show.premiered||""))});
+    var hit=(same[0]||res[0]||{}).show,c={t:Date.now(),img:hit&&hit.image?hit.image.medium:"",next:""};
+    var link=hit&&hit._links&&hit._links.nextepisode;
+    if(!link)return c;
+    return fetch(link.href.replace(/^http:/,"https:")).then(function(r){return r.json()}).then(function(e){
+      var p=function(n){return (n<10?"0":"")+n};
+      c.next="Neste: S"+p(e.season)+"E"+p(e.number||0)+(e.airdate?" · "+new Date(e.airdate+"T12:00:00").toLocaleDateString("nb-NO",{weekday:"long",day:"numeric",month:"long"}):"");
+      return c;
+    });
+  }).then(function(c){
+    cache[j.k]=c;try{localStorage.setItem("tv",JSON.stringify(cache))}catch(e){}
+    j.done(c);
+  }).catch(function(){}).then(function(){setTimeout(function(){busy=false;pump()},600)});
+}
+var seen=window.IntersectionObserver?new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){seen.unobserve(e.target);e.target.load()}});
+},{rootMargin:"300px"}):null;
+function poster(li,title,nextBox){
+  var img=el("img","poster");img.alt="";
+  li.load=function(){info(title,function(c){
+    if(c.img&&c.img.indexOf("https://")===0)img.src=c.img;
+    if(nextBox)nextBox.textContent=c.next||"Ingen ny episodedato kjent";
+  })};
+  if(seen)seen.observe(li);else li.load();
+  return img;
+}
+
+/* ---------- liste ---------- */
+function controls(body,title,h){
+  var acts=el("div","acts");
+  [["ferdig","Sett"],["serpaa","Ser på"],["vil","Vil se"],["underveis","På pause"]].forEach(function(k){
+    var b=el("button",null,k[1]);b.type="button";b.setAttribute("aria-pressed",!!h&&h.status===k[0]);
+    b.disabled=!canEdit();b.onclick=function(){setStatus(title,k[0])};acts.appendChild(b);
+  });
+  body.appendChild(acts);
+  if(h&&(h.at||h.status==="serpaa"||h.status==="underveis")){
+    var lab=el("label","ep","Sett til og med "),i=el("input");
+    i.value=h.at||"";i.placeholder="S01E01";i.disabled=!canEdit();
+    i.onchange=function(){var v=i.value.trim();i.blur();write(title,Object.assign({},h,{at:v}))};
+    lab.appendChild(i);body.appendChild(lab);
+  }
+}
+function isNew(r,d){return r.added&&r.added>d.seeded&&(Date.now()-Date.parse(r.added))<30*864e5}
+function card(cls,rank,title,h,head){
+  var li=el("li",cls),body=el("div"),next=h&&h.status==="serpaa"?el("div","next","Henter neste episode …"):null;
+  if(rank!=null)li.appendChild(el("div","rank",rank));
+  li.appendChild(poster(li,title,next));
+  head(body);
+  if(next)body.appendChild(next);
+  if(me)controls(body,title,h);
+  li.appendChild(body);return li;
+}
+function draw(){
+  var list=$("list");
+  if(list.contains(document.activeElement)&&document.activeElement.tagName==="INPUT")return;
+  if(seen)seen.disconnect();queue.length=0;
+  var q=S.q.trim().toLowerCase(),n=0,total=0;list.textContent="";
+  if(S.view==="mine"){
+    var all=Object.keys(mine()).map(function(k){return mine()[k]}).sort(function(a,b){return a.title.localeCompare(b.title,"nb")});
+    total=all.length;
+    all.forEach(function(h){
+      if(q&&h.title.toLowerCase().indexOf(q)<0)return;
+      if(S.htab!=="alle"&&h.status!==S.htab)return;
+      n++;
+      list.appendChild(card("h",null,h.title,h,function(body){
+        body.appendChild(el("h2",null,h.title));
+        var t=[h.status==="kansellert"?"Kansellert":"",h.service,h.note].filter(Boolean).join(" · ");
+        if(t)body.appendChild(el("div","tags",t));
+      }));
+    });
+  }else{
+    var d=current(),shown=rows(),place={};total=shown.length;
+    shown.forEach(function(r,i){place[r.id]=i+1});
+    if(S.view==="y2027"&&S.order==="dato")shown.sort(function(a,b){return when(a.premiere)-when(b.premiere)||a.rank-b.rank});
+    if(S.order==="tittel")shown.sort(function(a,b){return a.title.localeCompare(b.title,"nb")});
+    shown.forEach(function(r){
+      var h=entry(r.title),st=h&&h.status;
+      if(q&&(r.title+" "+r.hook).toLowerCase().indexOf(q)<0)return;
+      if(S.genre&&r.genre!==S.genre)return;
+      if(S.service&&r.service!==S.service)return;
+      if(S.tab==="usett"&&st&&st!=="vil")return;
+      if((S.tab==="serpaa"||S.tab==="vil"||S.tab==="ferdig")&&st!==S.tab)return;
+      if(S.tab==="ny"&&!isNew(r,d))return;
+      n++;
+      list.appendChild(card(st==="ferdig"?"seen":"",place[r.id],r.title,h,function(body){
+        var h2=el("h2"),a=el("a",null,r.title+(r.season>1?" – sesong "+r.season:""));
+        a.href="https://www.imdb.com/find/?s=tt&ttype=tv&q="+encodeURIComponent(r.query||r.title);
+        a.target="_blank";a.rel="noopener";h2.appendChild(a);
+        if(isNew(r,d))h2.appendChild(el("span","new","NY"));
+        body.appendChild(h2);body.appendChild(el("p","hook",r.hook));
+        var tg=el("div","tags");tg.appendChild(el("b",null,r.service));
+        tg.appendChild(document.createTextNode(" · "+r.genre+(r.premiere?" · "+r.premiere:"")+(r.verified?"":" · ikke sjekket for Norge")));
+        body.appendChild(tg);
+      }));
+    });
+  }
+  $("msg").textContent=note||(S.view!=="mine"&&!LISTS?"Henter listen …":S.view==="mine"&&!me?"Logg inn for å se seriene dine.":!total?"Ingen serier her ennå.":!n?"Ingen serier passer filteret.":"");
+}
+function redraw(){tabs();draw()}
+
+/* ---------- lagring ---------- */
+function failed(){note="Klarte ikke å lagre eller hente. Sjekk nettet og prøv igjen.";draw()}
+function write(title,next){
+  if(!canEdit())return;
+  var prof=S.prof,k=norm(title),box=mine(),old=box[k];
+  if(next)box[k]=next;else delete box[k];
+  note="";draw();
+  var q=next?db.from("marks").upsert({profile:prof,key:k,title:next.title,status:next.status,at:next.at||"",service:next.service||"",note:next.note||"",prev:next.prev||null})
+            :db.from("marks").delete().match({profile:prof,key:k});
+  q.then(function(r){
+    if(!r.error)return;
+    if(old)box[k]=old;else delete box[k];
+    failed();
+  });
+}
+function setStatus(title,status){
+  var h=entry(title),d=Object.assign({title:title,at:"",service:"",note:""},h||{});
+  if(h&&h.status===status){
+    if(d.prev&&d.prev!==status)d.status=d.prev;
+    else if(!d.at&&!d.note&&!d.service){write(title,null);return}
+    else d.status="underveis";
+    d.prev=null;
+  }else{if(h)d.prev=h.status;d.status=status}
+  write(title,d);
+}
+function load(){
+  return Promise.all([db.from("members").select("*").order("profile"),db.from("marks").select("*").limit(5000)]).then(function(r){
+    if(r[0].error||r[1].error){failed();return}
+    members=r[0].data;
+    me=members.filter(function(m){return m.user_id===me.id})[0]||null;
+    marks={};r[1].data.forEach(function(x){(marks[x.profile]||(marks[x.profile]={}))[x.key]=x});
+    note=me?"":"Kontoen er ikke lagt til som medlem ennå.";
+    account();redraw();
+  });
+}
+
+/* ---------- innlogging ---------- */
+function account(){
+  var f=$("account");f.textContent="";f.hidden=false;
+  if(!db){f.textContent="Innlogging er ikke satt opp ennå. Listene kan leses.";return}
+  if(me){
+    f.appendChild(el("span",null,"Logget inn som "+(me.name||"")));
+    var out=el("button",null,"Logg ut");out.type="button";
+    out.onclick=function(){db.auth.signOut().then(function(){location.reload()})};
+    f.appendChild(out);return;
+  }
+  var m=el("input"),p=el("input");
+  m.type="email";m.placeholder="E-post";m.autocomplete="username";m.required=true;
+  p.type="password";p.placeholder="Passord";p.autocomplete="current-password";p.required=true;
+  f.appendChild(m);f.appendChild(p);f.appendChild(el("button",null,"Logg inn"));
+  f.onsubmit=function(e){
+    e.preventDefault();
+    db.auth.signInWithPassword({email:m.value.trim(),password:p.value}).then(function(r){
+      if(r.error){note="Feil e-post eller passord.";draw();return}
+      me=r.data.user;load();
+    });
+  };
+}
+
+$("q").value=S.q;
+$("q").oninput=function(){S.q=this.value;keep();draw()};
+["genre","service"].forEach(function(id){$(id).onchange=function(){S[id]=this.value;keep();draw()}});
+$("sort").onchange=function(){S.order=this.value;keep();draw()};
+$("add").onsubmit=function(e){
+  e.preventDefault();
+  var t=$("nt").value.trim();
+  if(!norm(t))return;
+  if(entry(t)){note="Den ligger allerede i listen.";draw();return}
+  write(t,{title:t,status:"serpaa",at:$("na").value.trim(),service:"",note:""});
+  $("nt").value="";$("na").value="";
+};
+$("file").onchange=function(){
+  var file=this.files[0],input=this;if(!file)return;
+  file.text().then(function(txt){
+    var data=JSON.parse(txt),all=[];
+    [["own",me.profile],["felles","felles"]].forEach(function(p){
+      Object.keys(data[p[0]]||{}).forEach(function(k){
+        var h=data[p[0]][k];
+        all.push({profile:p[1],key:norm(h.title),title:h.title,status:h.status,at:h.at||"",service:h.service||"",note:h.note||""});
+      });
+    });
+    return db.from("marks").upsert(all,{ignoreDuplicates:true}).then(function(r){
+      if(r.error)throw r.error;
+      return load().then(function(){note="Importen er ferdig.";draw()});
+    });
+  }).catch(function(){note="Klarte ikke å importere filen.";draw()}).then(function(){input.value=""});
+};
+
+if(window.CONFIG&&CONFIG.url&&window.supabase)db=window.supabase.createClient(CONFIG.url,CONFIG.key);
+account();redraw();
+fetch("data/lists.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){LISTS=j;redraw()})
+  .catch(function(){note="Fikk ikke hentet listene.";draw()});
+if(db)db.auth.getSession().then(function(r){if(r.data.session){me=r.data.session.user;load()}});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
+})();
