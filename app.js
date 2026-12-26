@@ -93,14 +93,13 @@ function buttons(id,items,key){
 function tabs(){
   var profs=[["felles","Felles"]].concat(members.map(function(x){return [x.profile,x.name]}));
   if(!profs.some(function(p){return p[0]===S.prof}))S.prof="felles";
-  if(S.view==="mine"&&S.prof!=="a")S.view="topp";
+  if(S.view==="mine")S.view="topp";              // «Mine serier» er fjernet
   if(S.htab==="kansellert"||S.htab==="underveis")S.htab="alle";
   var m=S.view==="mine";
   document.body.classList.toggle("locked",!!db&&!me);
   buttons("profiles",profs,"prof");
   $("profiles").hidden=!me;
   var views=[["alle","Alle år"],["y2015","2015–23"],["y2024","2024"],["y2025","2025"],["topp","2026"],["y2027","2027"]];
-  if(S.prof==="a")views.push(["mine","Mine serier"]);
   buttons("views",views,"view");
   buttons("tabs",m?[["alle","Alle"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"]]:[["alle","Alle"],["usett","Ikke sett"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"],["ny","Nye"]],m?"htab":"tab");
   $("genres").hidden=$("service").hidden=$("sort").hidden=m;
@@ -264,6 +263,17 @@ function controls(body,title,h){
   body.appendChild(acts);
 }
 function isNew(r,d){return r.added&&r.added>d.seeded&&(Date.now()-Date.parse(r.added))<30*864e5}
+// En liten boks per person: grønn når den personen har sett serien (selv, eller merket på Felles).
+function who(title){
+  var k=norm(title),box=el("span","who");
+  members.forEach(function(m){
+    var h=merge((marks[m.profile]||{})[k],(marks.felles||{})[k]),seen=!!h&&h.status==="ferdig";
+    var i=el("span",seen?"on":null,(m.name||"?").charAt(0).toUpperCase());
+    i.title=m.name+(seen?" har sett den":" har ikke sett den");i.setAttribute("aria-label",i.title);
+    box.appendChild(i);
+  });
+  return box;
+}
 function card(cls,rank,title,h,head,season,extra){
   var li=el("li",cls),body=el("div"),shot=poster(title,season);
   var side=el("div","side");
@@ -336,6 +346,7 @@ function draw(){
         a.href="https://www.imdb.com/find/?s=tt&ttype=tv&q="+encodeURIComponent(r.query||r.title);
         a.target="_blank";a.rel="noopener";h2.appendChild(a);
         if(isNew(r,d))h2.appendChild(el("span","new","NY"));
+        h2.appendChild(who(r.title));
         body.appendChild(h2);about(body,r);
       },r.season));
     });
