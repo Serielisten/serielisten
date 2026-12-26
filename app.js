@@ -1,8 +1,8 @@
 (function(){
 var $=function(i){return document.getElementById(i)};
-var S={q:"",genre:"",service:"",tab:"alle",view:"topp",htab:"alle",order:"rang",prof:"felles"};
-try{var v=JSON.parse(localStorage.getItem("valg"))||{};if(v.view)S.view=v.view;if(v.prof)S.prof=v.prof}catch(e){}
-function keep(){try{localStorage.setItem("valg",JSON.stringify({view:S.view,prof:S.prof}))}catch(e){}}
+var S={q:"",off:{},service:"",tab:"alle",view:"topp",htab:"alle",order:"rang",prof:"felles"};
+try{var v=JSON.parse(localStorage.getItem("valg"))||{};if(v.view)S.view=v.view;if(v.prof)S.prof=v.prof;if(v.off)S.off=v.off}catch(e){}
+function keep(){try{localStorage.setItem("valg",JSON.stringify({view:S.view,prof:S.prof,off:S.off}))}catch(e){}}
 var LISTS=null,marks={},members=[],me=null,uid=null,db=null,note="";
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function norm(t){return t.toLowerCase().replace(/[^a-z0-9æøå]+/g,"")}
@@ -29,23 +29,7 @@ function everything(){
     .map(function(o,i){return Object.assign({},o.r,{id:norm(o.r.title),rank:i+1})});
   return {updated:updated,seeded:seeded,items:items};
 }
-function current(){return !LISTS?null:S.view==="alle"?everything():S.view==="gys"?horrorList():yearList(S.view)}
-// Bare grøsserne, fra alle år.
-function horrorList(){
-  var best={},seeded="",updated="";
-  ["y2015","y2024","y2025","topp","y2027"].forEach(function(y,n){
-    var d=LISTS["s_"+y];if(!d)return;
-    if(y!=="y2027"){seeded=d.seeded;updated=d.updated}
-    d.items.forEach(function(r){
-      if(r.genre!=="Skrekk")return;
-      var k=norm(r.title),old=best[k],p=(r.rank-.5)/d.items.length;
-      best[k]={r:r,n:n,p:old?Math.min(old.p,p):p};
-    });
-  });
-  var items=Object.keys(best).map(function(k){return best[k]}).sort(function(a,b){return a.p-b.p||b.n-a.n})
-    .map(function(o,i){return Object.assign({},o.r,{id:norm(o.r.title),rank:i+1})});
-  return {updated:updated,seeded:seeded,items:items};
-}
+function current(){return !LISTS?null:S.view==="alle"?everything():yearList(S.view)}
 function yearList(view){
   var d=LISTS[view],m=member(),x=LISTS["s_"+view];
   if(!d||!m||!m.horror||!x)return d;
@@ -61,7 +45,9 @@ function yearList(view){
   });
   return {updated:d.updated,seeded:d.seeded,items:items};
 }
-function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"||S.view==="gys"?600:S.view==="y2015"?150:120):[]}
+function off(){return S.off[S.prof]||(S.off[S.prof]={})}
+function label(g){return g==="Skrekk"?"Grøsser":g}
+function rows(){var d=current();return d?d.items.filter(function(r){return !off()[r.genre]}).sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"?600:S.view==="y2015"?150:120):[]}
 function own(){return marks[S.prof]||(marks[S.prof]={})}
 /* Felles gjelder også for begge profilene. Fra profilene går det bare til Felles når begge har merket
    den «Sett», eller begge «Vil se». Ingenting kopieres i databasen; det regnes ut ved visning. */
@@ -108,7 +94,6 @@ function tabs(){
   var profs=[["felles","Felles"]].concat(members.map(function(x){return [x.profile,x.name]}));
   if(!profs.some(function(p){return p[0]===S.prof}))S.prof="felles";
   if(S.view==="mine"&&S.prof!=="a")S.view="topp";
-  if(S.view==="gys"&&!(member()&&member().horror))S.view="topp";
   if(S.htab==="kansellert"||S.htab==="underveis")S.htab="alle";
   var m=S.view==="mine";
   document.body.classList.toggle("locked",!!db&&!me);
@@ -116,17 +101,34 @@ function tabs(){
   $("profiles").hidden=!me;
   var views=[["alle","Alle år"],["y2015","2015–23"],["y2024","2024"],["y2025","2025"],["topp","2026"],["y2027","2027"]];
   if(S.prof==="a")views.push(["mine","Mine serier"]);
-  if(member()&&member().horror)views.push(["gys","Grøsser"]);
   buttons("views",views,"view");
   buttons("tabs",m?[["alle","Alle"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"]]:[["alle","Alle"],["usett","Ikke sett"],["serpaa","Ser på"],["vil","Vil se"],["ferdig","Sett"],["ny","Nye"]],m?"htab":"tab");
-  $("genre").hidden=$("service").hidden=$("sort").hidden=m;
+  $("genres").hidden=$("service").hidden=$("sort").hidden=m;
   $("add").hidden=!(m&&canEdit());
   $("import").hidden=!(m&&me&&S.prof===me.profile);
-  if(!m){fill("genre","Alle sjangre");fill("service","Alle tjenester")}
+  if(!m){genres();fill("service","Alle tjenester")}
   var o=$("sort").options[1];o.hidden=o.disabled=S.view!=="y2027";
   $("sort").value=S.order==="dato"&&S.view!=="y2027"?"rang":S.order;
 }
 function values(r,id){return id==="service"&&r.services&&r.services.length?r.services:[r[id]]}
+function genres(){
+  var box=$("genrelist"),vals=[],horror=!!(member()&&member().horror),d=current();
+  ((d&&d.items)||[]).forEach(function(r){if(r.genre&&vals.indexOf(r.genre)<0&&(r.genre!=="Skrekk"||horror))vals.push(r.genre)});
+  vals.sort(function(x,y){return label(x).localeCompare(label(y),"nb")});
+  var on=vals.filter(function(g){return !off()[g]}).length;
+  $("genresum").textContent=on===vals.length?"Alle sjangre":on+" av "+vals.length+" sjangre";
+  box.textContent="";
+  vals.forEach(function(g){
+    var l=el("label"),c=el("input");c.type="checkbox";c.checked=!off()[g];
+    c.onchange=function(){if(c.checked)delete off()[g];else off()[g]=1;keep();tabs();draw()};
+    l.appendChild(c);l.appendChild(document.createTextNode(" "+label(g)));box.appendChild(l);
+  });
+  [["Huk av alle",false],["Fjern alle",true]].forEach(function(x){
+    var b=el("button",null,x[0]);b.type="button";
+    b.onclick=function(){vals.forEach(function(g){if(x[1])off()[g]=1;else delete off()[g]});keep();tabs();draw()};
+    box.appendChild(b);
+  });
+}
 function fill(id,label){
   var s=$(id),vals=[];
   rows().forEach(function(r){values(r,id).forEach(function(v){if(v&&vals.indexOf(v)<0)vals.push(v)})});
@@ -249,7 +251,7 @@ function listed(title){
 function about(body,r){
   body.appendChild(el("p","hook",r.hook));
   var tg=el("div","tags");tg.appendChild(el("b",null,r.service));
-  tg.appendChild(document.createTextNode(" · "+r.genre+(r.premiere?" · "+r.premiere:"")));
+  tg.appendChild(document.createTextNode(" · "+label(r.genre)+(r.premiere?" · "+r.premiere:"")));
   body.appendChild(tg);
 }
 /* ---------- liste ---------- */
@@ -324,7 +326,6 @@ function draw(){
     shown.forEach(function(r){
       var h=entry(r.title),st=h&&h.status;
       if(q&&(r.title+" "+r.hook).toLowerCase().indexOf(q)<0)return;
-      if(S.genre&&r.genre!==S.genre)return;
       if(S.service&&values(r,"service").indexOf(S.service)<0)return;
       if(S.tab==="usett"&&st&&st!=="vil")return;
       if((S.tab==="serpaa"||S.tab==="vil"||S.tab==="ferdig")&&st!==S.tab)return;
@@ -430,7 +431,7 @@ $("ja").onclick=function(){$("trailer").close();window.open(youtube(),"_blank","
 $("nei").onclick=function(){$("trailer").close()};
 $("q").value=S.q;
 $("q").oninput=function(){S.q=this.value;keep();draw()};
-["genre","service"].forEach(function(id){$(id).onchange=function(){S[id]=this.value;keep();draw()}});
+["service"].forEach(function(id){$(id).onchange=function(){S[id]=this.value;keep();draw()}});
 $("sort").onchange=function(){S.order=this.value;keep();draw()};
 $("add").onsubmit=function(e){
   e.preventDefault();

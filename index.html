@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=22">
 </head>
 <body>
 <main>
@@ -22,7 +22,7 @@
 <div class="tabs" id="views"></div>
 <div class="tools">
 <input id="q" type="search" placeholder="Søk på tittel eller skuespiller" aria-label="Søk">
-<select id="genre" aria-label="Sjanger"></select>
+<details id="genres"><summary id="genresum">Alle sjangre</summary><div id="genrelist" role="group" aria-label="Sjangre"></div></details>
 <select id="service" aria-label="Strømmetjeneste"></select>
 </div>
 <select id="sort" aria-label="Sortering"><option value="rang">Sorter: rangering</option><option value="dato">Sorter: premieredato</option><option value="tittel">Sorter: tittel A–Å</option></select>
@@ -36,7 +36,7 @@
 <footer><div id="who"></div>Bilder og episodedatoer fra <a href="https://www.tvmaze.com" target="_blank" rel="noopener">TVmaze</a> (CC BY-SA)<br>Information courtesy of IMDb (https://www.imdb.com). Used with permission.<br>Strømmedata fra JustWatch via TMDB. Dette produktet bruker TMDB sitt API, men er ikke godkjent eller sertifisert av TMDB.</footer>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-<script src="config.js?v=20"></script>
-<script src="app.js?v=20"></script>
+<script src="config.js?v=22"></script>
+<script src="app.js?v=22"></script>
 </body>
 </html>

@@ -594,7 +594,7 @@
 "verified": true,
 "id": "thebody",
 "rank": 40,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -1859,7 +1859,7 @@
 "premiere": "21. februar 2027",
 "id": "thewalkingdeaddaryldixon",
 "rank": 18,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -1946,7 +1946,7 @@
 "premiere": "2027, dato ikke satt",
 "id": "ascension",
 "rank": 24,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "id": "criminal",
@@ -2639,7 +2639,7 @@
 "verified": true,
 "id": "thewalkingdeaddaryldixon",
 "rank": 38,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -2891,7 +2891,7 @@
 "verified": true,
 "id": "thewalkingdeaddeadcity",
 "rank": 56,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -4055,7 +4055,7 @@
 "verified": true,
 "id": "thewalkingdeaddaryldixon",
 "rank": 38,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -4195,7 +4195,7 @@
 "verified": true,
 "id": "thedevilshour",
 "rank": 48,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Prime Video"
 ]
@@ -4693,7 +4693,7 @@
 "verified": true,
 "id": "teacup",
 "rank": 84,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "SkyShowtime"
 ]
@@ -4730,7 +4730,7 @@
 },
 "s_topp": {
 "updated": "2026-12-26",
-"seeded": "2026-12-26",
+"seeded": "2026-12-25",
 "items": [
 {
 "id": "widowsbay",
@@ -4740,7 +4740,7 @@
 "service": "Apple TV",
 "genre": "Skrekk",
 "verified": true,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "rank": 1,
 "services": [
 "Apple TV"
@@ -4755,7 +4755,7 @@
 "verified": true,
 "id": "carrie",
 "rank": 2,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Prime Video"
 ]
@@ -4769,7 +4769,7 @@
 "verified": true,
 "id": "from",
 "rank": 3,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "TV 2 Play"
 ]
@@ -4783,7 +4783,7 @@
 "verified": true,
 "id": "crystallake",
 "rank": 4,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -4797,7 +4797,7 @@
 "verified": true,
 "id": "legends",
 "rank": 5,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -4811,7 +4811,7 @@
 "verified": true,
 "id": "americanhorrorstory",
 "rank": 6,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -4825,7 +4825,7 @@
 "verified": true,
 "id": "trustmethefalseprophet",
 "rank": 7,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -4839,7 +4839,7 @@
 "verified": true,
 "id": "themurderofjonbentramsey",
 "rank": 8,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -4853,7 +4853,7 @@
 "verified": true,
 "id": "theidahomurderscollegenightmare",
 "rank": 9,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -4867,7 +4867,7 @@
 "verified": true,
 "id": "deathofthepastorswife",
 "rank": 10,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -4881,7 +4881,7 @@
 "verified": true,
 "id": "believeme",
 "rank": 11,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "TV 2 Play"
 ]
@@ -4895,7 +4895,7 @@
 "verified": true,
 "id": "murder101",
 "rank": 12,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Prime Video"
 ]
@@ -4909,7 +4909,7 @@
 "verified": true,
 "id": "akillerstory",
 "rank": 13,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -4923,7 +4923,7 @@
 "verified": true,
 "id": "monsterthelizziebordenstory",
 "rank": 14,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -4937,7 +4937,7 @@
 "verified": true,
 "id": "lostwomenofalaska",
 "rank": 15,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -4951,7 +4951,7 @@
 "verified": true,
 "id": "takennataleeholloway",
 "rank": 16,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -4965,7 +4965,7 @@
 "verified": false,
 "id": "friendslikethesethemurderofskylarneese",
 "rank": 17,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "Bring Me the Beauties: A Model Cult",
@@ -4976,7 +4976,7 @@
 "verified": true,
 "id": "bringmethebeautiesamodelcult",
 "rank": 18,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -4990,7 +4990,7 @@
 "verified": true,
 "id": "somethingverybadisgoingtohappen",
 "rank": 19,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5004,7 +5004,7 @@
 "verified": true,
 "id": "unmaskingamonsteraileenwuornos",
 "rank": 20,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -5018,7 +5018,7 @@
 "verified": true,
 "id": "shouldimarryamurderer",
 "rank": 21,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5032,7 +5032,7 @@
 "verified": true,
 "id": "thepetcemeterymurdersaghoststory",
 "rank": 22,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -5046,7 +5046,7 @@
 "verified": true,
 "id": "twistedyoga",
 "rank": 23,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Apple TV"
 ]
@@ -5060,7 +5060,7 @@
 "verified": true,
 "id": "murderinglitterballcity",
 "rank": 24,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -5074,7 +5074,7 @@
 "verified": true,
 "id": "thetrialsofkarenread",
 "rank": 25,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5088,7 +5088,7 @@
 "verified": true,
 "id": "thewitness",
 "rank": 26,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5102,7 +5102,7 @@
 "verified": true,
 "id": "below",
 "rank": 27,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5116,7 +5116,7 @@
 "verified": true,
 "id": "thealtruists",
 "rank": 28,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5130,7 +5130,7 @@
 "verified": true,
 "id": "michaeljacksontheverdict",
 "rank": 29,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5144,13 +5144,13 @@
 "verified": false,
 "id": "onenightinidahocatchingakiller",
 "rank": 30,
-"added": "2026-12-26"
+"added": "2026-12-25"
 }
 ]
 },
 "s_y2027": {
 "updated": "2026-12-26",
-"seeded": "2026-12-26",
+"seeded": "2026-12-25",
 "items": [
 {
 "title": "From",
@@ -5162,7 +5162,7 @@
 "premiere": "2027, dato ikke satt",
 "id": "from",
 "rank": 1,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix",
 "TV 2 Play"
@@ -5178,7 +5178,7 @@
 "premiere": "2027, dato ikke satt",
 "id": "americanhorrorstory",
 "rank": 2,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -5193,7 +5193,7 @@
 "premiere": "11. februar 2027",
 "id": "thescreammurderatrueteenhorrorstory",
 "rank": 3,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -5208,7 +5208,7 @@
 "premiere": "2027, dato ikke satt",
 "id": "guiltycreatures",
 "rank": 4,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "Fear Not",
@@ -5220,7 +5220,7 @@
 "premiere": "2027, dato ikke satt",
 "id": "fearnot",
 "rank": 5,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "The Body at the Mansion",
@@ -5232,7 +5232,7 @@
 "premiere": "6. januar 2027",
 "id": "thebodyatthemansion",
 "rank": 6,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "The Palladino Files with Ronan Farrow",
@@ -5244,7 +5244,7 @@
 "premiere": "14. januar 2027",
 "id": "thepalladinofileswithronanfarrow",
 "rank": 7,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "Vanity Fair: Notorious",
@@ -5256,7 +5256,7 @@
 "premiere": "6. januar 2027",
 "id": "vanityfairnotorious",
 "rank": 8,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "Love Trapped: The Case of Laura Owens",
@@ -5268,7 +5268,7 @@
 "premiere": "2027, dato ikke satt",
 "id": "lovetrappedthecaseoflauraowens",
 "rank": 9,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "The Trial of Mavis Eccleston",
@@ -5280,13 +5280,13 @@
 "premiere": "2027, dato ikke satt",
 "id": "thetrialofmaviseccleston",
 "rank": 10,
-"added": "2026-12-26"
+"added": "2026-12-25"
 }
 ]
 },
 "s_y2025": {
 "updated": "2026-12-26",
-"seeded": "2026-12-26",
+"seeded": "2026-12-25",
 "items": [
 {
 "title": "IT: Welcome to Derry",
@@ -5297,7 +5297,7 @@
 "verified": true,
 "id": "itwelcometoderry",
 "rank": 1,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -5311,7 +5311,7 @@
 "verified": true,
 "id": "deathbylightning",
 "rank": 2,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5325,7 +5325,7 @@
 "verified": true,
 "id": "americanmanhuntosamabinladen",
 "rank": 3,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5339,7 +5339,7 @@
 "verified": true,
 "id": "devilindisguisejohnwaynegacy",
 "rank": 4,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "SkyShowtime"
 ]
@@ -5353,7 +5353,7 @@
 "verified": true,
 "id": "devilinthefamilythefallofrubyfranke",
 "rank": 5,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "NRK TV"
 ]
@@ -5367,7 +5367,7 @@
 "verified": true,
 "id": "lockerbieasearchfortruth",
 "rank": 6,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "SkyShowtime"
 ]
@@ -5381,7 +5381,7 @@
 "verified": true,
 "id": "toxictown",
 "rank": 7,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5395,7 +5395,7 @@
 "verified": true,
 "id": "americanmanhuntojsimpson",
 "rank": 8,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5409,7 +5409,7 @@
 "verified": true,
 "id": "americanmurdergabbypetito",
 "rank": 9,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5423,7 +5423,7 @@
 "verified": true,
 "id": "gonegirlsthelongislandserialkiller",
 "rank": 10,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5437,7 +5437,7 @@
 "verified": true,
 "id": "applecidervinegar",
 "rank": 11,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5451,7 +5451,7 @@
 "verified": true,
 "id": "murdaughdeathinthefamily",
 "rank": 12,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -5465,7 +5465,7 @@
 "verified": true,
 "id": "attackonlondonhuntingthe77bombers",
 "rank": 13,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5479,7 +5479,7 @@
 "verified": true,
 "id": "thefoxhollowmurdersplaygroundofaserialkiller",
 "rank": 14,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -5493,7 +5493,7 @@
 "verified": true,
 "id": "stalkingsamantha13yearsofterror",
 "rank": 15,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -5507,7 +5507,7 @@
 "verified": true,
 "id": "amybradleyismissing",
 "rank": 16,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5521,7 +5521,7 @@
 "verified": false,
 "id": "scamanda",
 "rank": 17,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "Conversations with a Killer: The Son of Sam Tapes",
@@ -5532,7 +5532,7 @@
 "verified": true,
 "id": "conversationswithakillerthesonofsamtapes",
 "rank": 18,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5546,7 +5546,7 @@
 "verified": true,
 "id": "seancombsthereckoning",
 "rank": 19,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5560,7 +5560,7 @@
 "verified": true,
 "id": "monstertheedgeinstory",
 "rank": 20,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5574,7 +5574,7 @@
 "verified": true,
 "id": "fredandrosewestabritishhorrorstory",
 "rank": 21,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5588,7 +5588,7 @@
 "verified": true,
 "id": "suspecttheshootingofjeancharlesdemenezes",
 "rank": 22,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -5602,7 +5602,7 @@
 "verified": true,
 "id": "themortician",
 "rank": 23,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -5616,7 +5616,7 @@
 "verified": true,
 "id": "spyhigh",
 "rank": 24,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Prime Video"
 ]
@@ -5630,7 +5630,7 @@
 "verified": true,
 "id": "coldcasethetylenolmurders",
 "rank": 25,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5644,7 +5644,7 @@
 "verified": true,
 "id": "loveconrevenge",
 "rank": 26,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5658,7 +5658,7 @@
 "verified": true,
 "id": "goodamericanfamily",
 "rank": 27,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -5672,7 +5672,7 @@
 "verified": true,
 "id": "badinfluencethedarksideofkidfluencing",
 "rank": 28,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5686,7 +5686,7 @@
 "verified": true,
 "id": "theyogurtshopmurders",
 "rank": 29,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -5700,7 +5700,7 @@
 "verified": true,
 "id": "thetwistedtaleofamandaknox",
 "rank": 30,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -5714,7 +5714,7 @@
 "verified": true,
 "id": "smoke",
 "rank": 31,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Apple TV"
 ]
@@ -5728,7 +5728,7 @@
 "verified": false,
 "id": "onenightinidahothecollegemurders",
 "rank": 32,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "Lockerbie: The Bombing of Pan Am 103",
@@ -5739,13 +5739,13 @@
 "verified": false,
 "id": "lockerbiethebombingofpanam103",
 "rank": 33,
-"added": "2026-12-26"
+"added": "2026-12-25"
 }
 ]
 },
 "s_y2024": {
 "updated": "2026-12-26",
-"seeded": "2026-12-26",
+"seeded": "2026-12-25",
 "items": [
 {
 "title": "From",
@@ -5756,7 +5756,7 @@
 "verified": true,
 "id": "from",
 "rank": 1,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix",
 "TV 2 Play"
@@ -5771,7 +5771,7 @@
 "verified": true,
 "id": "thejinx",
 "rank": 2,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max",
 "Viaplay"
@@ -5786,7 +5786,7 @@
 "verified": true,
 "id": "evil",
 "rank": 3,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "SkyShowtime"
 ]
@@ -5800,7 +5800,7 @@
 "verified": true,
 "id": "babyreindeer",
 "rank": 4,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5814,7 +5814,7 @@
 "verified": true,
 "id": "saynothing",
 "rank": 5,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -5828,7 +5828,7 @@
 "verified": true,
 "id": "americannightmare",
 "rank": 6,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5842,7 +5842,7 @@
 "verified": true,
 "id": "themthescare",
 "rank": 7,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Prime Video"
 ]
@@ -5856,7 +5856,7 @@
 "verified": true,
 "id": "quietonsetthedarksideofkidstv",
 "rank": 8,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -5870,7 +5870,7 @@
 "verified": true,
 "id": "underthebridge",
 "rank": 9,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Viaplay"
 ]
@@ -5884,7 +5884,7 @@
 "verified": true,
 "id": "intothefirethelostdaughter",
 "rank": 10,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5898,7 +5898,7 @@
 "verified": true,
 "id": "griselda",
 "rank": 11,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5912,7 +5912,7 @@
 "verified": true,
 "id": "americanhorrorstory",
 "rank": 12,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -5926,7 +5926,7 @@
 "verified": true,
 "id": "theprogramconscultsandkidnapping",
 "rank": 13,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5940,7 +5940,7 @@
 "verified": true,
 "id": "thisisthezodiacspeaking",
 "rank": 14,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5954,7 +5954,7 @@
 "verified": true,
 "id": "worstroommateever",
 "rank": 15,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -5968,7 +5968,7 @@
 "verified": true,
 "id": "fightnightthemilliondollarheist",
 "rank": 16,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "SkyShowtime"
 ]
@@ -5982,7 +5982,7 @@
 "verified": false,
 "id": "mastermindtothinklikeakiller",
 "rank": 17,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "Cult Massacre: One Day in Jonestown",
@@ -5993,7 +5993,7 @@
 "verified": true,
 "id": "cultmassacreonedayinjonestown",
 "rank": 18,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "NRK TV"
 ]
@@ -6007,7 +6007,7 @@
 "verified": true,
 "id": "chimpcrazy",
 "rank": 19,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -6021,7 +6021,7 @@
 "verified": true,
 "id": "manhunt",
 "rank": 20,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Apple TV"
 ]
@@ -6035,7 +6035,7 @@
 "verified": true,
 "id": "americansportsstoryaaronhernandez",
 "rank": 21,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -6049,7 +6049,7 @@
 "verified": true,
 "id": "americanconspiracytheoctopusmurders",
 "rank": 22,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -6063,7 +6063,7 @@
 "verified": true,
 "id": "breathoffire",
 "rank": 23,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -6077,7 +6077,7 @@
 "verified": true,
 "id": "monstersthelyleanderikmenendezstory",
 "rank": 24,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -6091,7 +6091,7 @@
 "verified": true,
 "id": "themanwith1000kids",
 "rank": 25,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -6105,7 +6105,7 @@
 "verified": true,
 "id": "dirtypoptheboybandscam",
 "rank": 26,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -6119,7 +6119,7 @@
 "verified": true,
 "id": "hysteria",
 "rank": 27,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "SkyShowtime"
 ]
@@ -6133,7 +6133,7 @@
 "verified": true,
 "id": "thetruthaboutjim",
 "rank": 28,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "HBO Max"
 ]
@@ -6147,7 +6147,7 @@
 "verified": true,
 "id": "dancingforthedevilthe7mtiktokcult",
 "rank": 29,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Netflix"
 ]
@@ -6161,7 +6161,7 @@
 "verified": true,
 "id": "grotesquerie",
 "rank": 30,
-"added": "2026-12-26",
+"added": "2026-12-25",
 "services": [
 "Disney+"
 ]
@@ -6175,7 +6175,7 @@
 "verified": false,
 "id": "thesynanonfix",
 "rank": 31,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "Ashley Madison: Sex, Lies and Scandal",
@@ -6186,7 +6186,7 @@
 "verified": false,
 "id": "ashleymadisonsexliesandscandal",
 "rank": 32,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "Homicide: New York",
@@ -6197,7 +6197,7 @@
 "verified": false,
 "id": "homicidenewyork",
 "rank": 33,
-"added": "2026-12-26"
+"added": "2026-12-25"
 },
 {
 "title": "Homicide: Los Angeles",
@@ -6208,7 +6208,7 @@
 "verified": false,
 "id": "homicidelosangeles",
 "rank": 34,
-"added": "2026-12-26"
+"added": "2026-12-25"
 }
 ]
 },
