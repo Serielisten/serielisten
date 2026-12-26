@@ -346,8 +346,11 @@ function draw(){
       if(q&&(r.title+" "+r.hook).toLowerCase().indexOf(q)<0)return;
       if(S.service&&values(r,"service").indexOf(S.service)<0)return;
       if(S.tab==="usett"&&st&&st!=="vil")return;
-      // Felles «Ikke sett»: bare det ingen av dere har sett
-      if(S.tab==="usett"&&S.prof==="felles"&&members.some(function(m){return seenBy(m,norm(r.title))}))return;
+      // Felles «Ikke sett»: bare det ingen av dere har sett eller sagt nei takk til
+      if(S.tab==="usett"&&S.prof==="felles"&&members.some(function(m){
+        var own_=(marks[m.profile]||{})[norm(r.title)];
+        return seenBy(m,norm(r.title))||!!own_&&own_.status==="kansellert";
+      }))return;
       if((S.tab==="serpaa"||S.tab==="vil"||S.tab==="ferdig")&&st!==S.tab)return;
       if(S.tab==="ny"&&!isNew(r,d))return;
       n++;
