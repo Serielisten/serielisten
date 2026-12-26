@@ -263,11 +263,15 @@ function controls(body,title,h){
   body.appendChild(acts);
 }
 function isNew(r,d){return r.added&&r.added>d.seeded&&(Date.now()-Date.parse(r.added))<30*864e5}
+function seenBy(m,k){
+  var h=merge((marks[m.profile]||{})[k],(marks.felles||{})[k]);
+  return !!h&&h.status==="ferdig";
+}
 // En liten boks per person: grønn når den personen har sett serien (selv, eller merket på Felles).
 function who(title){
   var k=norm(title),box=el("span","who");
   members.forEach(function(m){
-    var h=merge((marks[m.profile]||{})[k],(marks.felles||{})[k]),seen=!!h&&h.status==="ferdig";
+    var seen=seenBy(m,k);
     var i=el("span",seen?"on":null,(m.name||"?").charAt(0).toUpperCase());
     i.title=m.name+(seen?" har sett den":" har ikke sett den");i.setAttribute("aria-label",i.title);
     box.appendChild(i);
@@ -338,6 +342,8 @@ function draw(){
       if(q&&(r.title+" "+r.hook).toLowerCase().indexOf(q)<0)return;
       if(S.service&&values(r,"service").indexOf(S.service)<0)return;
       if(S.tab==="usett"&&st&&st!=="vil")return;
+      // Felles «Ikke sett»: bare det ingen av dere har sett
+      if(S.tab==="usett"&&S.prof==="felles"&&members.some(function(m){return seenBy(m,norm(r.title))}))return;
       if((S.tab==="serpaa"||S.tab==="vil"||S.tab==="ferdig")&&st!==S.tab)return;
       if(S.tab==="ny"&&!isNew(r,d))return;
       n++;
