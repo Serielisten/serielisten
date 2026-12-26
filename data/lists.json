@@ -772,7 +772,7 @@
 "season": 3,
 "hook": "Maggie og Negan i et zombiefylt Manhattan",
 "service": "Disney+",
-"genre": "Action",
+"genre": "Spenning",
 "verified": true,
 "added": "2026-12-25",
 "services": [
@@ -1631,7 +1631,7 @@
 "season": 3,
 "hook": "Bella Ramsey, etter pandemien",
 "service": "HBO Max",
-"genre": "Sci-fi",
+"genre": "Spenning",
 "premiere": "2027, dato ikke satt",
 "verified": true,
 "added": "2026-12-25",
@@ -1840,7 +1840,7 @@
 "season": 4,
 "hook": "Norman Reedus, siste sesong",
 "service": "Disney+",
-"genre": "Action",
+"genre": "Spenning",
 "verified": true,
 "premiere": "21. februar 2027",
 "id": "thewalkingdeaddaryldixon",
@@ -2258,7 +2258,7 @@
 "season": 2,
 "hook": "Pedro Pascal, etter pandemien",
 "service": "HBO Max",
-"genre": "Sci-fi",
+"genre": "Spenning",
 "verified": true,
 "added": "2026-12-25",
 "services": [
@@ -2609,7 +2609,7 @@
 "season": 3,
 "hook": "Daryl og Carol på vei hjem",
 "service": "Disney+",
-"genre": "Action",
+"genre": "Spenning",
 "verified": true,
 "id": "thewalkingdeaddaryldixon",
 "rank": 38,
@@ -2861,7 +2861,7 @@
 "season": 2,
 "hook": "Maggie og Negan i Manhattan",
 "service": "Disney+",
-"genre": "Action",
+"genre": "Spenning",
 "verified": true,
 "id": "thewalkingdeaddeadcity",
 "rank": 56,
@@ -3859,7 +3859,7 @@
 "season": 1,
 "hook": "Rick og Michonne finner tilbake til hverandre",
 "service": "Disney+",
-"genre": "Action",
+"genre": "Spenning",
 "verified": true,
 "added": "2026-12-25",
 "services": [
@@ -4025,7 +4025,7 @@
 "season": 2,
 "hook": "Daryl og Carol i Frankrike",
 "service": "Disney+",
-"genre": "Action",
+"genre": "Spenning",
 "verified": true,
 "id": "thewalkingdeaddaryldixon",
 "rank": 38,
@@ -5360,20 +5360,6 @@
 ]
 },
 {
-"title": "The Last of Us",
-"season": 2,
-"hook": "Hevn etter pandemien",
-"service": "HBO Max",
-"genre": "Skrekk",
-"verified": true,
-"id": "thelastofus",
-"rank": 3,
-"added": "2026-12-26",
-"services": [
-"HBO Max"
-]
-},
-{
 "title": "Death by Lightning",
 "season": 1,
 "hook": "Attentatet mot president Garfield",
@@ -5381,7 +5367,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "deathbylightning",
-"rank": 4,
+"rank": 3,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5395,7 +5381,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanmanhuntosamabinladen",
-"rank": 5,
+"rank": 4,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5409,7 +5395,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "yellowjackets",
-"rank": 6,
+"rank": 5,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -5423,7 +5409,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "devilindisguisejohnwaynegacy",
-"rank": 7,
+"rank": 6,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -5437,7 +5423,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "alienearth",
-"rank": 8,
+"rank": 7,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5451,7 +5437,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "devilinthefamilythefallofrubyfranke",
-"rank": 9,
+"rank": 8,
 "added": "2026-12-26",
 "services": [
 "NRK TV"
@@ -5465,7 +5451,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "lockerbieasearchfortruth",
-"rank": 10,
+"rank": 9,
 "added": "2026-12-26",
 "services": [
 "SkyShowtime"
@@ -5479,7 +5465,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "toxictown",
-"rank": 11,
+"rank": 10,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5493,7 +5479,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanmanhuntojsimpson",
-"rank": 12,
+"rank": 11,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5507,7 +5493,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "americanmurdergabbypetito",
-"rank": 13,
+"rank": 12,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5521,7 +5507,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "gonegirlsthelongislandserialkiller",
-"rank": 14,
+"rank": 13,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5535,7 +5521,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "applecidervinegar",
-"rank": 15,
+"rank": 14,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5549,7 +5535,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "murdaughdeathinthefamily",
-"rank": 16,
+"rank": 15,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5563,7 +5549,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "attackonlondonhuntingthe77bombers",
-"rank": 17,
+"rank": 16,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5577,7 +5563,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thefoxhollowmurdersplaygroundofaserialkiller",
-"rank": 18,
+"rank": 17,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5591,7 +5577,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "stalkingsamantha13yearsofterror",
-"rank": 19,
+"rank": 18,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5605,7 +5591,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "amybradleyismissing",
-"rank": 20,
+"rank": 19,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5619,7 +5605,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "scamanda",
-"rank": 21,
+"rank": 20,
 "added": "2026-12-26"
 },
 {
@@ -5630,7 +5616,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "conversationswithakillerthesonofsamtapes",
-"rank": 22,
+"rank": 21,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5644,7 +5630,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "seancombsthereckoning",
-"rank": 23,
+"rank": 22,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5658,7 +5644,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "monstertheedgeinstory",
-"rank": 24,
+"rank": 23,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5672,7 +5658,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "fredandrosewestabritishhorrorstory",
-"rank": 25,
+"rank": 24,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5686,7 +5672,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "suspecttheshootingofjeancharlesdemenezes",
-"rank": 26,
+"rank": 25,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5700,7 +5686,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "themortician",
-"rank": 27,
+"rank": 26,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -5714,7 +5700,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "spyhigh",
-"rank": 28,
+"rank": 27,
 "added": "2026-12-26",
 "services": [
 "Prime Video"
@@ -5728,7 +5714,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "coldcasethetylenolmurders",
-"rank": 29,
+"rank": 28,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5742,7 +5728,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "loveconrevenge",
-"rank": 30,
+"rank": 29,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5756,7 +5742,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "goodamericanfamily",
-"rank": 31,
+"rank": 30,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5770,7 +5756,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "badinfluencethedarksideofkidfluencing",
-"rank": 32,
+"rank": 31,
 "added": "2026-12-26",
 "services": [
 "Netflix"
@@ -5784,7 +5770,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "theyogurtshopmurders",
-"rank": 33,
+"rank": 32,
 "added": "2026-12-26",
 "services": [
 "HBO Max"
@@ -5798,7 +5784,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "thetwistedtaleofamandaknox",
-"rank": 34,
+"rank": 33,
 "added": "2026-12-26",
 "services": [
 "Disney+"
@@ -5812,7 +5798,7 @@
 "genre": "True crime",
 "verified": true,
 "id": "smoke",
-"rank": 35,
+"rank": 34,
 "added": "2026-12-26",
 "services": [
 "Apple TV"
@@ -5826,7 +5812,7 @@
 "genre": "Skrekk",
 "verified": true,
 "id": "therig",
-"rank": 36,
+"rank": 35,
 "added": "2026-12-26",
 "services": [
 "Prime Video"
@@ -5840,7 +5826,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "onenightinidahothecollegemurders",
-"rank": 37,
+"rank": 36,
 "added": "2026-12-26"
 },
 {
@@ -5851,7 +5837,7 @@
 "genre": "True crime",
 "verified": false,
 "id": "lockerbiethebombingofpanam103",
-"rank": 38,
+"rank": 37,
 "added": "2026-12-26"
 }
 ]
@@ -6803,7 +6789,7 @@
 "season": 1,
 "hook": "Overlevende krysser et ødelagt USA",
 "service": "HBO Max",
-"genre": "Sci-fi",
+"genre": "Spenning",
 "verified": true,
 "added": "2026-12-25",
 "services": [
@@ -7163,7 +7149,7 @@
 "season": 11,
 "hook": "Overlevende etter zombieutbruddet",
 "service": "Netflix, HBO Max",
-"genre": "Action",
+"genre": "Spenning",
 "verified": true,
 "added": "2026-12-25",
 "services": [
@@ -8354,7 +8340,7 @@
 "season": 8,
 "hook": "Begynnelsen på utbruddet, sett fra Los Angeles",
 "service": "HBO Max, Viaplay",
-"genre": "Action",
+"genre": "Spenning",
 "verified": true,
 "added": "2026-12-25",
 "services": [
