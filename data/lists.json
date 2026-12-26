@@ -1486,6 +1486,92 @@
 "services": [
 "Strim"
 ]
+},
+{
+"title": "The Assassin",
+"season": 1,
+"hook": "Keeley Hawes, pensjonert leiemorder",
+"service": "TV 2 Play",
+"genre": "Action",
+"verified": true,
+"query": "The Assassin",
+"rank": 101,
+"added": "2026-12-25",
+"id": "the-assassin",
+"services": [
+"TV 2 Play"
+]
+},
+{
+"title": "Body in the Lake",
+"season": 1,
+"hook": "Britisk krim, lik i innsjøen",
+"service": "TV 2 Play",
+"genre": "Krim",
+"verified": false,
+"query": "Body in the Lake",
+"rank": 102,
+"added": "2026-12-25",
+"id": "body-in-the-lake"
+},
+{
+"title": "Citadel",
+"season": 2,
+"hook": "Richard Madden, spioner uten hukommelse",
+"service": "Prime Video",
+"genre": "Action",
+"verified": true,
+"query": "Citadel",
+"rank": 103,
+"added": "2026-12-25",
+"id": "citadel",
+"services": [
+"Prime Video"
+]
+},
+{
+"title": "The Last Thing He Told Me",
+"season": 2,
+"hook": "Jennifer Garner, ektemann på rømmen",
+"service": "Apple TV",
+"genre": "Spenning",
+"verified": true,
+"query": "The Last Thing He Told Me",
+"rank": 104,
+"added": "2026-12-25",
+"id": "the-last-thing-he-told-me",
+"services": [
+"Apple TV"
+]
+},
+{
+"title": "Memory of a Killer",
+"season": 1,
+"hook": "Patrick Dempsey, leiemorder med demens",
+"service": "TV 2 Play",
+"genre": "Spenning",
+"verified": true,
+"query": "Memory of a Killer",
+"rank": 105,
+"added": "2026-12-25",
+"id": "memory-of-a-killer",
+"services": [
+"TV 2 Play"
+]
+},
+{
+"id": "undersaltmarsh",
+"rank": 106,
+"title": "Under Salt Marsh",
+"season": 1,
+"hook": "Kelly Reilly, drap i walisisk kystby",
+"service": "SkyShowtime",
+"genre": "Krim",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"SkyShowtime"
+]
 }
 ]
 },
@@ -3392,6 +3478,20 @@
 "added": "2026-12-25",
 "services": [
 "Apple TV"
+]
+},
+{
+"id": "countdown",
+"rank": 101,
+"title": "Countdown",
+"season": 1,
+"hook": "Jensen Ackles, spesialenhet i LA",
+"service": "Prime Video",
+"genre": "Action",
+"verified": true,
+"added": "2026-12-25",
+"services": [
+"Prime Video"
 ]
 }
 ]

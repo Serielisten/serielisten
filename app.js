@@ -45,7 +45,7 @@ function yearList(view){
   });
   return {updated:d.updated,seeded:d.seeded,items:items};
 }
-function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"?600:S.view==="y2015"?150:100):[]}
+function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,S.view==="alle"?600:S.view==="y2015"?150:120):[]}
 function own(){return marks[S.prof]||(marks[S.prof]={})}
 /* Felles gjelder også for begge profilene. Fra profilene går det bare til Felles når begge har merket
    den «Sett», eller begge «Vil se». Ingenting kopieres i databasen; det regnes ut ved visning. */
