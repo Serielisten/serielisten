@@ -22,12 +22,12 @@ alter table public.marks enable row level security;
 create function public.my_profile() returns text language sql stable security definer set search_path = '' as
 $$ select profile from public.members where user_id = auth.uid() $$;
 
--- Begge medlemmene ser alt. Man endrer bare sitt eget og Felles. Andre ser ingenting.
+-- Begge medlemmene ser alt. Begge kan endre alt. Andre ser ingenting.
 create policy "medlemmer ser medlemmer" on public.members for select to authenticated using (public.my_profile() is not null);
 create policy "medlemmer ser merker" on public.marks for select to authenticated using (public.my_profile() is not null);
-create policy "legg til" on public.marks for insert to authenticated with check (profile = public.my_profile() or (profile = 'felles' and public.my_profile() is not null));
-create policy "endre" on public.marks for update to authenticated using (profile = public.my_profile() or (profile = 'felles' and public.my_profile() is not null)) with check (profile = public.my_profile() or (profile = 'felles' and public.my_profile() is not null));
-create policy "slett" on public.marks for delete to authenticated using (profile = public.my_profile() or (profile = 'felles' and public.my_profile() is not null));
+create policy "legg til" on public.marks for insert to authenticated with check (public.my_profile() is not null);
+create policy "endre" on public.marks for update to authenticated using (public.my_profile() is not null) with check (public.my_profile() is not null);
+create policy "slett" on public.marks for delete to authenticated using (public.my_profile() is not null);
 
 grant select on public.members to authenticated;
 grant select, insert, update, delete on public.marks to authenticated;

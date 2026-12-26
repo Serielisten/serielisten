@@ -1,13 +1,13 @@
 (function(){
 var $=function(i){return document.getElementById(i)};
 var S={q:"",genre:"",service:"",tab:"alle",view:"topp",htab:"alle",order:"rang",prof:"felles"};
-try{Object.assign(S,JSON.parse(localStorage.getItem("valg"))||{})}catch(e){}
-function keep(){try{localStorage.setItem("valg",JSON.stringify(S))}catch(e){}}
+try{var v=JSON.parse(localStorage.getItem("valg"))||{};if(v.view)S.view=v.view;if(v.prof)S.prof=v.prof}catch(e){}
+function keep(){try{localStorage.setItem("valg",JSON.stringify({view:S.view,prof:S.prof}))}catch(e){}}
 var LISTS=null,marks={},members=[],me=null,uid=null,db=null,note="";
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function norm(t){return t.toLowerCase().replace(/[^a-z0-9æøå]+/g,"")}
 function member(){return members.filter(function(m){return m.profile===S.prof})[0]}
-function canEdit(){return !!me&&(S.prof==="felles"||S.prof===me.profile)}
+function canEdit(){return !!me}
 function current(){
   if(!LISTS)return null;
   var d=LISTS[S.view],m=member(),x=LISTS["s_"+S.view];
@@ -45,6 +45,7 @@ function tabs(){
   if(S.view==="mine"&&S.prof!=="a")S.view="topp";
   if(S.htab==="kansellert")S.htab="alle";
   var m=S.view==="mine";
+  document.body.classList.toggle("locked",!!db&&!me);
   buttons("profiles",profs,"prof");
   $("profiles").hidden=!me;
   var views=[["y2024","2024"],["y2025","2025"],["topp","2026"],["y2027","2027"]];
