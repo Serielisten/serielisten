@@ -69,3 +69,7 @@ progress{width:100%;height:8px;accent-color:var(--acc)}
 .eprow{display:flex;gap:6px;margin:4px 0 6px}
 .eprow button{padding:7px 12px;font-size:.85rem}
 progress+.eprow+select{width:100%;font-size:.85rem;padding:7px 9px}
+li,li.h{grid-template-columns:104px minmax(0,1fr);gap:12px}
+.side{display:flex;flex-direction:column;gap:6px;align-items:stretch}
+.shot{align-self:stretch}
+.poster{width:104px;height:152px}

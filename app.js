@@ -209,8 +209,9 @@ function controls(body,title,h){
 function isNew(r,d){return r.added&&r.added>d.seeded&&(Date.now()-Date.parse(r.added))<30*864e5}
 function card(cls,rank,title,h,head,season,extra){
   var li=el("li",cls),body=el("div"),shot=poster(title,season);
-  if(rank!=null)li.appendChild(el("div","rank",rank));
-  li.appendChild(shot);
+  var side=el("div","side");
+  if(rank!=null)side.appendChild(el("div","rank",rank));
+  side.appendChild(shot);li.appendChild(side);
   head(body);
   var facts=el("div","tags"),next=h&&h.status==="serpaa"?el("div","next","Henter neste episode …"):null;
   var tracking=!!h&&(h.status==="serpaa"||h.status==="underveis"),prog=el("div");
