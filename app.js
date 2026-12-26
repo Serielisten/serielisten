@@ -46,8 +46,36 @@ function yearList(view){
   return {updated:d.updated,seeded:d.seeded,items:items};
 }
 function rows(){var d=current();return d?d.items.slice().sort(function(a,b){return a.rank-b.rank}).slice(0,400):[]}
-function mine(){return marks[S.prof]||(marks[S.prof]={})}
-function entry(title){return mine()[norm(title)]||null}
+function own(){return marks[S.prof]||(marks[S.prof]={})}
+/* Felles gjelder også for begge profilene. Fra profilene går det bare til Felles når begge har merket
+   den «Sett», eller begge «Vil se». Ingenting kopieres i databasen; det regnes ut ved visning. */
+var RANK={ferdig:3,serpaa:2,vil:1,kansellert:0};
+function epnum(at){var m=/S(\d+)E(\d+)/i.exec(at||"");return m?+m[1]*1000+ +m[2]:0}
+function inherited(k){
+  if(S.prof!=="felles")return (marks.felles||{})[k]||null;
+  if(members.length<2)return null;
+  var rows_=members.map(function(m){return (marks[m.profile]||{})[k]});
+  var st=rows_[0]&&rows_[0].status;
+  if((st!=="ferdig"&&st!=="vil")||!rows_.every(function(x){return x&&x.status===st}))return null;
+  var low=rows_.slice().sort(function(a,b){return epnum(a.at)-epnum(b.at)})[0];   // det begge har sett
+  return {title:low.title,status:st,at:low.at||"",service:"",note:""};
+}
+function merge(mineRow,other){
+  if(!other)return mineRow||null;
+  if(!mineRow)return other;
+  var a=RANK[mineRow.status],b=RANK[other.status],win=b>a?other:mineRow;
+  var at=epnum(other.at)>epnum(mineRow.at)?other.at:mineRow.at;
+  return Object.assign({},mineRow,{status:win.status,at:at||""});
+}
+function entry(title){var k=norm(title);return merge(own()[k],inherited(k))}
+function mine(){
+  var keys={},out={};
+  [own()].concat(S.prof==="felles"?members.map(function(m){return marks[m.profile]||{}}):[marks.felles||{}])
+    .forEach(function(box){Object.keys(box).forEach(function(k){keys[k]=1})});
+  Object.keys(keys).forEach(function(k){var r=merge(own()[k],inherited(k));if(r)out[k]=r});
+  return out;
+}
+function from(){return S.prof==="felles"?"begge profilene":"Felles"}
 
 /* ---------- visning ---------- */
 function buttons(id,items,key){
@@ -176,7 +204,11 @@ function progress(box,title,h,eps){
   var m=/S(\d+)E(\d+)/i.exec(h.at||""),done=0;
   if(m)done=eps.filter(function(e){return e[0]<+m[1]||(e[0]===+m[1]&&e[1]<=+m[2])}).length;
   var left=eps.length-done;
-  function set(n){write(title,Object.assign({},h,{at:n>0?code(eps[n-1]):""}))}
+  function set(n){
+    var at=n>0?code(eps[n-1]):"",base=inherited(norm(title));
+    if(base&&epnum(at)<epnum(base.at)){toast("Felles har kommet til "+base.at+". Endre det på Felles.");progress(box,title,h,eps);return}
+    write(title,Object.assign({},h,{at:at}));
+  }
   box.appendChild(el("div","count","Sett "+done+" av "+eps.length+" episoder · "+(left?left+" igjen":"alt sett")));
   var bar=el("progress");bar.max=eps.length;bar.value=done;box.appendChild(bar);
   var row=el("div","eprow"),sel=el("select"),minus=el("button",null,"−1"),plus=el("button",null,left?"✓ Sett "+code(eps[done]):"✓ Ajour");
@@ -299,7 +331,7 @@ function toast(t){var b=$("toast");b.textContent=t;b.hidden=false;clearTimeout(t
 function failed(e){toast("Klarte ikke å lagre eller hente"+(e&&e.message?": "+e.message:"."));draw()}
 function write(title,next){
   if(!canEdit())return;
-  var prof=S.prof,k=norm(title),box=mine(),old=box[k];
+  var prof=S.prof,k=norm(title),box=own(),old=box[k];
   if(next)box[k]=next;else delete box[k];
   note="";draw();
   var q=next?db.from("marks").upsert({profile:prof,key:k,title:next.title,status:next.status,at:next.at||"",service:next.service||"",note:next.note||"",prev:next.prev||null})
@@ -316,15 +348,18 @@ function lastAired(title){
 }
 function setStatus(title,status){
   if(!me){toast("Logg inn øverst for å lagre.");window.scrollTo(0,0);return}
-  var h=entry(title),d=Object.assign({title:title,at:"",service:"",note:""},h||{});
-  if(h&&h.status===status){
+  var k=norm(title),h=entry(title),raw=own()[k],base=inherited(k);
+  var d=Object.assign({title:title,at:"",service:"",note:""},raw||h||{});
+  if(h&&h.status===status){                                   // samme knapp igjen: angre
+    if(base&&base.status===status){toast("Den er merket fra "+from()+". Fjern den der.");return}
     if(d.prev&&d.prev!==status)d.status=d.prev;
-    else if((!d.at||(status==="ferdig"&&d.at===lastAired(title)))&&!d.note&&!d.service){write(title,null);return}
+    else if((!d.at||(status==="ferdig"&&d.at===lastAired(title)))&&!d.note){write(title,null);return}
     else if(status==="serpaa"){toast("Velg «Ingen episoder sett» først hvis dere vil fjerne den.");return}
     else d.status="serpaa";
     d.prev=null;
   }else{
-    if(h)d.prev=h.status;d.status=status;
+    if(base&&RANK[status]<RANK[base.status]){toast("Den er merket fra "+from()+". Endre den der.");return}
+    if(h)d.prev=h.status;d.status=status;d.at=h?h.at:d.at;
     var last=status==="ferdig"&&lastAired(title);
     if(last)d.at=last;
   }
