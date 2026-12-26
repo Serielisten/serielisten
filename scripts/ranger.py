@@ -79,7 +79,7 @@ def main():
             v, n = rating[f["imdb"]]
             parts.append((weighted(v, n, 6.8, 5000), 0.4))
         s = seasons.get((f["imdb"], r["season"]))
-        if s and s[1] >= 200 and not key.endswith("y2027"):
+        if s and s[1] >= 200 and not key.endswith(("y2027", "y2015")):   # for flerårslistene teller hele serien
             parts.append((weighted(s[0] / s[1], s[1], 6.8, 2000), 0.3))
         if f["n"] >= 10: parts.append((weighted(f["tmdb"], f["n"], 6.8, 100), 0.15))
         if f["maze"]: parts.append((f["maze"], 0.15))
